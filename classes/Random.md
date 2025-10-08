@@ -1,0 +1,235 @@
+﻿# Class `Random`
+
+___
+
+## Methods
+
+### `nextInteger`
+
+```lua
+--- @return integer
+function Random:nextInteger()
+```
+
+- **Static:** No
+- **Returns:** `integer`
+
+```lua
+--- @param minInclusive integer
+--- @param maxInclusive integer
+--- @return integer
+function Random:nextInteger(minInclusive, maxInclusive)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **minInclusive:** `integer`
+  - **maxInclusive:** `integer`
+- **Returns:** `integer`
+
+```lua
+--- @param maxInclusive integer
+--- @return integer
+function Random:nextInteger(maxInclusive)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **maxInclusive:** `integer`
+- **Returns:** `integer`
+
+### `nextNumber`
+
+```lua
+--- @return number
+function Random:nextNumber()
+```
+
+- **Static:** No
+- **Returns:** `number`
+
+```lua
+--- @param minInclusive number
+--- @param maxExclusive number
+--- @return number
+function Random:nextNumber(minInclusive, maxExclusive)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **minInclusive:** `number`
+  - **maxExclusive:** `number`
+- **Returns:** `number`
+
+```lua
+--- @param maxExclusive number
+--- @return number
+function Random:nextNumber(maxExclusive)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **maxExclusive:** `number`
+- **Returns:** `number`
+
+### `nextGaussian`
+
+```lua
+--- @return number
+function Random:nextGaussian()
+```
+
+- **Static:** No
+- **Returns:** `number`
+
+### `nextBoolean`
+
+```lua
+--- @return boolean
+function Random:nextBoolean()
+```
+
+- **Static:** No
+- **Returns:** `boolean`
+
+### `shuffle`
+
+```lua
+--- @param table table
+--- @return any
+function Random:shuffle(table)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **table:** `table`
+- **Returns:** `any`
+
+### `nextElement`
+
+```lua
+--- @param table table
+--- @return any
+function Random:nextElement(table)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **table:** `table`
+- **Returns:** `any`
+
+### `nextIndex`
+
+```lua
+--- @param table table
+--- @return integer
+function Random:nextIndex(table)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **table:** `table`
+- **Returns:** `integer`
+
+### `serializeToTable`
+
+```lua
+--- @return table
+function Random:serializeToTable()
+```
+
+- **Static:** No
+- **Returns:** `table`
+
+### `serialize`
+
+```lua
+--- @return LocalObject
+function Random:serialize()
+```
+
+- **Static:** No
+- **Returns:** `LocalObject`
+
+___
+___
+
+## Static Methods
+
+### `new`
+
+```lua
+--- @return Random
+function Random.new()
+```
+
+- **Static:** Yes
+- **Returns:** `Random`
+
+```lua
+--- @param seed integer
+--- @return Random
+function Random.new(seed)
+```
+
+- **Static:** Yes
+- #### Parameters:
+  - **seed:** `integer`
+- **Returns:** `Random`
+
+```lua
+--- @param seed string
+--- @return Random
+function Random.new(seed)
+```
+
+- **Static:** Yes
+- #### Parameters:
+  - **seed:** `string`
+- **Returns:** `Random`
+
+### `deserializeFromTable`
+
+```lua
+--- @param table table
+--- @return Random
+function Random.deserializeFromTable(table)
+```
+
+- **Static:** Yes
+- #### Parameters:
+  - **table:** `table`
+- **Returns:** `Random`
+
+### `deserialize`
+
+```lua
+--- @param obj LocalObject
+--- @return Random
+function Random.deserialize(obj)
+```
+
+- **Static:** Yes
+- #### Parameters:
+  - **obj:** `LocalObject`
+- **Returns:** `Random`
+
+### `randomSeed`
+
+```lua
+--- @return integer
+function Random.randomSeed()
+```
+
+- **Static:** Yes
+- **Returns:** `integer`
+
+### `randomStringSeed`
+
+```lua
+--- @return string
+function Random.randomStringSeed()
+```
+
+- **Static:** Yes
+- **Returns:** `string`
