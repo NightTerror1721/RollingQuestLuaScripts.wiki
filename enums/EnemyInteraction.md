@@ -23,124 +23,150 @@
 
 ```lua
 ---@type number
-Spikes = 0
+EnemyInteraction.Spikes = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Lasers`
 
 ```lua
 ---@type number
-Lasers = 1
+EnemyInteraction.Lasers = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Teleports`
 
 ```lua
 ---@type number
-Teleports = 2
+EnemyInteraction.Teleports = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Buttons`
 
 ```lua
 ---@type number
-Buttons = 3
+EnemyInteraction.Buttons = 3
 ```
 
 - **Type:** `number`
+
+___
 
 ### `LightSensors`
 
 ```lua
 ---@type number
-LightSensors = 4
+EnemyInteraction.LightSensors = 4
 ```
 
 - **Type:** `number`
+
+___
 
 ### `DirectionRestrictions`
 
 ```lua
 ---@type number
-DirectionRestrictions = 5
+EnemyInteraction.DirectionRestrictions = 5
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Ice`
 
 ```lua
 ---@type number
-Ice = 6
+EnemyInteraction.Ice = 6
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Fire`
 
 ```lua
 ---@type number
-Fire = 7
+EnemyInteraction.Fire = 7
 ```
 
 - **Type:** `number`
+
+___
 
 ### `BreakingBlocks`
 
 ```lua
 ---@type number
-BreakingBlocks = 8
+EnemyInteraction.BreakingBlocks = 8
 ```
 
 - **Type:** `number`
+
+___
 
 ### `TrampsAndVents`
 
 ```lua
 ---@type number
-TrampsAndVents = 9
+EnemyInteraction.TrampsAndVents = 9
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Magnets`
 
 ```lua
 ---@type number
-Magnets = 10
+EnemyInteraction.Magnets = 10
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Rotators`
 
 ```lua
 ---@type number
-Rotators = 11
+EnemyInteraction.Rotators = 11
 ```
 
 - **Type:** `number`
+
+___
 
 ### `BallShield`
 
 ```lua
 ---@type number
-BallShield = 12
+EnemyInteraction.BallShield = 12
 ```
 
 - **Type:** `number`
+
+___
 
 ### `InvisibleBlocks`
 
 ```lua
 ---@type number
-InvisibleBlocks = 13
+EnemyInteraction.InvisibleBlocks = 13
 ```
 
 - **Type:** `number`

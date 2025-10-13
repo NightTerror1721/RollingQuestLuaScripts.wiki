@@ -8,300 +8,363 @@ Inherits from `Side`
 
 ```lua
 ---@type integer
-state
+SideMagnet.state
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `mode`
 
 ```lua
 ---@type integer
-mode
+SideMagnet.mode
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `beamDistance`
 
 ```lua
 ---@type integer
-beamDistance
+SideMagnet.beamDistance
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `beamChangeTime`
 
 ```lua
 ---@type number
-beamChangeTime
+SideMagnet.beamChangeTime
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+SideMagnet.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+SideMagnet.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+SideMagnet.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+SideMagnet.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+SideMagnet.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+SideMagnet.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `centerPosition`
 
 ```lua
 ---@type Vector3
-centerPosition
+SideMagnet.centerPosition
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `normalVector`
 
 ```lua
 ---@type Vector3
-normalVector
+SideMagnet.normalVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tangentVector`
 
 ```lua
 ---@type Vector3
-tangentVector
+SideMagnet.tangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `bitangentVector`
 
 ```lua
 ---@type Vector3
-bitangentVector
+SideMagnet.bitangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `block`
 
 ```lua
 ---@type Block
-block
+SideMagnet.block
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `blockSlot`
 
 ```lua
 ---@type BlockSlot
-blockSlot
+SideMagnet.blockSlot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `face`
 
 ```lua
 ---@type Face
-face
+SideMagnet.face
 ```
 
 - **Type:** `Face`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `faceName`
 
 ```lua
 ---@type string
-faceName
+SideMagnet.faceName
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `section`
 
 ```lua
 ---@type string
-section
+SideMagnet.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isIntangible`
 
 ```lua
 ---@type boolean
-isIntangible
+SideMagnet.isIntangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasJumpBan`
 
 ```lua
 ---@type boolean
-hasJumpBan
+SideMagnet.hasJumpBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasMoveBan`
 
 ```lua
 ---@type boolean
-hasMoveBan
+SideMagnet.hasMoveBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `item`
 
 ```lua
 ---@type Item
-item
+SideMagnet.item
 ```
 
 - **Type:** `Item`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasItem`
 
 ```lua
 ---@type boolean
-hasItem
+SideMagnet.hasItem
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `decoration`
 
 ```lua
 ---@type Decoration
-decoration
+SideMagnet.decoration
 ```
 
 - **Type:** `Decoration`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasDecoration`
 
 ```lua
 ---@type boolean
-hasDecoration
+SideMagnet.hasDecoration
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+SideMagnet.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+SideMagnet.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -314,6 +377,8 @@ function SideMagnet:changeToNextState()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `getAssociatedBasis`
 
@@ -328,6 +393,7 @@ function SideMagnet:getAssociatedBasis(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @param orientation integer
 --- @return Basis
@@ -339,6 +405,7 @@ function SideMagnet:getAssociatedBasis(orientation)
   - **orientation:** `integer`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @return Basis
 function SideMagnet:getAssociatedBasis()
@@ -346,6 +413,8 @@ function SideMagnet:getAssociatedBasis()
 
 - **Static:** No
 - **Returns:** `Basis`
+
+___
 
 ### `isDirectionBlocked`
 
@@ -360,6 +429,7 @@ function SideMagnet:isDirectionBlocked(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param orientation integer
 --- @return boolean
@@ -372,4 +442,99 @@ function SideMagnet:isDirectionBlocked(orientation)
 - **Returns:** `boolean`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function SideMagnet:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function SideMagnet:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function SideMagnet:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function SideMagnet:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function SideMagnet:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function SideMagnet:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function SideMagnet:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

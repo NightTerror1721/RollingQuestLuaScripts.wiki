@@ -6,183 +6,202 @@
 
 ```lua
 ---@type Campaign
-campaign
+CampaignEpisode.campaign
 ```
 
 - **Type:** `Campaign`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+CampaignEpisode.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `index`
 
 ```lua
 ---@type integer
-index
+CampaignEpisode.index
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `requiredFruitsToBonus`
 
 ```lua
 ---@type integer
-requiredFruitsToBonus
+CampaignEpisode.requiredFruitsToBonus
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `overrideMusic`
 
 ```lua
 ---@type string
-overrideMusic
+CampaignEpisode.overrideMusic
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `overrideTheme`
 
 ```lua
 ---@type string
-overrideTheme
+CampaignEpisode.overrideTheme
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `overrideThemeMode`
 
 ```lua
 ---@type ThemeMode?
-overrideThemeMode
+CampaignEpisode.overrideThemeMode
 ```
 
 - **Type:** `ThemeMode?`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `selectableBallsCount`
 
 ```lua
 ---@type integer
-selectableBallsCount
+CampaignEpisode.selectableBallsCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `unlockedNormalLevels`
 
 ```lua
 ---@type integer
-unlockedNormalLevels
+CampaignEpisode.unlockedNormalLevels
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `normalLevelsCount`
 
 ```lua
 ---@type integer
-normalLevelsCount
+CampaignEpisode.normalLevelsCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `bonusLevelsCount`
 
 ```lua
 ---@type integer
-bonusLevelsCount
+CampaignEpisode.bonusLevelsCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `secretLevelsCount`
 
 ```lua
 ---@type integer
-secretLevelsCount
+CampaignEpisode.secretLevelsCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `normalLevels`
 
 ```lua
 ---@type CampaignLevel[]
-normalLevels
+CampaignEpisode.normalLevels
 ```
 
 - **Type:** `CampaignLevel[]`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `bonusLevels`
 
 ```lua
 ---@type CampaignLevel[]
-bonusLevels
+CampaignEpisode.bonusLevels
 ```
 
 - **Type:** `CampaignLevel[]`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `secretLevels`
 
 ```lua
 ---@type CampaignLevel[]
-secretLevels
+CampaignEpisode.secretLevels
 ```
 
 - **Type:** `CampaignLevel[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isUnlocked`
 
 ```lua
 ---@type boolean
-isUnlocked
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `isLocked`
-
-```lua
----@type boolean
-isLocked
+CampaignEpisode.isUnlocked
 ```
 
 - **Type:** `boolean`
@@ -190,6 +209,17 @@ isLocked
 - **Static:** No
 
 ___
+
+### `isLocked`
+
+```lua
+---@type boolean
+CampaignEpisode.isLocked
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** No
 
 ## Methods
 
@@ -206,6 +236,8 @@ function CampaignEpisode:getNormalLevel(index)
   - **index:** `integer`
 - **Returns:** `CampaignLevel`
 
+___
+
 ### `getBonusLevel`
 
 ```lua
@@ -218,6 +250,8 @@ function CampaignEpisode:getBonusLevel(index)
 - #### Parameters:
   - **index:** `integer`
 - **Returns:** `CampaignLevel`
+
+___
 
 ### `getSecretLevel`
 
@@ -232,6 +266,8 @@ function CampaignEpisode:getSecretLevel(name)
   - **name:** `string`
 - **Returns:** `CampaignLevel`
 
+___
+
 ### `hasSecretLevel`
 
 ```lua
@@ -245,6 +281,8 @@ function CampaignEpisode:hasSecretLevel(name)
   - **name:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `getBonusLevelByNormalLevelIndex`
 
 ```lua
@@ -257,6 +295,3 @@ function CampaignEpisode:getBonusLevelByNormalLevelIndex(normalLevelIndex)
 - #### Parameters:
   - **normalLevelIndex:** `integer`
 - **Returns:** `CampaignLevel`
-
-___
-___

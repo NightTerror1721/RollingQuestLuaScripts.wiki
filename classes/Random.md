@@ -1,7 +1,5 @@
 ﻿# Class `Random`
 
-___
-
 ## Methods
 
 ### `nextInteger`
@@ -14,6 +12,7 @@ function Random:nextInteger()
 - **Static:** No
 - **Returns:** `integer`
 
+___
 ```lua
 --- @param minInclusive integer
 --- @param maxInclusive integer
@@ -27,6 +26,7 @@ function Random:nextInteger(minInclusive, maxInclusive)
   - **maxInclusive:** `integer`
 - **Returns:** `integer`
 
+___
 ```lua
 --- @param maxInclusive integer
 --- @return integer
@@ -38,6 +38,8 @@ function Random:nextInteger(maxInclusive)
   - **maxInclusive:** `integer`
 - **Returns:** `integer`
 
+___
+
 ### `nextNumber`
 
 ```lua
@@ -48,6 +50,7 @@ function Random:nextNumber()
 - **Static:** No
 - **Returns:** `number`
 
+___
 ```lua
 --- @param minInclusive number
 --- @param maxExclusive number
@@ -61,6 +64,7 @@ function Random:nextNumber(minInclusive, maxExclusive)
   - **maxExclusive:** `number`
 - **Returns:** `number`
 
+___
 ```lua
 --- @param maxExclusive number
 --- @return number
@@ -72,6 +76,8 @@ function Random:nextNumber(maxExclusive)
   - **maxExclusive:** `number`
 - **Returns:** `number`
 
+___
+
 ### `nextGaussian`
 
 ```lua
@@ -82,6 +88,8 @@ function Random:nextGaussian()
 - **Static:** No
 - **Returns:** `number`
 
+___
+
 ### `nextBoolean`
 
 ```lua
@@ -91,6 +99,8 @@ function Random:nextBoolean()
 
 - **Static:** No
 - **Returns:** `boolean`
+
+___
 
 ### `shuffle`
 
@@ -105,6 +115,8 @@ function Random:shuffle(table)
   - **table:** `table`
 - **Returns:** `any`
 
+___
+
 ### `nextElement`
 
 ```lua
@@ -117,6 +129,8 @@ function Random:nextElement(table)
 - #### Parameters:
   - **table:** `table`
 - **Returns:** `any`
+
+___
 
 ### `nextIndex`
 
@@ -131,6 +145,8 @@ function Random:nextIndex(table)
   - **table:** `table`
 - **Returns:** `integer`
 
+___
+
 ### `serializeToTable`
 
 ```lua
@@ -141,6 +157,8 @@ function Random:serializeToTable()
 - **Static:** No
 - **Returns:** `table`
 
+___
+
 ### `serialize`
 
 ```lua
@@ -150,9 +168,6 @@ function Random:serialize()
 
 - **Static:** No
 - **Returns:** `LocalObject`
-
-___
-___
 
 ## Static Methods
 
@@ -166,6 +181,7 @@ function Random.new()
 - **Static:** Yes
 - **Returns:** `Random`
 
+___
 ```lua
 --- @param seed integer
 --- @return Random
@@ -177,6 +193,7 @@ function Random.new(seed)
   - **seed:** `integer`
 - **Returns:** `Random`
 
+___
 ```lua
 --- @param seed string
 --- @return Random
@@ -187,6 +204,8 @@ function Random.new(seed)
 - #### Parameters:
   - **seed:** `string`
 - **Returns:** `Random`
+
+___
 
 ### `deserializeFromTable`
 
@@ -201,6 +220,8 @@ function Random.deserializeFromTable(table)
   - **table:** `table`
 - **Returns:** `Random`
 
+___
+
 ### `deserialize`
 
 ```lua
@@ -214,6 +235,8 @@ function Random.deserialize(obj)
   - **obj:** `LocalObject`
 - **Returns:** `Random`
 
+___
+
 ### `randomSeed`
 
 ```lua
@@ -223,6 +246,8 @@ function Random.randomSeed()
 
 - **Static:** Yes
 - **Returns:** `integer`
+
+___
 
 ### `randomStringSeed`
 

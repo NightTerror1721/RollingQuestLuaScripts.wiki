@@ -1,7 +1,5 @@
 ﻿# Class `LocalData`
 
-___
-
 ## Methods
 
 ### `delete`
@@ -16,6 +14,8 @@ function LocalData:delete(key)
 - #### Parameters:
   - **key:** `string`
 - **Returns:** `any`
+
+___
 
 ### `setBool`
 
@@ -32,6 +32,8 @@ function LocalData:setBool(key, value)
   - **value:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `setInteger`
 
 ```lua
@@ -46,6 +48,8 @@ function LocalData:setInteger(key, value)
   - **key:** `string`
   - **value:** `integer`
 - **Returns:** `any`
+
+___
 
 ### `setNumber`
 
@@ -62,6 +66,8 @@ function LocalData:setNumber(key, value)
   - **value:** `number`
 - **Returns:** `any`
 
+___
+
 ### `setString`
 
 ```lua
@@ -76,6 +82,8 @@ function LocalData:setString(key, value)
   - **key:** `string`
   - **value:** `string`
 - **Returns:** `any`
+
+___
 
 ### `setTable`
 
@@ -92,6 +100,8 @@ function LocalData:setTable(key, table)
   - **table:** `table`
 - **Returns:** `any`
 
+___
+
 ### `exists`
 
 ```lua
@@ -104,6 +114,8 @@ function LocalData:exists(key)
 - #### Parameters:
   - **key:** `string`
 - **Returns:** `boolean`
+
+___
 
 ### `existsAsType`
 
@@ -120,6 +132,8 @@ function LocalData:existsAsType(key, sType)
   - **sType:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `getBool`
 
 ```lua
@@ -134,6 +148,8 @@ function LocalData:getBool(key, defaultValue)
   - **key:** `string`
   - **defaultValue:** `boolean`
 - **Returns:** `boolean`
+
+___
 
 ### `getInteger`
 
@@ -150,6 +166,8 @@ function LocalData:getInteger(key, defaultValue)
   - **defaultValue:** `integer`
 - **Returns:** `integer`
 
+___
+
 ### `getNumber`
 
 ```lua
@@ -164,6 +182,8 @@ function LocalData:getNumber(key, defaultValue)
   - **key:** `string`
   - **defaultValue:** `number`
 - **Returns:** `number`
+
+___
 
 ### `getString`
 
@@ -180,6 +200,8 @@ function LocalData:getString(key, defaultValue)
   - **defaultValue:** `string`
 - **Returns:** `string`
 
+___
+
 ### `getTable`
 
 ```lua
@@ -195,6 +217,7 @@ function LocalData:getTable(key, defaultValue)
   - **defaultValue:** `table`
 - **Returns:** `table`
 
+___
 ```lua
 --- @param key string
 --- @return table
@@ -205,6 +228,3 @@ function LocalData:getTable(key)
 - #### Parameters:
   - **key:** `string`
 - **Returns:** `table`
-
-___
-___

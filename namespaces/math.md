@@ -7,19 +7,7 @@
 ```lua
 --- static
 ---@type number
-.huge
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `pi`
-
-```lua
---- static
----@type number
-.pi
+huge
 ```
 
 - **Type:** `number`
@@ -27,6 +15,18 @@
 - **Static:** Yes
 
 ___
+
+### `pi`
+
+```lua
+--- static
+---@type number
+pi
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** Yes
 
 ## Functions
 
@@ -43,6 +43,8 @@ function abs(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `acos`
 
 ```lua
@@ -55,6 +57,8 @@ function acos(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `asin`
 
@@ -69,6 +73,8 @@ function asin(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `atan`
 
 ```lua
@@ -81,6 +87,8 @@ function atan(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `atan2`
 
@@ -97,6 +105,8 @@ function atan2(x, y)
   - **y:** `number`
 - **Returns:** `number`
 
+___
+
 ### `ceil`
 
 ```lua
@@ -109,6 +119,8 @@ function ceil(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `cos`
 
@@ -123,6 +135,8 @@ function cos(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `cosh`
 
 ```lua
@@ -135,6 +149,8 @@ function cosh(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `deg`
 
@@ -149,6 +165,8 @@ function deg(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `exp`
 
 ```lua
@@ -162,6 +180,8 @@ function exp(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `floor`
 
 ```lua
@@ -174,6 +194,8 @@ function floor(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `fmod`
 
@@ -190,6 +212,8 @@ function fmod(x, y)
   - **y:** `number`
 - **Returns:** `number`
 
+___
+
 ### `frexp`
 
 ```lua
@@ -202,6 +226,8 @@ function frexp(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `idexp`
 
@@ -218,6 +244,8 @@ function idexp(m, e)
   - **e:** `number`
 - **Returns:** `number`
 
+___
+
 ### `log`
 
 ```lua
@@ -230,6 +258,8 @@ function log(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `max`
 
@@ -246,6 +276,8 @@ function max(x, others)
   - **others:** `number`
 - **Returns:** `number`
 
+___
+
 ### `min`
 
 ```lua
@@ -261,6 +293,8 @@ function min(x, others)
   - **others:** `number`
 - **Returns:** `number`
 
+___
+
 ### `modf`
 
 ```lua
@@ -273,6 +307,8 @@ function modf(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `pow`
 
@@ -289,6 +325,8 @@ function pow(x, y)
   - **y:** `number`
 - **Returns:** `number`
 
+___
+
 ### `rad`
 
 ```lua
@@ -301,6 +339,8 @@ function rad(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `random`
 
@@ -317,6 +357,8 @@ function random(m?, n?)
   - **n?:** `number`
 - **Returns:** `number`
 
+___
+
 ### `randomseed`
 
 ```lua
@@ -329,6 +371,8 @@ function randomseed(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `sin`
 
@@ -343,6 +387,8 @@ function sin(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `sinh`
 
 ```lua
@@ -355,6 +401,8 @@ function sinh(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
+
+___
 
 ### `sqrt`
 
@@ -369,6 +417,8 @@ function sqrt(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `tan`
 
 ```lua
@@ -382,6 +432,8 @@ function tan(x)
   - **x:** `number`
 - **Returns:** `number`
 
+___
+
 ### `tanh`
 
 ```lua
@@ -394,5 +446,3 @@ function tanh(x)
 - #### Parameters:
   - **x:** `number`
 - **Returns:** `number`
-
-___

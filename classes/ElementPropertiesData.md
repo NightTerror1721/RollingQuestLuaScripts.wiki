@@ -1,7 +1,5 @@
 ﻿# Class `ElementPropertiesData`
 
-___
-
 ## Methods
 
 ### `setIntegerProperty`
@@ -19,6 +17,8 @@ function ElementPropertiesData:setIntegerProperty(name, value)
   - **value:** `integer`
 - **Returns:** `any`
 
+___
+
 ### `setFloatProperty`
 
 ```lua
@@ -33,6 +33,8 @@ function ElementPropertiesData:setFloatProperty(name, value)
   - **name:** `string`
   - **value:** `number`
 - **Returns:** `any`
+
+___
 
 ### `setStringProperty`
 
@@ -49,6 +51,8 @@ function ElementPropertiesData:setStringProperty(name, value)
   - **value:** `string`
 - **Returns:** `any`
 
+___
+
 ### `setBooleanProperty`
 
 ```lua
@@ -63,6 +67,8 @@ function ElementPropertiesData:setBooleanProperty(name, value)
   - **name:** `string`
   - **value:** `boolean`
 - **Returns:** `any`
+
+___
 
 ### `setEnumProperty`
 
@@ -79,6 +85,8 @@ function ElementPropertiesData:setEnumProperty(name, value)
   - **value:** `string`
 - **Returns:** `any`
 
+___
+
 ### `setEnumOrdinalProperty`
 
 ```lua
@@ -94,6 +102,8 @@ function ElementPropertiesData:setEnumOrdinalProperty(name, value)
   - **value:** `integer`
 - **Returns:** `any`
 
+___
+
 ### `getIntegerProperty`
 
 ```lua
@@ -106,6 +116,8 @@ function ElementPropertiesData:getIntegerProperty(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `integer`
+
+___
 
 ### `getFloatProperty`
 
@@ -120,6 +132,8 @@ function ElementPropertiesData:getFloatProperty(name)
   - **name:** `string`
 - **Returns:** `number`
 
+___
+
 ### `getStringProperty`
 
 ```lua
@@ -132,6 +146,8 @@ function ElementPropertiesData:getStringProperty(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `string`
+
+___
 
 ### `getBooleanProperty`
 
@@ -146,6 +162,8 @@ function ElementPropertiesData:getBooleanProperty(name)
   - **name:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `getEnumProperty`
 
 ```lua
@@ -159,6 +177,8 @@ function ElementPropertiesData:getEnumProperty(name)
   - **name:** `string`
 - **Returns:** `string`
 
+___
+
 ### `getEnumOrdinalProperty`
 
 ```lua
@@ -171,6 +191,3 @@ function ElementPropertiesData:getEnumOrdinalProperty(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `integer`
-
-___
-___

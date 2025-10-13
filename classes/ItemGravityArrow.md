@@ -8,179 +8,220 @@ Inherits from `Item`
 
 ```lua
 ---@type WorldDirection
-direction
+ItemGravityArrow.direction
 ```
 
 - **Type:** `WorldDirection`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+ItemGravityArrow.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+ItemGravityArrow.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+ItemGravityArrow.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+ItemGravityArrow.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+ItemGravityArrow.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `basis`
 
 ```lua
 ---@type Basis
-basis
+ItemGravityArrow.basis
 ```
 
 - **Type:** `Basis`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+ItemGravityArrow.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+ItemGravityArrow.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isEnabled`
 
 ```lua
 ---@type boolean
-isEnabled
+ItemGravityArrow.isEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isTreasure`
 
 ```lua
 ---@type boolean
-isTreasure
+ItemGravityArrow.isTreasure
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isKey`
 
 ```lua
 ---@type boolean
-isKey
+ItemGravityArrow.isKey
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isFruit`
 
 ```lua
 ---@type boolean
-isFruit
+ItemGravityArrow.isFruit
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `treasureScore`
 
 ```lua
 ---@type integer
-treasureScore
+ItemGravityArrow.treasureScore
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `developerModeOnly`
 
 ```lua
 ---@type boolean
-developerModeOnly
+ItemGravityArrow.developerModeOnly
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+ItemGravityArrow.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+ItemGravityArrow.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -197,6 +238,8 @@ function ItemGravityArrow:collect(collectorBall)
   - **collectorBall:** `Ball`
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -206,6 +249,8 @@ function ItemGravityArrow:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -218,4 +263,99 @@ function ItemGravityArrow:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function ItemGravityArrow:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function ItemGravityArrow:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function ItemGravityArrow:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function ItemGravityArrow:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function ItemGravityArrow:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function ItemGravityArrow:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function ItemGravityArrow:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

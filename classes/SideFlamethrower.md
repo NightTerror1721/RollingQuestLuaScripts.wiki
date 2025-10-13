@@ -8,322 +8,389 @@ Inherits from `Side`
 
 ```lua
 ---@type integer
-currentPatternIndex
+SideFlamethrower.currentPatternIndex
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `currentPatternSymbol`
 
 ```lua
 ---@type string
-currentPatternSymbol
+SideFlamethrower.currentPatternSymbol
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `pattern`
 
 ```lua
 ---@type string
-pattern
+SideFlamethrower.pattern
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `initialPatternIndex`
 
 ```lua
 ---@type integer
-initialPatternIndex
+SideFlamethrower.initialPatternIndex
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `distance`
 
 ```lua
 ---@type integer
-distance
+SideFlamethrower.distance
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `speed`
 
 ```lua
 ---@type number
-speed
+SideFlamethrower.speed
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+SideFlamethrower.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+SideFlamethrower.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+SideFlamethrower.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+SideFlamethrower.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+SideFlamethrower.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+SideFlamethrower.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `centerPosition`
 
 ```lua
 ---@type Vector3
-centerPosition
+SideFlamethrower.centerPosition
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `normalVector`
 
 ```lua
 ---@type Vector3
-normalVector
+SideFlamethrower.normalVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tangentVector`
 
 ```lua
 ---@type Vector3
-tangentVector
+SideFlamethrower.tangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `bitangentVector`
 
 ```lua
 ---@type Vector3
-bitangentVector
+SideFlamethrower.bitangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `block`
 
 ```lua
 ---@type Block
-block
+SideFlamethrower.block
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `blockSlot`
 
 ```lua
 ---@type BlockSlot
-blockSlot
+SideFlamethrower.blockSlot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `face`
 
 ```lua
 ---@type Face
-face
+SideFlamethrower.face
 ```
 
 - **Type:** `Face`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `faceName`
 
 ```lua
 ---@type string
-faceName
+SideFlamethrower.faceName
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `section`
 
 ```lua
 ---@type string
-section
+SideFlamethrower.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isIntangible`
 
 ```lua
 ---@type boolean
-isIntangible
+SideFlamethrower.isIntangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasJumpBan`
 
 ```lua
 ---@type boolean
-hasJumpBan
+SideFlamethrower.hasJumpBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasMoveBan`
 
 ```lua
 ---@type boolean
-hasMoveBan
+SideFlamethrower.hasMoveBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `item`
 
 ```lua
 ---@type Item
-item
+SideFlamethrower.item
 ```
 
 - **Type:** `Item`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasItem`
 
 ```lua
 ---@type boolean
-hasItem
+SideFlamethrower.hasItem
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `decoration`
 
 ```lua
 ---@type Decoration
-decoration
+SideFlamethrower.decoration
 ```
 
 - **Type:** `Decoration`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasDecoration`
 
 ```lua
 ---@type boolean
-hasDecoration
+SideFlamethrower.hasDecoration
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+SideFlamethrower.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+SideFlamethrower.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -340,6 +407,7 @@ function SideFlamethrower:getAssociatedBasis(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @param orientation integer
 --- @return Basis
@@ -351,6 +419,7 @@ function SideFlamethrower:getAssociatedBasis(orientation)
   - **orientation:** `integer`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @return Basis
 function SideFlamethrower:getAssociatedBasis()
@@ -358,6 +427,8 @@ function SideFlamethrower:getAssociatedBasis()
 
 - **Static:** No
 - **Returns:** `Basis`
+
+___
 
 ### `isDirectionBlocked`
 
@@ -372,6 +443,7 @@ function SideFlamethrower:isDirectionBlocked(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param orientation integer
 --- @return boolean
@@ -384,4 +456,99 @@ function SideFlamethrower:isDirectionBlocked(orientation)
 - **Returns:** `boolean`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function SideFlamethrower:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function SideFlamethrower:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function SideFlamethrower:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function SideFlamethrower:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function SideFlamethrower:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function SideFlamethrower:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function SideFlamethrower:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

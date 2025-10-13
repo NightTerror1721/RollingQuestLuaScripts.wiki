@@ -6,91 +6,103 @@
 
 ```lua
 ---@type EnemyInteraction[]
-interactions
+EnemyData.interactions
 ```
 
 - **Type:** `EnemyInteraction[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `initialPosition`
 
 ```lua
 ---@type BlockLocation
-initialPosition
+EnemyData.initialPosition
 ```
 
 - **Type:** `BlockLocation`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `elem`
 
 ```lua
 ---@type EnemyData
-elem
+EnemyData.elem
 ```
 
 - **Type:** `EnemyData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `template`
 
 ```lua
 ---@type string
-template
+EnemyData.template
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptRef`
 
 ```lua
 ---@type string
-scriptRef
+EnemyData.scriptRef
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptTag`
 
 ```lua
 ---@type string
-scriptTag
+EnemyData.scriptTag
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `scriptVars`
 
 ```lua
 ---@type ScriptVariables
-scriptVars
+EnemyData.scriptVars
 ```
 
 - **Type:** `ScriptVariables`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type ElementPropertiesData
-properties
+EnemyData.properties
 ```
 
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -107,6 +119,8 @@ function EnemyData:enableInteraction(interaction)
   - **interaction:** `EnemyInteraction`
 - **Returns:** `any`
 
+___
+
 ### `disableInteraction`
 
 ```lua
@@ -119,6 +133,8 @@ function EnemyData:disableInteraction(interaction)
 - #### Parameters:
   - **interaction:** `EnemyInteraction`
 - **Returns:** `any`
+
+___
 
 ### `setInteractionEnabled`
 
@@ -135,6 +151,8 @@ function EnemyData:setInteractionEnabled(interaction, enabled)
   - **enabled:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `isInteractionEnabled`
 
 ```lua
@@ -147,6 +165,3 @@ function EnemyData:isInteractionEnabled(interaction)
 - #### Parameters:
   - **interaction:** `EnemyInteraction`
 - **Returns:** `boolean`
-
-___
-___

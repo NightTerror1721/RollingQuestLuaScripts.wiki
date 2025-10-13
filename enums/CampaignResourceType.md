@@ -14,43 +14,51 @@
 
 ```lua
 ---@type number
-Unknown = 0
+CampaignResourceType.Unknown = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Binary`
 
 ```lua
 ---@type number
-Binary = 1
+CampaignResourceType.Binary = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Text`
 
 ```lua
 ---@type number
-Text = 2
+CampaignResourceType.Text = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Json`
 
 ```lua
 ---@type number
-Json = 3
+CampaignResourceType.Json = 3
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Image`
 
 ```lua
 ---@type number
-Image = 4
+CampaignResourceType.Image = 4
 ```
 
 - **Type:** `number`

@@ -7,12 +7,9 @@
 ```lua
 --- static
 ---@type table<string, any>
-tagged
+Elements.tagged
 ```
 
 - **Type:** `table<string, any>`
 - **Read\-only:** Yes
 - **Static:** Yes
-
-___
-___

@@ -4,260 +4,315 @@ Inherits from `Side`
 
 ## Properties
 
+### `type`
+
+```lua
+---@type EntityType
+SideSand.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+SideSand.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+SideSand.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+SideSand.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+SideSand.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+SideSand.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `centerPosition`
 
 ```lua
 ---@type Vector3
-centerPosition
+SideSand.centerPosition
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `normalVector`
 
 ```lua
 ---@type Vector3
-normalVector
+SideSand.normalVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tangentVector`
 
 ```lua
 ---@type Vector3
-tangentVector
+SideSand.tangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `bitangentVector`
 
 ```lua
 ---@type Vector3
-bitangentVector
+SideSand.bitangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `block`
 
 ```lua
 ---@type Block
-block
+SideSand.block
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `blockSlot`
 
 ```lua
 ---@type BlockSlot
-blockSlot
+SideSand.blockSlot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `face`
 
 ```lua
 ---@type Face
-face
+SideSand.face
 ```
 
 - **Type:** `Face`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `faceName`
 
 ```lua
 ---@type string
-faceName
+SideSand.faceName
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `section`
 
 ```lua
 ---@type string
-section
+SideSand.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isIntangible`
 
 ```lua
 ---@type boolean
-isIntangible
+SideSand.isIntangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasJumpBan`
 
 ```lua
 ---@type boolean
-hasJumpBan
+SideSand.hasJumpBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasMoveBan`
 
 ```lua
 ---@type boolean
-hasMoveBan
+SideSand.hasMoveBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `item`
 
 ```lua
 ---@type Item
-item
+SideSand.item
 ```
 
 - **Type:** `Item`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasItem`
 
 ```lua
 ---@type boolean
-hasItem
+SideSand.hasItem
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `decoration`
 
 ```lua
 ---@type Decoration
-decoration
+SideSand.decoration
 ```
 
 - **Type:** `Decoration`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasDecoration`
 
 ```lua
 ---@type boolean
-hasDecoration
+SideSand.hasDecoration
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+SideSand.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+SideSand.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -274,6 +329,7 @@ function SideSand:getAssociatedBasis(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @param orientation integer
 --- @return Basis
@@ -285,6 +341,7 @@ function SideSand:getAssociatedBasis(orientation)
   - **orientation:** `integer`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @return Basis
 function SideSand:getAssociatedBasis()
@@ -292,6 +349,8 @@ function SideSand:getAssociatedBasis()
 
 - **Static:** No
 - **Returns:** `Basis`
+
+___
 
 ### `isDirectionBlocked`
 
@@ -306,6 +365,7 @@ function SideSand:isDirectionBlocked(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param orientation integer
 --- @return boolean
@@ -318,4 +378,99 @@ function SideSand:isDirectionBlocked(orientation)
 - **Returns:** `boolean`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function SideSand:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function SideSand:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function SideSand:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function SideSand:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function SideSand:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function SideSand:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function SideSand:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

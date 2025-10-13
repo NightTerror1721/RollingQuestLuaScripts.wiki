@@ -4,260 +4,315 @@ Inherits from `Side`
 
 ## Properties
 
+### `type`
+
+```lua
+---@type EntityType
+SideNormal.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+SideNormal.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+SideNormal.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+SideNormal.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+SideNormal.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+SideNormal.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `centerPosition`
 
 ```lua
 ---@type Vector3
-centerPosition
+SideNormal.centerPosition
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `normalVector`
 
 ```lua
 ---@type Vector3
-normalVector
+SideNormal.normalVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tangentVector`
 
 ```lua
 ---@type Vector3
-tangentVector
+SideNormal.tangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `bitangentVector`
 
 ```lua
 ---@type Vector3
-bitangentVector
+SideNormal.bitangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `block`
 
 ```lua
 ---@type Block
-block
+SideNormal.block
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `blockSlot`
 
 ```lua
 ---@type BlockSlot
-blockSlot
+SideNormal.blockSlot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `face`
 
 ```lua
 ---@type Face
-face
+SideNormal.face
 ```
 
 - **Type:** `Face`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `faceName`
 
 ```lua
 ---@type string
-faceName
+SideNormal.faceName
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `section`
 
 ```lua
 ---@type string
-section
+SideNormal.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isIntangible`
 
 ```lua
 ---@type boolean
-isIntangible
+SideNormal.isIntangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasJumpBan`
 
 ```lua
 ---@type boolean
-hasJumpBan
+SideNormal.hasJumpBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasMoveBan`
 
 ```lua
 ---@type boolean
-hasMoveBan
+SideNormal.hasMoveBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `item`
 
 ```lua
 ---@type Item
-item
+SideNormal.item
 ```
 
 - **Type:** `Item`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasItem`
 
 ```lua
 ---@type boolean
-hasItem
+SideNormal.hasItem
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `decoration`
 
 ```lua
 ---@type Decoration
-decoration
+SideNormal.decoration
 ```
 
 - **Type:** `Decoration`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasDecoration`
 
 ```lua
 ---@type boolean
-hasDecoration
+SideNormal.hasDecoration
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+SideNormal.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+SideNormal.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -274,6 +329,7 @@ function SideNormal:getAssociatedBasis(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @param orientation integer
 --- @return Basis
@@ -285,6 +341,7 @@ function SideNormal:getAssociatedBasis(orientation)
   - **orientation:** `integer`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @return Basis
 function SideNormal:getAssociatedBasis()
@@ -292,6 +349,8 @@ function SideNormal:getAssociatedBasis()
 
 - **Static:** No
 - **Returns:** `Basis`
+
+___
 
 ### `isDirectionBlocked`
 
@@ -306,6 +365,7 @@ function SideNormal:isDirectionBlocked(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param orientation integer
 --- @return boolean
@@ -318,4 +378,99 @@ function SideNormal:isDirectionBlocked(orientation)
 - **Returns:** `boolean`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function SideNormal:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function SideNormal:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function SideNormal:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function SideNormal:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function SideNormal:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function SideNormal:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function SideNormal:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

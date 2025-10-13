@@ -6,63 +6,68 @@
 
 ```lua
 ---@type number
-grayscale
+Color.grayscale
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `linear`
 
 ```lua
 ---@type Color
-linear
+Color.linear
 ```
 
 - **Type:** `Color`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `gamma`
 
 ```lua
 ---@type Color
-gamma
+Color.gamma
 ```
 
 - **Type:** `Color`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `maxColorComponent`
 
 ```lua
 ---@type number
-maxColorComponent
+Color.maxColorComponent
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `[][integer]: number`
 
 ```lua
 ---@param index integer
 ---@return number
-function __index(index)
+function Color.__index(index)
 
 ---@param index integer
 ---@param value number
-function __newindex(index, value)
+function Color.__newindex(index, value)
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
-
-___
-___
 
 ## Static Properties
 
@@ -71,127 +76,7 @@ ___
 ```lua
 --- static
 ---@type Color
-red
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `green`
-
-```lua
---- static
----@type Color
-green
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `blue`
-
-```lua
---- static
----@type Color
-blue
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `white`
-
-```lua
---- static
----@type Color
-white
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `black`
-
-```lua
---- static
----@type Color
-black
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `yellow`
-
-```lua
---- static
----@type Color
-yellow
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `cyan`
-
-```lua
---- static
----@type Color
-cyan
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `magenta`
-
-```lua
---- static
----@type Color
-magenta
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `gray`
-
-```lua
---- static
----@type Color
-gray
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `grey`
-
-```lua
---- static
----@type Color
-grey
-```
-
-- **Type:** `Color`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `clear`
-
-```lua
---- static
----@type Color
-clear
+Color.red
 ```
 
 - **Type:** `Color`
@@ -199,6 +84,144 @@ clear
 - **Static:** Yes
 
 ___
+
+### `green`
+
+```lua
+--- static
+---@type Color
+Color.green
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `blue`
+
+```lua
+--- static
+---@type Color
+Color.blue
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `white`
+
+```lua
+--- static
+---@type Color
+Color.white
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `black`
+
+```lua
+--- static
+---@type Color
+Color.black
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `yellow`
+
+```lua
+--- static
+---@type Color
+Color.yellow
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `cyan`
+
+```lua
+--- static
+---@type Color
+Color.cyan
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `magenta`
+
+```lua
+--- static
+---@type Color
+Color.magenta
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `gray`
+
+```lua
+--- static
+---@type Color
+Color.gray
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `grey`
+
+```lua
+--- static
+---@type Color
+Color.grey
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `clear`
+
+```lua
+--- static
+---@type Color
+Color.clear
+```
+
+- **Type:** `Color`
+- **Read\-only:** Yes
+- **Static:** Yes
 
 ## Static Methods
 
@@ -212,6 +235,7 @@ function Color.new()
 - **Static:** Yes
 - **Returns:** `Color`
 
+___
 ```lua
 --- @param r number
 --- @param g number
@@ -227,6 +251,7 @@ function Color.new(r, g, b)
   - **b:** `number`
 - **Returns:** `Color`
 
+___
 ```lua
 --- @param r number
 --- @param g number
@@ -244,6 +269,8 @@ function Color.new(r, g, b, a)
   - **a:** `number`
 - **Returns:** `Color`
 
+___
+
 ### `lerp`
 
 ```lua
@@ -260,6 +287,8 @@ function Color.lerp(a, b, t)
   - **b:** `Color`
   - **t:** `number`
 - **Returns:** `Color`
+
+___
 
 ### `lerpUnclamped`
 

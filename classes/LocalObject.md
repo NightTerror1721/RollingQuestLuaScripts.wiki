@@ -6,29 +6,29 @@
 
 ```lua
 ---@type integer
-count
+LocalObject.count
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `[][string]: nil|number|string|boolean|LocalArray|LocalObject`
 
 ```lua
 ---@param index string
 ---@return nil|number|string|boolean|LocalArray|LocalObject
-function __index(index)
+function LocalObject.__index(index)
 
 ---@param index string
 ---@param value nil|number|string|boolean|LocalArray|LocalObject
-function __newindex(index, value)
+function LocalObject.__newindex(index, value)
 ```
 
 - **Type:** `nil|number|string|boolean|LocalArray|LocalObject`
 - **Read\-only:** No
-
-___
 
 ## Methods
 
@@ -47,6 +47,8 @@ function LocalObject:add(key, value)
   - **value:** `nil|number|string|boolean|LocalArray|LocalObject`
 - **Returns:** `any`
 
+___
+
 ### `get`
 
 ```lua
@@ -59,6 +61,8 @@ function LocalObject:get(key)
 - #### Parameters:
   - **key:** `string`
 - **Returns:** `nil|number|string|boolean|LocalArray|LocalObject`
+
+___
 
 ### `hasKey`
 
@@ -73,6 +77,8 @@ function LocalObject:hasKey(key)
   - **key:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `remove`
 
 ```lua
@@ -86,6 +92,8 @@ function LocalObject:remove(key)
   - **key:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `clear`
 
 ```lua
@@ -96,6 +104,8 @@ function LocalObject:clear()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `clone`
 
 ```lua
@@ -105,9 +115,6 @@ function LocalObject:clone()
 
 - **Static:** No
 - **Returns:** `nil|number|string|boolean|LocalArray|LocalObject`
-
-___
-___
 
 ## Static Methods
 
@@ -120,6 +127,8 @@ function LocalObject.new()
 
 - **Static:** Yes
 - **Returns:** `LocalObject`
+
+___
 
 ### `newFrom`
 
@@ -134,6 +143,7 @@ function LocalObject.newFrom(obj)
   - **obj:** `LocalObject`
 - **Returns:** `LocalObject`
 
+___
 ```lua
 --- @param table table
 --- @return LocalObject

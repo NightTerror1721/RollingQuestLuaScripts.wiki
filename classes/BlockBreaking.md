@@ -8,344 +8,415 @@ Inherits from `Block`
 
 ```lua
 ---@type boolean
-isBroken
+BlockBreaking.isBroken
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+BlockBreaking.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+BlockBreaking.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+BlockBreaking.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+BlockBreaking.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+BlockBreaking.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+BlockBreaking.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+BlockBreaking.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upSide`
 
 ```lua
 ---@type Side
-upSide
+BlockBreaking.upSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downSide`
 
 ```lua
 ---@type Side
-downSide
+BlockBreaking.downSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftSide`
 
 ```lua
 ---@type Side
-leftSide
+BlockBreaking.leftSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightSide`
 
 ```lua
 ---@type Side
-rightSide
+BlockBreaking.rightSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontSide`
 
 ```lua
 ---@type Side
-frontSide
+BlockBreaking.frontSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backSide`
 
 ```lua
 ---@type Side
-backSide
+BlockBreaking.backSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sides`
 
 ```lua
 ---@type Side[]
-sides
+BlockBreaking.sides
 ```
 
 - **Type:** `Side[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `neighbors`
 
 ```lua
 ---@type Block[]
-neighbors
+BlockBreaking.neighbors
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `adjacent`
 
 ```lua
 ---@type Block[]
-adjacent
+BlockBreaking.adjacent
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upNeighbor`
 
 ```lua
 ---@type Block
-upNeighbor
+BlockBreaking.upNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downNeighbor`
 
 ```lua
 ---@type Block
-downNeighbor
+BlockBreaking.downNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightNeighbor`
 
 ```lua
 ---@type Block
-rightNeighbor
+BlockBreaking.rightNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftNeighbor`
 
 ```lua
 ---@type Block
-leftNeighbor
+BlockBreaking.leftNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontNeighbor`
 
 ```lua
 ---@type Block
-frontNeighbor
+BlockBreaking.frontNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backNeighbor`
 
 ```lua
 ---@type Block
-backNeighbor
+BlockBreaking.backNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+BlockBreaking.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isVisited`
 
 ```lua
 ---@type boolean
-isVisited
+BlockBreaking.isVisited
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isMoving`
 
 ```lua
 ---@type boolean
-isMoving
+BlockBreaking.isMoving
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingSpeed`
 
 ```lua
 ---@type number
-movingSpeed
+BlockBreaking.movingSpeed
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingDirection`
 
 ```lua
 ---@type Vector3
-movingDirection
+BlockBreaking.movingDirection
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isInMovingRest`
 
 ```lua
 ---@type boolean
-isInMovingRest
+BlockBreaking.isInMovingRest
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `intangible`
 
 ```lua
 ---@type boolean
-intangible
+BlockBreaking.intangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+BlockBreaking.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+BlockBreaking.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -358,6 +429,8 @@ function BlockBreaking:breakBlock()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `getSide`
 
@@ -372,6 +445,8 @@ function BlockBreaking:getSide(face)
   - **face:** `Face`
 - **Returns:** `Side`
 
+___
+
 ### `markAsVisited`
 
 ```lua
@@ -382,6 +457,8 @@ function BlockBreaking:markAsVisited()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -391,6 +468,8 @@ function BlockBreaking:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -403,4 +482,99 @@ function BlockBreaking:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function BlockBreaking:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function BlockBreaking:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function BlockBreaking:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function BlockBreaking:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function BlockBreaking:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function BlockBreaking:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function BlockBreaking:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

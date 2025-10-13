@@ -6,88 +6,89 @@
 
 ```lua
 ---@type number
-x
+Quaternion.x
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `y`
 
 ```lua
 ---@type number
-y
+Quaternion.y
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `z`
 
 ```lua
 ---@type number
-z
+Quaternion.z
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `w`
 
 ```lua
 ---@type number
-w
+Quaternion.w
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `[][integer]: number`
 
 ```lua
 ---@param index integer
 ---@return number
-function __index(index)
+function Quaternion.__index(index)
 
 ---@param index integer
 ---@param value number
-function __newindex(index, value)
+function Quaternion.__newindex(index, value)
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 
+___
+
 ### `eulerAngles`
 
 ```lua
 ---@type Vector3
-eulerAngles
+Quaternion.eulerAngles
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `normalized`
 
 ```lua
 ---@type Quaternion
-normalized
-```
-
-- **Type:** `Quaternion`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `inverse`
-
-```lua
----@type Quaternion
-inverse
+Quaternion.normalized
 ```
 
 - **Type:** `Quaternion`
@@ -95,6 +96,17 @@ inverse
 - **Static:** No
 
 ___
+
+### `inverse`
+
+```lua
+---@type Quaternion
+Quaternion.inverse
+```
+
+- **Type:** `Quaternion`
+- **Read\-only:** Yes
+- **Static:** No
 
 ## Methods
 
@@ -107,6 +119,8 @@ function Quaternion:copy()
 
 - **Static:** No
 - **Returns:** `Quaternion`
+
+___
 
 ### `set`
 
@@ -127,6 +141,8 @@ function Quaternion:set(x, y, z, w)
   - **w:** `number`
 - **Returns:** `any`
 
+___
+
 ### `normalize`
 
 ```lua
@@ -136,6 +152,8 @@ function Quaternion:normalize()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `setLookRotation`
 
@@ -150,6 +168,7 @@ function Quaternion:setLookRotation(view)
   - **view:** `Vector3`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param view Vector3
 --- @param up Vector3
@@ -162,6 +181,8 @@ function Quaternion:setLookRotation(view, up)
   - **view:** `Vector3`
   - **up:** `Vector3`
 - **Returns:** `any`
+
+___
 
 ### `setFromToRotation`
 
@@ -178,8 +199,6 @@ function Quaternion:setFromToRotation(fromDirection, toDirection)
   - **toDirection:** `Vector3`
 - **Returns:** `any`
 
-___
-
 ## Static Properties
 
 ### `identity`
@@ -187,14 +206,12 @@ ___
 ```lua
 --- static
 ---@type Quaternion
-identity
+Quaternion.identity
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** Yes
-
-___
 
 ## Static Methods
 
@@ -217,6 +234,7 @@ function Quaternion.new(x, y, z, w)
   - **w:** `number`
 - **Returns:** `Quaternion`
 
+___
 ```lua
 --- @return Quaternion
 function Quaternion.new()
@@ -224,6 +242,8 @@ function Quaternion.new()
 
 - **Static:** Yes
 - **Returns:** `Quaternion`
+
+___
 
 ### `fromToRotation`
 
@@ -239,6 +259,8 @@ function Quaternion.fromToRotation(fromDirection, toDirection)
   - **fromDirection:** `Vector3`
   - **toDirection:** `Vector3`
 - **Returns:** `Quaternion`
+
+___
 
 ### `slerp`
 
@@ -257,6 +279,8 @@ function Quaternion.slerp(a, b, t)
   - **t:** `number`
 - **Returns:** `Quaternion`
 
+___
+
 ### `slerpUnclamped`
 
 ```lua
@@ -273,6 +297,8 @@ function Quaternion.slerpUnclamped(a, b, t)
   - **b:** `Quaternion`
   - **t:** `number`
 - **Returns:** `Quaternion`
+
+___
 
 ### `lerp`
 
@@ -291,6 +317,8 @@ function Quaternion.lerp(a, b, t)
   - **t:** `number`
 - **Returns:** `Quaternion`
 
+___
+
 ### `lerpUnclamped`
 
 ```lua
@@ -308,6 +336,8 @@ function Quaternion.lerpUnclamped(a, b, t)
   - **t:** `number`
 - **Returns:** `Quaternion`
 
+___
+
 ### `angleAxis`
 
 ```lua
@@ -322,6 +352,8 @@ function Quaternion.angleAxis(angle, axis)
   - **angle:** `number`
   - **axis:** `Vector3`
 - **Returns:** `Quaternion`
+
+___
 
 ### `lookRotation`
 
@@ -338,6 +370,7 @@ function Quaternion.lookRotation(forward, upwards)
   - **upwards:** `Vector3`
 - **Returns:** `Quaternion`
 
+___
 ```lua
 --- @param forward Vector3
 --- @return Quaternion
@@ -348,6 +381,8 @@ function Quaternion.lookRotation(forward)
 - #### Parameters:
   - **forward:** `Vector3`
 - **Returns:** `Quaternion`
+
+___
 
 ### `dot`
 
@@ -364,6 +399,8 @@ function Quaternion.dot(a, b)
   - **b:** `Quaternion`
 - **Returns:** `number`
 
+___
+
 ### `angle`
 
 ```lua
@@ -378,6 +415,8 @@ function Quaternion.angle(a, b)
   - **a:** `Quaternion`
   - **b:** `Quaternion`
 - **Returns:** `number`
+
+___
 
 ### `euler`
 
@@ -396,6 +435,7 @@ function Quaternion.euler(x, y, z)
   - **z:** `number`
 - **Returns:** `Quaternion`
 
+___
 ```lua
 --- @param euler Vector3
 --- @return Quaternion
@@ -406,6 +446,8 @@ function Quaternion.euler(euler)
 - #### Parameters:
   - **euler:** `Vector3`
 - **Returns:** `Quaternion`
+
+___
 
 ### `rotateTowards`
 

@@ -6,95 +6,59 @@
 
 ```lua
 ---@type boolean
-isMainSection
+LevelSection.isMainSection
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sectionId`
 
 ```lua
 ---@type string
-sectionId
+LevelSection.sectionId
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `theme`
 
 ```lua
 ---@type string
-theme
+LevelSection.theme
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `themeMode`
 
 ```lua
 ---@type ThemeMode
-themeMode
+LevelSection.themeMode
 ```
 
 - **Type:** `ThemeMode`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `visitableBlocksCount`
 
 ```lua
 ---@type integer
-visitableBlocksCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `keysCount`
-
-```lua
----@type integer
-keysCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `treasureCount`
-
-```lua
----@type integer
-treasureCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `hasFruit`
-
-```lua
----@type boolean
-hasFruit
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `treasureTotalScore`
-
-```lua
----@type integer
-treasureTotalScore
+LevelSection.visitableBlocksCount
 ```
 
 - **Type:** `integer`
@@ -102,6 +66,56 @@ treasureTotalScore
 - **Static:** No
 
 ___
+
+### `keysCount`
+
+```lua
+---@type integer
+LevelSection.keysCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `treasureCount`
+
+```lua
+---@type integer
+LevelSection.treasureCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `hasFruit`
+
+```lua
+---@type boolean
+LevelSection.hasFruit
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `treasureTotalScore`
+
+```lua
+---@type integer
+LevelSection.treasureTotalScore
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** No
 
 ## Methods
 
@@ -115,6 +129,8 @@ function LevelSection:getBlocksIterator()
 - **Static:** No
 - **Returns:** `Block[]`
 
+___
+
 ### `getEnemiesIterator`
 
 ```lua
@@ -124,6 +140,8 @@ function LevelSection:getEnemiesIterator()
 
 - **Static:** No
 - **Returns:** `Enemy[]`
+
+___
 
 ### `getBallsIterator`
 
@@ -135,6 +153,8 @@ function LevelSection:getBallsIterator()
 - **Static:** No
 - **Returns:** `Ball[]`
 
+___
+
 ### `getItemsIterator`
 
 ```lua
@@ -144,6 +164,8 @@ function LevelSection:getItemsIterator()
 
 - **Static:** No
 - **Returns:** `Item[]`
+
+___
 
 ### `getDecorationsIterator`
 
@@ -155,6 +177,8 @@ function LevelSection:getDecorationsIterator()
 - **Static:** No
 - **Returns:** `Decoration[]`
 
+___
+
 ### `getBlocks`
 
 ```lua
@@ -164,6 +188,8 @@ function LevelSection:getBlocks()
 
 - **Static:** No
 - **Returns:** `table`
+
+___
 
 ### `getEnemies`
 
@@ -175,6 +201,8 @@ function LevelSection:getEnemies()
 - **Static:** No
 - **Returns:** `table`
 
+___
+
 ### `getBalls`
 
 ```lua
@@ -184,6 +212,8 @@ function LevelSection:getBalls()
 
 - **Static:** No
 - **Returns:** `table`
+
+___
 
 ### `getItems`
 
@@ -195,6 +225,8 @@ function LevelSection:getItems()
 - **Static:** No
 - **Returns:** `table`
 
+___
+
 ### `getDecorations`
 
 ```lua
@@ -205,6 +237,8 @@ function LevelSection:getDecorations()
 - **Static:** No
 - **Returns:** `table`
 
+___
+
 ### `getAvailableProjectileSkins`
 
 ```lua
@@ -214,6 +248,8 @@ function LevelSection:getAvailableProjectileSkins()
 
 - **Static:** No
 - **Returns:** `table`
+
+___
 
 ### `getNextTeleportTarget`
 
@@ -228,6 +264,8 @@ function LevelSection:getNextTeleportTarget(origin)
   - **origin:** `Side`
 - **Returns:** `Side`
 
+___
+
 ### `getPortalSide`
 
 ```lua
@@ -240,6 +278,8 @@ function LevelSection:getPortalSide(color)
 - #### Parameters:
   - **color:** `LevelColor`
 - **Returns:** `Side`
+
+___
 
 ### `getBlock`
 
@@ -258,6 +298,7 @@ function LevelSection:getBlock(x, y, z)
   - **z:** `integer`
 - **Returns:** `Block`
 
+___
 ```lua
 --- @param slot BlockSlot
 --- @return Block
@@ -268,6 +309,8 @@ function LevelSection:getBlock(slot)
 - #### Parameters:
   - **slot:** `BlockSlot`
 - **Returns:** `Block`
+
+___
 
 ### `hasBlock`
 
@@ -286,6 +329,7 @@ function LevelSection:hasBlock(x, y, z)
   - **z:** `integer`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param slot BlockSlot
 --- @return boolean
@@ -296,6 +340,8 @@ function LevelSection:hasBlock(slot)
 - #### Parameters:
   - **slot:** `BlockSlot`
 - **Returns:** `boolean`
+
+___
 
 ### `createProjectile`
 
@@ -310,6 +356,7 @@ function LevelSection:createProjectile(projectileProperties)
   - **projectileProperties:** `{ skin: string, origin: Vector3, rotation: Quaternion, tag: string?, power: number?, lifetime: number?, speed: number?, acceleration: number?, angularSpeed: number?, angularAcceleration: number?, angularLocalAxisRotation: Vector3, homingStrength: number?, maxHomingRange: number?, autoFire: boolean?, explodeOnCollideWithBlocks: boolean?, explodeOnCollideWithItems: boolean?, explodeOnCollideWithEnemies: boolean?, explodeOnCollideWithBalls: boolean?, explodeOnCollideWithDecorations: boolean?, explodeOnCollideWithProjectiles: boolean?, onFire: function?, onExplode: function?, onUpdate: function? }`
 - **Returns:** `Projectile`
 
+___
 ```lua
 --- @param request ProjectileRequest
 --- @return Projectile
@@ -320,6 +367,3 @@ function LevelSection:createProjectile(request)
 - #### Parameters:
   - **request:** `ProjectileRequest`
 - **Returns:** `Projectile`
-
-___
-___

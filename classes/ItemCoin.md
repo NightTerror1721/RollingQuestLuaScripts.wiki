@@ -8,179 +8,220 @@ Inherits from `Item`
 
 ```lua
 ---@type integer
-score
+ItemCoin.score
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+ItemCoin.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+ItemCoin.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+ItemCoin.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+ItemCoin.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+ItemCoin.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `basis`
 
 ```lua
 ---@type Basis
-basis
+ItemCoin.basis
 ```
 
 - **Type:** `Basis`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+ItemCoin.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+ItemCoin.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isEnabled`
 
 ```lua
 ---@type boolean
-isEnabled
+ItemCoin.isEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isTreasure`
 
 ```lua
 ---@type boolean
-isTreasure
+ItemCoin.isTreasure
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isKey`
 
 ```lua
 ---@type boolean
-isKey
+ItemCoin.isKey
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isFruit`
 
 ```lua
 ---@type boolean
-isFruit
+ItemCoin.isFruit
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `treasureScore`
 
 ```lua
 ---@type integer
-treasureScore
+ItemCoin.treasureScore
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `developerModeOnly`
 
 ```lua
 ---@type boolean
-developerModeOnly
+ItemCoin.developerModeOnly
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+ItemCoin.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+ItemCoin.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -197,6 +238,8 @@ function ItemCoin:collect(collectorBall)
   - **collectorBall:** `Ball`
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -206,6 +249,8 @@ function ItemCoin:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -218,4 +263,99 @@ function ItemCoin:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function ItemCoin:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function ItemCoin:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function ItemCoin:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function ItemCoin:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function ItemCoin:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function ItemCoin:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function ItemCoin:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

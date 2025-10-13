@@ -13,34 +13,40 @@
 
 ```lua
 ---@type number
-North = 0
+Orientation.North = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `East`
 
 ```lua
 ---@type number
-East = 1
+Orientation.East = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `South`
 
 ```lua
 ---@type number
-South = 2
+Orientation.South = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `West`
 
 ```lua
 ---@type number
-West = 3
+Orientation.West = 3
 ```
 
 - **Type:** `number`

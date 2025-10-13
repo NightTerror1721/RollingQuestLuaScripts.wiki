@@ -6,124 +6,142 @@
 
 ```lua
 ---@type boolean
-hasOwnTemplate
+SideData.hasOwnTemplate
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasValidItem`
 
 ```lua
 ---@type boolean
-hasValidItem
+SideData.hasValidItem
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `item`
 
 ```lua
 ---@type ItemData
-item
+SideData.item
 ```
 
 - **Type:** `ItemData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasValidDecoration`
 
 ```lua
 ---@type boolean
-hasValidDecoration
+SideData.hasValidDecoration
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `decoration`
 
 ```lua
 ---@type DecorationData
-decoration
+SideData.decoration
 ```
 
 - **Type:** `DecorationData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `elem`
 
 ```lua
 ---@type SideData
-elem
+SideData.elem
 ```
 
 - **Type:** `SideData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `template`
 
 ```lua
 ---@type string
-template
+SideData.template
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptRef`
 
 ```lua
 ---@type string
-scriptRef
+SideData.scriptRef
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptTag`
 
 ```lua
 ---@type string
-scriptTag
+SideData.scriptTag
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `scriptVars`
 
 ```lua
 ---@type ScriptVariables
-scriptVars
+SideData.scriptVars
 ```
 
 - **Type:** `ScriptVariables`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type ElementPropertiesData
-properties
+SideData.properties
 ```
 
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -137,6 +155,8 @@ function SideData:invalidateItem()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `invalidateDecoration`
 
 ```lua
@@ -147,6 +167,8 @@ function SideData:invalidateDecoration()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `invalidate`
 
 ```lua
@@ -156,6 +178,3 @@ function SideData:invalidate()
 
 - **Static:** No
 - **Returns:** `any`
-
-___
-___

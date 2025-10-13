@@ -19,88 +19,106 @@
 
 ```lua
 ---@type number
-Normal = 0
+ThemeMode.Normal = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Secret`
 
 ```lua
 ---@type number
-Secret = 1
+ThemeMode.Secret = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `KulaWorld`
 
 ```lua
 ---@type number
-KulaWorld = 2
+ThemeMode.KulaWorld = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `KulaWorldSecret`
 
 ```lua
 ---@type number
-KulaWorldSecret = 3
+ThemeMode.KulaWorldSecret = 3
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Variant1`
 
 ```lua
 ---@type number
-Variant1 = 4
+ThemeMode.Variant1 = 4
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Variant1Secret`
 
 ```lua
 ---@type number
-Variant1Secret = 5
+ThemeMode.Variant1Secret = 5
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Variant2`
 
 ```lua
 ---@type number
-Variant2 = 6
+ThemeMode.Variant2 = 6
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Variant2Secret`
 
 ```lua
 ---@type number
-Variant2Secret = 7
+ThemeMode.Variant2Secret = 7
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Variant3`
 
 ```lua
 ---@type number
-Variant3 = 8
+ThemeMode.Variant3 = 8
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Variant3Secret`
 
 ```lua
 ---@type number
-Variant3Secret = 9
+ThemeMode.Variant3Secret = 9
 ```
 
 - **Type:** `number`

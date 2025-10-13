@@ -6,13 +6,9 @@
 
 ```lua
 ---@type CampaignResourceType
-type
+CampaignResource.type
 ```
 
 - **Type:** `CampaignResourceType`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
-___
-___

@@ -1,7 +1,5 @@
 ﻿# Namespace `table`
 
-___
-
 ## Functions
 
 ### `concat`
@@ -23,6 +21,8 @@ function concat(array, sep?, i?, j?)
   - **j?:** `number`
 - **Returns:** `string`
 
+___
+
 ### `insert`
 
 ```lua
@@ -38,6 +38,8 @@ function insert(array, pos, value)
   - **array:** `any[]`
   - **pos:** `number`
   - **value:** `any`
+
+___
 
 ### `upper`
 
@@ -55,6 +57,8 @@ function upper(array, pos?, value)
   - **pos?:** `number`
   - **value:** `any?`
 
+___
+
 ### `pack`
 
 ```lua
@@ -67,6 +71,8 @@ function pack(args)
 - #### Parameters:
   - **args:** `any`
 - **Returns:** `table<any, any>`
+
+___
 
 ### `remove`
 
@@ -83,6 +89,8 @@ function remove(array, pos?)
   - **pos?:** `number`
 - **Returns:** `any`
 
+___
+
 ### `sort`
 
 ```lua
@@ -96,6 +104,8 @@ function sort(array, comp?)
 - #### Parameters:
   - **array:** `any[]`
   - **comp?:** `(any, any) => number`
+
+___
 
 ### `unpack`
 
@@ -113,5 +123,3 @@ function unpack(table, i?, j?)
   - **i?:** `number`
   - **j?:** `number`
 - **Returns:** `[any?...]`
-
-___

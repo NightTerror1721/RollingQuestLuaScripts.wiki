@@ -8,190 +8,233 @@ Inherits from `Item`
 
 ```lua
 ---@type integer
-score
+ItemFruit.score
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `fruitModelId`
 
 ```lua
 ---@type integer
-fruitModelId
+ItemFruit.fruitModelId
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+ItemFruit.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+ItemFruit.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+ItemFruit.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+ItemFruit.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+ItemFruit.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `basis`
 
 ```lua
 ---@type Basis
-basis
+ItemFruit.basis
 ```
 
 - **Type:** `Basis`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+ItemFruit.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+ItemFruit.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isEnabled`
 
 ```lua
 ---@type boolean
-isEnabled
+ItemFruit.isEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isTreasure`
 
 ```lua
 ---@type boolean
-isTreasure
+ItemFruit.isTreasure
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isKey`
 
 ```lua
 ---@type boolean
-isKey
+ItemFruit.isKey
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isFruit`
 
 ```lua
 ---@type boolean
-isFruit
+ItemFruit.isFruit
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `treasureScore`
 
 ```lua
 ---@type integer
-treasureScore
+ItemFruit.treasureScore
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `developerModeOnly`
 
 ```lua
 ---@type boolean
-developerModeOnly
+ItemFruit.developerModeOnly
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+ItemFruit.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+ItemFruit.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -208,6 +251,8 @@ function ItemFruit:collect(collectorBall)
   - **collectorBall:** `Ball`
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -217,6 +262,8 @@ function ItemFruit:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -229,4 +276,99 @@ function ItemFruit:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function ItemFruit:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function ItemFruit:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function ItemFruit:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function ItemFruit:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function ItemFruit:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function ItemFruit:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function ItemFruit:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

@@ -4,260 +4,315 @@ Inherits from `Side`
 
 ## Properties
 
+### `type`
+
+```lua
+---@type EntityType
+SideJumpPad.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+SideJumpPad.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+SideJumpPad.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+SideJumpPad.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+SideJumpPad.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+SideJumpPad.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `centerPosition`
 
 ```lua
 ---@type Vector3
-centerPosition
+SideJumpPad.centerPosition
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `normalVector`
 
 ```lua
 ---@type Vector3
-normalVector
+SideJumpPad.normalVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tangentVector`
 
 ```lua
 ---@type Vector3
-tangentVector
+SideJumpPad.tangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `bitangentVector`
 
 ```lua
 ---@type Vector3
-bitangentVector
+SideJumpPad.bitangentVector
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `block`
 
 ```lua
 ---@type Block
-block
+SideJumpPad.block
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `blockSlot`
 
 ```lua
 ---@type BlockSlot
-blockSlot
+SideJumpPad.blockSlot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `face`
 
 ```lua
 ---@type Face
-face
+SideJumpPad.face
 ```
 
 - **Type:** `Face`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `faceName`
 
 ```lua
 ---@type string
-faceName
+SideJumpPad.faceName
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `section`
 
 ```lua
 ---@type string
-section
+SideJumpPad.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isIntangible`
 
 ```lua
 ---@type boolean
-isIntangible
+SideJumpPad.isIntangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasJumpBan`
 
 ```lua
 ---@type boolean
-hasJumpBan
+SideJumpPad.hasJumpBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasMoveBan`
 
 ```lua
 ---@type boolean
-hasMoveBan
+SideJumpPad.hasMoveBan
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `item`
 
 ```lua
 ---@type Item
-item
+SideJumpPad.item
 ```
 
 - **Type:** `Item`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasItem`
 
 ```lua
 ---@type boolean
-hasItem
+SideJumpPad.hasItem
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `decoration`
 
 ```lua
 ---@type Decoration
-decoration
+SideJumpPad.decoration
 ```
 
 - **Type:** `Decoration`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasDecoration`
 
 ```lua
 ---@type boolean
-hasDecoration
+SideJumpPad.hasDecoration
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+SideJumpPad.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+SideJumpPad.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -274,6 +329,7 @@ function SideJumpPad:getAssociatedBasis(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @param orientation integer
 --- @return Basis
@@ -285,6 +341,7 @@ function SideJumpPad:getAssociatedBasis(orientation)
   - **orientation:** `integer`
 - **Returns:** `Basis`
 
+___
 ```lua
 --- @return Basis
 function SideJumpPad:getAssociatedBasis()
@@ -292,6 +349,8 @@ function SideJumpPad:getAssociatedBasis()
 
 - **Static:** No
 - **Returns:** `Basis`
+
+___
 
 ### `isDirectionBlocked`
 
@@ -306,6 +365,7 @@ function SideJumpPad:isDirectionBlocked(orientation)
   - **orientation:** `Orientation`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param orientation integer
 --- @return boolean
@@ -318,4 +378,99 @@ function SideJumpPad:isDirectionBlocked(orientation)
 - **Returns:** `boolean`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function SideJumpPad:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function SideJumpPad:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function SideJumpPad:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function SideJumpPad:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function SideJumpPad:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function SideJumpPad:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function SideJumpPad:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

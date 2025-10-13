@@ -75,6 +75,18 @@ function OnDeath(self)
 - #### Parameters:
   - **self:** `Ball`
 
+### OnSignal
+
+```lua
+---@param self Ball
+---@param signal Signal
+function OnSignal(self, signal)
+```
+
+- #### Parameters:
+  - **self:** `Ball`
+  - **signal:** `Signal`
+
 ### OnDestroy
 
 ```lua
@@ -163,6 +175,18 @@ function OnDestroy(self)
 - #### Parameters:
   - **self:** `Block`
 
+### OnSignal
+
+```lua
+---@param self Block
+---@param signal Signal
+function OnSignal(self, signal)
+```
+
+- #### Parameters:
+  - **self:** `Block`
+  - **signal:** `Signal`
+
 ### OnCustomEvent
 
 ```lua
@@ -246,6 +270,18 @@ function OnDestroy(self)
 
 - #### Parameters:
   - **self:** `Enemy`
+
+### OnSignal
+
+```lua
+---@param self Enemy
+---@param signal Signal
+function OnSignal(self, signal)
+```
+
+- #### Parameters:
+  - **self:** `Enemy`
+  - **signal:** `Signal`
 
 ### OnCustomEvent
 
@@ -333,6 +369,18 @@ function OnDestroy(self)
 - #### Parameters:
   - **self:** `Item`
 
+### OnSignal
+
+```lua
+---@param self Item
+---@param signal Signal
+function OnSignal(self, signal)
+```
+
+- #### Parameters:
+  - **self:** `Item`
+  - **signal:** `Signal`
+
 ### OnCustomEvent
 
 ```lua
@@ -386,6 +434,16 @@ function OnWon(self)
 ```lua
 ---@param self Level
 function OnLost(self)
+```
+
+- #### Parameters:
+  - **self:** `Level`
+
+### OnSignal
+
+```lua
+---@param self Level
+function OnSignal(self)
 ```
 
 - #### Parameters:
@@ -452,6 +510,18 @@ function OnDestroy(self)
 
 - #### Parameters:
   - **self:** `Side`
+
+### OnSignal
+
+```lua
+---@param self Side
+---@param signal Signal
+function OnSignal(self, signal)
+```
+
+- #### Parameters:
+  - **self:** `Side`
+  - **signal:** `Signal`
 
 ### OnCustomEvent
 

@@ -12,25 +12,29 @@
 
 ```lua
 ---@type number
-Center = 0
+CameraLookPosition.Center = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Up`
 
 ```lua
 ---@type number
-Up = 1
+CameraLookPosition.Up = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Down`
 
 ```lua
 ---@type number
-Down = -1
+CameraLookPosition.Down = -1
 ```
 
 - **Type:** `number`

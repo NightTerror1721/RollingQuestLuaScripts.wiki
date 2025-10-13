@@ -6,79 +6,87 @@
 
 ```lua
 ---@type BlockLocation
-initialPosition
+BallData.initialPosition
 ```
 
 - **Type:** `BlockLocation`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `elem`
 
 ```lua
 ---@type BallData
-elem
+BallData.elem
 ```
 
 - **Type:** `BallData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `template`
 
 ```lua
 ---@type string
-template
+BallData.template
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptRef`
 
 ```lua
 ---@type string
-scriptRef
+BallData.scriptRef
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptTag`
 
 ```lua
 ---@type string
-scriptTag
+BallData.scriptTag
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `scriptVars`
 
 ```lua
 ---@type ScriptVariables
-scriptVars
+BallData.scriptVars
 ```
 
 - **Type:** `ScriptVariables`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type ElementPropertiesData
-properties
+BallData.properties
 ```
 
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
-___
-___

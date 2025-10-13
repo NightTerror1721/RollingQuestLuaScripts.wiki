@@ -7,28 +7,28 @@
 ```lua
 ---@param index integer
 ---@return nil|number|string|boolean|LocalArray|LocalObject
-function __index(index)
+function LocalArray.__index(index)
 
 ---@param index integer
 ---@param value nil|number|string|boolean|LocalArray|LocalObject
-function __newindex(index, value)
+function LocalArray.__newindex(index, value)
 ```
 
 - **Type:** `nil|number|string|boolean|LocalArray|LocalObject`
 - **Read\-only:** No
 
+___
+
 ### `length`
 
 ```lua
 ---@type integer
-length
+LocalArray.length
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -45,6 +45,8 @@ function LocalArray:add(value)
   - **value:** `nil|number|string|boolean|LocalArray|LocalObject`
 - **Returns:** `any`
 
+___
+
 ### `insert`
 
 ```lua
@@ -60,6 +62,8 @@ function LocalArray:insert(index, value)
   - **value:** `nil|number|string|boolean|LocalArray|LocalObject`
 - **Returns:** `any`
 
+___
+
 ### `removeAt`
 
 ```lua
@@ -73,6 +77,8 @@ function LocalArray:removeAt(index)
   - **index:** `integer`
 - **Returns:** `any`
 
+___
+
 ### `clear`
 
 ```lua
@@ -83,6 +89,8 @@ function LocalArray:clear()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `clone`
 
 ```lua
@@ -92,9 +100,6 @@ function LocalArray:clone()
 
 - **Static:** No
 - **Returns:** `nil|number|string|boolean|LocalArray|LocalObject`
-
-___
-___
 
 ## Static Methods
 
@@ -108,6 +113,7 @@ function LocalArray.new()
 - **Static:** Yes
 - **Returns:** `LocalArray`
 
+___
 ```lua
 --- @param length integer
 --- @return LocalArray
@@ -118,6 +124,8 @@ function LocalArray.new(length)
 - #### Parameters:
   - **length:** `integer`
 - **Returns:** `LocalArray`
+
+___
 
 ### `newFrom`
 
@@ -132,6 +140,7 @@ function LocalArray.newFrom(arrayValues)
   - **arrayValues:** `... (nil|number|string|boolean|LocalArray|LocalObject)`
 - **Returns:** `LocalArray`
 
+___
 ```lua
 --- @param table table
 --- @return LocalArray

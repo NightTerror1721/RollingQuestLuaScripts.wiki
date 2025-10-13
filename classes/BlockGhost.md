@@ -4,337 +4,406 @@ Inherits from `Block`
 
 ## Properties
 
+### `type`
+
+```lua
+---@type EntityType
+BlockGhost.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+BlockGhost.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+BlockGhost.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+BlockGhost.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+BlockGhost.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+BlockGhost.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+BlockGhost.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upSide`
 
 ```lua
 ---@type Side
-upSide
+BlockGhost.upSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downSide`
 
 ```lua
 ---@type Side
-downSide
+BlockGhost.downSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftSide`
 
 ```lua
 ---@type Side
-leftSide
+BlockGhost.leftSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightSide`
 
 ```lua
 ---@type Side
-rightSide
+BlockGhost.rightSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontSide`
 
 ```lua
 ---@type Side
-frontSide
+BlockGhost.frontSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backSide`
 
 ```lua
 ---@type Side
-backSide
+BlockGhost.backSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sides`
 
 ```lua
 ---@type Side[]
-sides
+BlockGhost.sides
 ```
 
 - **Type:** `Side[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `neighbors`
 
 ```lua
 ---@type Block[]
-neighbors
+BlockGhost.neighbors
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `adjacent`
 
 ```lua
 ---@type Block[]
-adjacent
+BlockGhost.adjacent
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upNeighbor`
 
 ```lua
 ---@type Block
-upNeighbor
+BlockGhost.upNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downNeighbor`
 
 ```lua
 ---@type Block
-downNeighbor
+BlockGhost.downNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightNeighbor`
 
 ```lua
 ---@type Block
-rightNeighbor
+BlockGhost.rightNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftNeighbor`
 
 ```lua
 ---@type Block
-leftNeighbor
+BlockGhost.leftNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontNeighbor`
 
 ```lua
 ---@type Block
-frontNeighbor
+BlockGhost.frontNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backNeighbor`
 
 ```lua
 ---@type Block
-backNeighbor
+BlockGhost.backNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+BlockGhost.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isVisited`
 
 ```lua
 ---@type boolean
-isVisited
+BlockGhost.isVisited
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isMoving`
 
 ```lua
 ---@type boolean
-isMoving
+BlockGhost.isMoving
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingSpeed`
 
 ```lua
 ---@type number
-movingSpeed
+BlockGhost.movingSpeed
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingDirection`
 
 ```lua
 ---@type Vector3
-movingDirection
+BlockGhost.movingDirection
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isInMovingRest`
 
 ```lua
 ---@type boolean
-isInMovingRest
+BlockGhost.isInMovingRest
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `intangible`
 
 ```lua
 ---@type boolean
-intangible
+BlockGhost.intangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+BlockGhost.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+BlockGhost.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -351,6 +420,8 @@ function BlockGhost:getSide(face)
   - **face:** `Face`
 - **Returns:** `Side`
 
+___
+
 ### `markAsVisited`
 
 ```lua
@@ -361,6 +432,8 @@ function BlockGhost:markAsVisited()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -370,6 +443,8 @@ function BlockGhost:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -382,4 +457,99 @@ function BlockGhost:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function BlockGhost:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function BlockGhost:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function BlockGhost:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function BlockGhost:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function BlockGhost:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function BlockGhost:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function BlockGhost:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

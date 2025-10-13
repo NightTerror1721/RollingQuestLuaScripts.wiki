@@ -6,40 +6,33 @@
 
 ```lua
 ---@type boolean
-isRunning
+Timer.isRunning
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isStopped`
 
 ```lua
 ---@type boolean
-isStopped
+Timer.isStopped
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `maxTime`
 
 ```lua
 ---@type number
-maxTime
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `remainingTime`
-
-```lua
----@type number
-remainingTime
+Timer.maxTime
 ```
 
 - **Type:** `number`
@@ -47,6 +40,17 @@ remainingTime
 - **Static:** No
 
 ___
+
+### `remainingTime`
+
+```lua
+---@type number
+Timer.remainingTime
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** No
 
 ## Methods
 
@@ -63,6 +67,7 @@ function Timer:start(time)
   - **time:** `number`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param time number
 --- @param onFinish function
@@ -76,6 +81,7 @@ function Timer:start(time, onFinish)
   - **onFinish:** `function`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param time number
 --- @param onFinish function
@@ -91,6 +97,7 @@ function Timer:start(time, onFinish, onTick)
   - **onTick:** `function`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param time number
 --- @param onFinish function
@@ -108,6 +115,8 @@ function Timer:start(time, onFinish, onTick, initialTime)
   - **initialTime:** `number`
 - **Returns:** `any`
 
+___
+
 ### `stop`
 
 ```lua
@@ -118,6 +127,7 @@ function Timer:stop()
 - **Static:** No
 - **Returns:** `any`
 
+___
 ```lua
 --- @param callOnFinishCallback boolean
 --- @return any
@@ -128,6 +138,8 @@ function Timer:stop(callOnFinishCallback)
 - #### Parameters:
   - **callOnFinishCallback:** `boolean`
 - **Returns:** `any`
+
+___
 
 ### `addTime`
 
@@ -142,6 +154,7 @@ function Timer:addTime(time)
   - **time:** `number`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param time number
 --- @param updateMaxTimeIfItIsNeeded boolean
@@ -155,6 +168,8 @@ function Timer:addTime(time, updateMaxTimeIfItIsNeeded)
   - **updateMaxTimeIfItIsNeeded:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `subtractTime`
 
 ```lua
@@ -167,6 +182,3 @@ function Timer:subtractTime(time)
 - #### Parameters:
   - **time:** `number`
 - **Returns:** `any`
-
-___
-___

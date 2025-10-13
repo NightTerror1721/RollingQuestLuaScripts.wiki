@@ -6,238 +6,228 @@
 
 ```lua
 ---@type string
-skin
+Projectile.skin
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isActive`
 
 ```lua
 ---@type boolean
-isActive
+Projectile.isActive
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+Projectile.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `lifetime`
 
 ```lua
 ---@type number
-lifetime
+Projectile.lifetime
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `speed`
 
 ```lua
 ---@type number
-speed
+Projectile.speed
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `acceleration`
 
 ```lua
 ---@type number
-acceleration
+Projectile.acceleration
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `angularSpeed`
 
 ```lua
 ---@type number
-angularSpeed
+Projectile.angularSpeed
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `angularAcceleration`
 
 ```lua
 ---@type number
-angularAcceleration
+Projectile.angularAcceleration
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `angularLocalAxisRotation`
 
 ```lua
 ---@type Vector3
-angularLocalAxisRotation
+Projectile.angularLocalAxisRotation
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `homingStrength`
 
 ```lua
 ---@type number
-homingStrength
+Projectile.homingStrength
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `maxHomingRange`
 
 ```lua
 ---@type number
-maxHomingRange
+Projectile.maxHomingRange
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `isHoming`
 
 ```lua
 ---@type boolean
-isHoming
+Projectile.isHoming
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+Projectile.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+Projectile.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `forward`
 
 ```lua
 ---@type Vector3
-forward
+Projectile.forward
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `velocity`
 
 ```lua
 ---@type Vector3
-velocity
+Projectile.velocity
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `angularVelocity`
 
 ```lua
 ---@type number
-angularVelocity
+Projectile.angularVelocity
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `explodeOnCollideWithBlocks`
 
 ```lua
 ---@type boolean
-explodeOnCollideWithBlocks
-```
-
-- **Type:** `boolean`
-- **Read\-only:** No
-- **Static:** No
-
-### `explodeOnCollideWithItems`
-
-```lua
----@type boolean
-explodeOnCollideWithItems
-```
-
-- **Type:** `boolean`
-- **Read\-only:** No
-- **Static:** No
-
-### `explodeOnCollideWithEnemies`
-
-```lua
----@type boolean
-explodeOnCollideWithEnemies
-```
-
-- **Type:** `boolean`
-- **Read\-only:** No
-- **Static:** No
-
-### `explodeOnCollideWithBalls`
-
-```lua
----@type boolean
-explodeOnCollideWithBalls
-```
-
-- **Type:** `boolean`
-- **Read\-only:** No
-- **Static:** No
-
-### `explodeOnCollideWithDecorations`
-
-```lua
----@type boolean
-explodeOnCollideWithDecorations
+Projectile.explodeOnCollideWithBlocks
 ```
 
 - **Type:** `boolean`
@@ -245,6 +235,56 @@ explodeOnCollideWithDecorations
 - **Static:** No
 
 ___
+
+### `explodeOnCollideWithItems`
+
+```lua
+---@type boolean
+Projectile.explodeOnCollideWithItems
+```
+
+- **Type:** `boolean`
+- **Read\-only:** No
+- **Static:** No
+
+___
+
+### `explodeOnCollideWithEnemies`
+
+```lua
+---@type boolean
+Projectile.explodeOnCollideWithEnemies
+```
+
+- **Type:** `boolean`
+- **Read\-only:** No
+- **Static:** No
+
+___
+
+### `explodeOnCollideWithBalls`
+
+```lua
+---@type boolean
+Projectile.explodeOnCollideWithBalls
+```
+
+- **Type:** `boolean`
+- **Read\-only:** No
+- **Static:** No
+
+___
+
+### `explodeOnCollideWithDecorations`
+
+```lua
+---@type boolean
+Projectile.explodeOnCollideWithDecorations
+```
+
+- **Type:** `boolean`
+- **Read\-only:** No
+- **Static:** No
 
 ## Methods
 
@@ -258,6 +298,7 @@ function Projectile:fire()
 - **Static:** No
 - **Returns:** `any`
 
+___
 ```lua
 --- @param initialSpeed number
 --- @return any
@@ -269,6 +310,7 @@ function Projectile:fire(initialSpeed)
   - **initialSpeed:** `number`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param position Vector3
 --- @return any
@@ -280,6 +322,7 @@ function Projectile:fire(position)
   - **position:** `Vector3`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param rotation Quaternion
 --- @return any
@@ -291,6 +334,7 @@ function Projectile:fire(rotation)
   - **rotation:** `Quaternion`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param position Vector3
 --- @param rotation Quaternion
@@ -304,6 +348,7 @@ function Projectile:fire(position, rotation)
   - **rotation:** `Quaternion`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param position Vector3
 --- @param rotation Quaternion
@@ -319,6 +364,8 @@ function Projectile:fire(position, rotation, initialSpeed)
   - **initialSpeed:** `number`
 - **Returns:** `any`
 
+___
+
 ### `explode`
 
 ```lua
@@ -329,6 +376,7 @@ function Projectile:explode()
 - **Static:** No
 - **Returns:** `any`
 
+___
 ```lua
 --- @param rotation Quaternion
 --- @return any
@@ -339,6 +387,8 @@ function Projectile:explode(rotation)
 - #### Parameters:
   - **rotation:** `Quaternion`
 - **Returns:** `any`
+
+___
 
 ### `setOnFireEvent`
 
@@ -353,6 +403,8 @@ function Projectile:setOnFireEvent(event)
   - **event:** `function`
 - **Returns:** `any`
 
+___
+
 ### `setOnExplodeEvent`
 
 ```lua
@@ -366,6 +418,8 @@ function Projectile:setOnExplodeEvent(event)
   - **event:** `function`
 - **Returns:** `any`
 
+___
+
 ### `setOnUpdateEvent`
 
 ```lua
@@ -378,6 +432,3 @@ function Projectile:setOnUpdateEvent(event)
 - #### Parameters:
   - **event:** `function`
 - **Returns:** `any`
-
-___
-___

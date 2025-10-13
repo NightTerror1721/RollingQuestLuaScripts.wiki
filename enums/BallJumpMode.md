@@ -12,25 +12,29 @@
 
 ```lua
 ---@type number
-Banned = 0
+BallJumpMode.Banned = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Normal`
 
 ```lua
 ---@type number
-Normal = 1
+BallJumpMode.Normal = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Bouncing`
 
 ```lua
 ---@type number
-Bouncing = 2
+BallJumpMode.Bouncing = 2
 ```
 
 - **Type:** `number`

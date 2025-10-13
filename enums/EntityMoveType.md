@@ -19,88 +19,106 @@
 
 ```lua
 ---@type number
-None = 0
+EntityMoveType.None = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Ahead`
 
 ```lua
 ---@type number
-Ahead = 1
+EntityMoveType.Ahead = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Up`
 
 ```lua
 ---@type number
-Up = 2
+EntityMoveType.Up = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Down`
 
 ```lua
 ---@type number
-Down = 3
+EntityMoveType.Down = 3
 ```
 
 - **Type:** `number`
+
+___
 
 ### `RotateLeft`
 
 ```lua
 ---@type number
-RotateLeft = 4
+EntityMoveType.RotateLeft = 4
 ```
 
 - **Type:** `number`
+
+___
 
 ### `RotateRight`
 
 ```lua
 ---@type number
-RotateRight = 5
+EntityMoveType.RotateRight = 5
 ```
 
 - **Type:** `number`
+
+___
 
 ### `JumpUp`
 
 ```lua
 ---@type number
-JumpUp = 6
+EntityMoveType.JumpUp = 6
 ```
 
 - **Type:** `number`
+
+___
 
 ### `JumpAhead`
 
 ```lua
 ---@type number
-JumpAhead = 7
+EntityMoveType.JumpAhead = 7
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Falling`
 
 ```lua
 ---@type number
-Falling = 8
+EntityMoveType.Falling = 8
 ```
 
 - **Type:** `number`
+
+___
 
 ### `SideDown`
 
 ```lua
 ---@type number
-SideDown = 9
+EntityMoveType.SideDown = 9
 ```
 
 - **Type:** `number`

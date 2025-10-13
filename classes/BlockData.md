@@ -6,179 +6,207 @@
 
 ```lua
 ---@type integer
-x
+BlockData.x
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `y`
 
 ```lua
 ---@type integer
-y
+BlockData.y
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `z`
 
 ```lua
 ---@type integer
-z
+BlockData.z
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `up`
 
 ```lua
 ---@type SideData
-up
+BlockData.up
 ```
 
 - **Type:** `SideData`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `down`
 
 ```lua
 ---@type SideData
-down
+BlockData.down
 ```
 
 - **Type:** `SideData`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `left`
 
 ```lua
 ---@type SideData
-left
+BlockData.left
 ```
 
 - **Type:** `SideData`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `right`
 
 ```lua
 ---@type SideData
-right
+BlockData.right
 ```
 
 - **Type:** `SideData`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `front`
 
 ```lua
 ---@type SideData
-front
+BlockData.front
 ```
 
 - **Type:** `SideData`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `back`
 
 ```lua
 ---@type SideData
-back
+BlockData.back
 ```
 
 - **Type:** `SideData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sides`
 
 ```lua
 ---@type SideData[]
-sides
+BlockData.sides
 ```
 
 - **Type:** `SideData[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `elem`
 
 ```lua
 ---@type BlockData
-elem
+BlockData.elem
 ```
 
 - **Type:** `BlockData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `template`
 
 ```lua
 ---@type string
-template
+BlockData.template
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptRef`
 
 ```lua
 ---@type string
-scriptRef
+BlockData.scriptRef
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptTag`
 
 ```lua
 ---@type string
-scriptTag
+BlockData.scriptTag
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `scriptVars`
 
 ```lua
 ---@type ScriptVariables
-scriptVars
+BlockData.scriptVars
 ```
 
 - **Type:** `ScriptVariables`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type ElementPropertiesData
-properties
+BlockData.properties
 ```
 
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -191,6 +219,3 @@ function BlockData:invalidate()
 
 - **Static:** No
 - **Returns:** `any`
-
-___
-___

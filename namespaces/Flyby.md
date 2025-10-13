@@ -1,7 +1,5 @@
 ﻿# Namespace `Flyby`
 
-___
-
 ## Functions
 
 ### `start`
@@ -16,6 +14,8 @@ function Flyby.start(events)
 - #### Parameters:
   - **events:** `FlybyEvent[]`
 - **Returns:** `any`
+
+___
 
 ### `startZoomAt`
 
@@ -42,6 +42,7 @@ function Flyby.startZoomAt(slot, face, orientation, look, goingDuration, waitDur
   - **returnDuration:** `number`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param x integer
 --- @param y integer
@@ -68,5 +69,3 @@ function Flyby.startZoomAt(x, y, z, face, orientation, look, goingDuration, wait
   - **waitDuration:** `number`
   - **returnDuration:** `number`
 - **Returns:** `any`
-
-___

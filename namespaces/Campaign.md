@@ -7,194 +7,222 @@
 ```lua
 --- static
 ---@type boolean
-isArcadeMode
+Campaign.isArcadeMode
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `isExplorationMode`
 
 ```lua
 --- static
 ---@type boolean
-isExplorationMode
+Campaign.isExplorationMode
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `name`
 
 ```lua
 --- static
 ---@type string
-name
+Campaign.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `requiredFruitsToBonus`
 
 ```lua
 --- static
 ---@type integer
-requiredFruitsToBonus
+Campaign.requiredFruitsToBonus
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `levelsUntilSaveGame`
 
 ```lua
 --- static
 ---@type integer
-levelsUntilSaveGame
+Campaign.levelsUntilSaveGame
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `normalLevelsCount`
 
 ```lua
 --- static
 ---@type integer
-normalLevelsCount
+Campaign.normalLevelsCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `firstNormalLevel`
 
 ```lua
 --- static
 ---@type CampaignLevel
-firstNormalLevel
+Campaign.firstNormalLevel
 ```
 
 - **Type:** `CampaignLevel`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `episodeCount`
 
 ```lua
 --- static
 ---@type integer
-episodeCount
+Campaign.episodeCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `episodes`
 
 ```lua
 --- static
 ---@type CampaignEpisode[]
-episodes
+Campaign.episodes
 ```
 
 - **Type:** `CampaignEpisode[]`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `randomBonusMusicCount`
 
 ```lua
 --- static
 ---@type integer
-randomBonusMusicCount
+Campaign.randomBonusMusicCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `randomBonusMusic`
 
 ```lua
 --- static
 ---@type string[]
-randomBonusMusic
+Campaign.randomBonusMusic
 ```
 
 - **Type:** `string[]`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `randomBonusBallsCount`
 
 ```lua
 --- static
 ---@type integer
-randomBonusBallsCount
+Campaign.randomBonusBallsCount
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `globalData`
 
 ```lua
 --- static
 ---@type LocalData
-globalData
+Campaign.globalData
 ```
 
 - **Type:** `LocalData`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `isNormalSaveGameEnabled`
 
 ```lua
 --- static
 ---@type boolean
-isNormalSaveGameEnabled
+Campaign.isNormalSaveGameEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `isLoopModeEnabled`
 
 ```lua
 --- static
 ---@type boolean
-isLoopModeEnabled
+Campaign.isLoopModeEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `completionState`
 
 ```lua
 --- static
 ---@type CampaignCompletionState
-completionState
+Campaign.completionState
 ```
 
 - **Type:** `CampaignCompletionState`
 - **Read\-only:** Yes
 - **Static:** Yes
-
-___
 
 ## Functions
 
@@ -211,6 +239,8 @@ function Campaign.getNormalLevelByNumber(number)
   - **number:** `integer`
 - **Returns:** `CampaignLevel`
 
+___
+
 ### `getEpisode`
 
 ```lua
@@ -224,6 +254,7 @@ function Campaign.getEpisode(index)
   - **index:** `integer`
 - **Returns:** `CampaignEpisode`
 
+___
 ```lua
 --- @param name string
 --- @return CampaignEpisode
@@ -234,6 +265,8 @@ function Campaign.getEpisode(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `CampaignEpisode`
+
+___
 
 ### `hasEpisode`
 
@@ -247,5 +280,3 @@ function Campaign.hasEpisode(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `boolean`
-
-___

@@ -6,25 +6,25 @@
 
 ```lua
 ---@type integer
-type
+FlybyEvent.type
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isFinished`
 
 ```lua
 ---@type boolean
-isFinished
+FlybyEvent.isFinished
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -37,9 +37,6 @@ function FlybyEvent:toFlybyEvent()
 
 - **Static:** No
 - **Returns:** `FlybyEvent`
-
-___
-___
 
 ## Static Methods
 
@@ -62,6 +59,8 @@ function FlybyEvent.rawMoveTo(position, rotation, look, duration)
   - **duration:** `number`
 - **Returns:** `FlybyEvent`
 
+___
+
 ### `moveTo`
 
 ```lua
@@ -83,6 +82,7 @@ function FlybyEvent.moveTo(slot, face, orientation, look, duration)
   - **duration:** `number`
 - **Returns:** `FlybyEvent`
 
+___
 ```lua
 --- @param x integer
 --- @param y integer
@@ -106,6 +106,8 @@ function FlybyEvent.moveTo(x, y, z, face, orientation, look, duration)
   - **duration:** `number`
 - **Returns:** `FlybyEvent`
 
+___
+
 ### `moveToBall`
 
 ```lua
@@ -121,6 +123,8 @@ function FlybyEvent.moveToBall(look, duration)
   - **duration:** `number`
 - **Returns:** `FlybyEvent`
 
+___
+
 ### `wait`
 
 ```lua
@@ -133,6 +137,8 @@ function FlybyEvent.wait(duration)
 - #### Parameters:
   - **duration:** `number`
 - **Returns:** `FlybyEvent`
+
+___
 
 ### `message`
 
@@ -149,6 +155,7 @@ function FlybyEvent.message(message, backgroundColor)
   - **backgroundColor:** `Color`
 - **Returns:** `FlybyEvent`
 
+___
 ```lua
 --- @param message string
 --- @return FlybyEvent
@@ -159,6 +166,8 @@ function FlybyEvent.message(message)
 - #### Parameters:
   - **message:** `string`
 - **Returns:** `FlybyEvent`
+
+___
 
 ### `script`
 

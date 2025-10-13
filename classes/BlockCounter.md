@@ -8,355 +8,428 @@ Inherits from `Block`
 
 ```lua
 ---@type boolean
-isBroken
+BlockCounter.isBroken
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `times`
 
 ```lua
 ---@type integer
-times
+BlockCounter.times
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
+
+### `type`
+
+```lua
+---@type EntityType
+BlockCounter.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
 
 ### `id`
 
 ```lua
 ---@type integer
-id
+BlockCounter.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+BlockCounter.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+BlockCounter.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+BlockCounter.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+BlockCounter.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+BlockCounter.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upSide`
 
 ```lua
 ---@type Side
-upSide
+BlockCounter.upSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downSide`
 
 ```lua
 ---@type Side
-downSide
+BlockCounter.downSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftSide`
 
 ```lua
 ---@type Side
-leftSide
+BlockCounter.leftSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightSide`
 
 ```lua
 ---@type Side
-rightSide
+BlockCounter.rightSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontSide`
 
 ```lua
 ---@type Side
-frontSide
+BlockCounter.frontSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backSide`
 
 ```lua
 ---@type Side
-backSide
+BlockCounter.backSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sides`
 
 ```lua
 ---@type Side[]
-sides
+BlockCounter.sides
 ```
 
 - **Type:** `Side[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `neighbors`
 
 ```lua
 ---@type Block[]
-neighbors
+BlockCounter.neighbors
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `adjacent`
 
 ```lua
 ---@type Block[]
-adjacent
+BlockCounter.adjacent
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upNeighbor`
 
 ```lua
 ---@type Block
-upNeighbor
+BlockCounter.upNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downNeighbor`
 
 ```lua
 ---@type Block
-downNeighbor
+BlockCounter.downNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightNeighbor`
 
 ```lua
 ---@type Block
-rightNeighbor
+BlockCounter.rightNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftNeighbor`
 
 ```lua
 ---@type Block
-leftNeighbor
+BlockCounter.leftNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontNeighbor`
 
 ```lua
 ---@type Block
-frontNeighbor
+BlockCounter.frontNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backNeighbor`
 
 ```lua
 ---@type Block
-backNeighbor
+BlockCounter.backNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+BlockCounter.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isVisited`
 
 ```lua
 ---@type boolean
-isVisited
+BlockCounter.isVisited
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isMoving`
 
 ```lua
 ---@type boolean
-isMoving
+BlockCounter.isMoving
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingSpeed`
 
 ```lua
 ---@type number
-movingSpeed
+BlockCounter.movingSpeed
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingDirection`
 
 ```lua
 ---@type Vector3
-movingDirection
+BlockCounter.movingDirection
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isInMovingRest`
 
 ```lua
 ---@type boolean
-isInMovingRest
+BlockCounter.isInMovingRest
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `intangible`
 
 ```lua
 ---@type boolean
-intangible
+BlockCounter.intangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+BlockCounter.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+BlockCounter.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -370,6 +443,8 @@ function BlockCounter:breakBlock()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `decrease`
 
 ```lua
@@ -380,6 +455,7 @@ function BlockCounter:decrease()
 - **Static:** No
 - **Returns:** `any`
 
+___
 ```lua
 --- @param ignoreActorsOnBlock boolean
 --- @return any
@@ -391,6 +467,8 @@ function BlockCounter:decrease(ignoreActorsOnBlock)
   - **ignoreActorsOnBlock:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `increase`
 
 ```lua
@@ -401,6 +479,7 @@ function BlockCounter:increase()
 - **Static:** No
 - **Returns:** `any`
 
+___
 ```lua
 --- @param ignoreActorsOnBlock boolean
 --- @return any
@@ -411,6 +490,8 @@ function BlockCounter:increase(ignoreActorsOnBlock)
 - #### Parameters:
   - **ignoreActorsOnBlock:** `boolean`
 - **Returns:** `any`
+
+___
 
 ### `setTimes`
 
@@ -425,6 +506,7 @@ function BlockCounter:setTimes(times)
   - **times:** `integer`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param times integer
 --- @param ignoreActorsOnBlock boolean
@@ -437,6 +519,8 @@ function BlockCounter:setTimes(times, ignoreActorsOnBlock)
   - **times:** `integer`
   - **ignoreActorsOnBlock:** `boolean`
 - **Returns:** `any`
+
+___
 
 ### `getSide`
 
@@ -451,6 +535,8 @@ function BlockCounter:getSide(face)
   - **face:** `Face`
 - **Returns:** `Side`
 
+___
+
 ### `markAsVisited`
 
 ```lua
@@ -461,6 +547,8 @@ function BlockCounter:markAsVisited()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -470,6 +558,8 @@ function BlockCounter:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -482,4 +572,99 @@ function BlockCounter:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function BlockCounter:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function BlockCounter:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function BlockCounter:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function BlockCounter:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function BlockCounter:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function BlockCounter:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function BlockCounter:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

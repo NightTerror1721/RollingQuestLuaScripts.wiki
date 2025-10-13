@@ -6,68 +6,74 @@
 
 ```lua
 ---@type string
-type
+ElementPropertyInfo.type
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isHidden`
 
 ```lua
 ---@type boolean
-isHidden
+ElementPropertyInfo.isHidden
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+ElementPropertyInfo.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `description`
 
 ```lua
 ---@type string
-description
+ElementPropertyInfo.description
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `defaultValue`
 
 ```lua
 ---@type any
-defaultValue
+ElementPropertyInfo.defaultValue
 ```
 
 - **Type:** `any`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `enumValues`
 
 ```lua
 ---@type any[]
-enumValues
+ElementPropertyInfo.enumValues
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
-___
-___

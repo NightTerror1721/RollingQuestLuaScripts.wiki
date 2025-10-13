@@ -1,7 +1,5 @@
 ﻿# Class `CampaignCompletionState`
 
-___
-
 ## Methods
 
 ### `getEpisodeState`
@@ -17,6 +15,8 @@ function CampaignCompletionState:getEpisodeState(episode)
   - **episode:** `CampaignEpisode`
 - **Returns:** `EpisodeCompletionState`
 
+___
+
 ### `getLevelState`
 
 ```lua
@@ -29,6 +29,8 @@ function CampaignCompletionState:getLevelState(level)
 - #### Parameters:
   - **level:** `CampaignLevel`
 - **Returns:** `LevelCompletionState`
+
+___
 
 ### `isLevelCompleted`
 
@@ -43,6 +45,8 @@ function CampaignCompletionState:isLevelCompleted(level)
   - **level:** `CampaignLevel`
 - **Returns:** `boolean`
 
+___
+
 ### `hasAllFruitsCollected`
 
 ```lua
@@ -55,6 +59,8 @@ function CampaignCompletionState:hasAllFruitsCollected(campaign)
 - #### Parameters:
   - **campaign:** `Campaign`
 - **Returns:** `boolean`
+
+___
 
 ### `updateLevelState`
 
@@ -83,6 +89,8 @@ function CampaignCompletionState:updateLevelState(level, isDiscovered, isComplet
   - **bestLevelTime:** `number?`
 - **Returns:** `any`
 
+___
+
 ### `createUpdateLevelRequest`
 
 ```lua
@@ -96,6 +104,8 @@ function CampaignCompletionState:createUpdateLevelRequest(level)
   - **level:** `CampaignLevel`
 - **Returns:** `UpdateLevelRequest`
 
+___
+
 ### `applyUpdateLevelRequest`
 
 ```lua
@@ -108,6 +118,8 @@ function CampaignCompletionState:applyUpdateLevelRequest(request)
 - #### Parameters:
   - **request:** `UpdateLevelRequest`
 - **Returns:** `any`
+
+___
 
 ### `setLevelIsCompleted`
 
@@ -124,6 +136,8 @@ function CampaignCompletionState:setLevelIsCompleted(level, isCompleted)
   - **isCompleted:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `setLevelIsDiscovered`
 
 ```lua
@@ -138,6 +152,8 @@ function CampaignCompletionState:setLevelIsDiscovered(level, isDiscovered)
   - **level:** `CampaignLevel`
   - **isDiscovered:** `boolean`
 - **Returns:** `any`
+
+___
 
 ### `setLevelIsTreasureCollected`
 
@@ -154,6 +170,8 @@ function CampaignCompletionState:setLevelIsTreasureCollected(level, isTreasureCo
   - **isTreasureCollected:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `setLevelIsFruitCollected`
 
 ```lua
@@ -168,6 +186,8 @@ function CampaignCompletionState:setLevelIsFruitCollected(level, isFruitCollecte
   - **level:** `CampaignLevel`
   - **isFruitCollected:** `boolean`
 - **Returns:** `any`
+
+___
 
 ### `setLevelIsCompletedWithinHourglassTime`
 
@@ -184,6 +204,8 @@ function CampaignCompletionState:setLevelIsCompletedWithinHourglassTime(level, i
   - **isCompletedWithinHourglassTime:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `setLevelBestScoreLevel`
 
 ```lua
@@ -199,6 +221,8 @@ function CampaignCompletionState:setLevelBestScoreLevel(level, bestScoreLevel)
   - **bestScoreLevel:** `integer`
 - **Returns:** `any`
 
+___
+
 ### `setLevelBestLevelTime`
 
 ```lua
@@ -213,6 +237,3 @@ function CampaignCompletionState:setLevelBestLevelTime(level, bestLevelTime)
   - **level:** `CampaignLevel`
   - **bestLevelTime:** `number`
 - **Returns:** `any`
-
-___
-___

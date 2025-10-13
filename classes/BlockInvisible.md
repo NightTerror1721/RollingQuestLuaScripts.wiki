@@ -8,366 +8,441 @@ Inherits from `Block`
 
 ```lua
 ---@type boolean
-isFarInvisible
+BlockInvisible.isFarInvisible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isNearInvisible`
 
 ```lua
 ---@type boolean
-isNearInvisible
+BlockInvisible.isNearInvisible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isFullInvisible`
 
 ```lua
 ---@type boolean
-isFullInvisible
+BlockInvisible.isFullInvisible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+BlockInvisible.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+BlockInvisible.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+BlockInvisible.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+BlockInvisible.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+BlockInvisible.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+BlockInvisible.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+BlockInvisible.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upSide`
 
 ```lua
 ---@type Side
-upSide
+BlockInvisible.upSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downSide`
 
 ```lua
 ---@type Side
-downSide
+BlockInvisible.downSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftSide`
 
 ```lua
 ---@type Side
-leftSide
+BlockInvisible.leftSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightSide`
 
 ```lua
 ---@type Side
-rightSide
+BlockInvisible.rightSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontSide`
 
 ```lua
 ---@type Side
-frontSide
+BlockInvisible.frontSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backSide`
 
 ```lua
 ---@type Side
-backSide
+BlockInvisible.backSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sides`
 
 ```lua
 ---@type Side[]
-sides
+BlockInvisible.sides
 ```
 
 - **Type:** `Side[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `neighbors`
 
 ```lua
 ---@type Block[]
-neighbors
+BlockInvisible.neighbors
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `adjacent`
 
 ```lua
 ---@type Block[]
-adjacent
+BlockInvisible.adjacent
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upNeighbor`
 
 ```lua
 ---@type Block
-upNeighbor
+BlockInvisible.upNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downNeighbor`
 
 ```lua
 ---@type Block
-downNeighbor
+BlockInvisible.downNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightNeighbor`
 
 ```lua
 ---@type Block
-rightNeighbor
+BlockInvisible.rightNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftNeighbor`
 
 ```lua
 ---@type Block
-leftNeighbor
+BlockInvisible.leftNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontNeighbor`
 
 ```lua
 ---@type Block
-frontNeighbor
+BlockInvisible.frontNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backNeighbor`
 
 ```lua
 ---@type Block
-backNeighbor
+BlockInvisible.backNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+BlockInvisible.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isVisited`
 
 ```lua
 ---@type boolean
-isVisited
+BlockInvisible.isVisited
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isMoving`
 
 ```lua
 ---@type boolean
-isMoving
+BlockInvisible.isMoving
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingSpeed`
 
 ```lua
 ---@type number
-movingSpeed
+BlockInvisible.movingSpeed
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingDirection`
 
 ```lua
 ---@type Vector3
-movingDirection
+BlockInvisible.movingDirection
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isInMovingRest`
 
 ```lua
 ---@type boolean
-isInMovingRest
+BlockInvisible.isInMovingRest
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `intangible`
 
 ```lua
 ---@type boolean
-intangible
+BlockInvisible.intangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+BlockInvisible.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+BlockInvisible.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -384,6 +459,8 @@ function BlockInvisible:getSide(face)
   - **face:** `Face`
 - **Returns:** `Side`
 
+___
+
 ### `markAsVisited`
 
 ```lua
@@ -394,6 +471,8 @@ function BlockInvisible:markAsVisited()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -403,6 +482,8 @@ function BlockInvisible:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -415,4 +496,99 @@ function BlockInvisible:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function BlockInvisible:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function BlockInvisible:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function BlockInvisible:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function BlockInvisible:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function BlockInvisible:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function BlockInvisible:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function BlockInvisible:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

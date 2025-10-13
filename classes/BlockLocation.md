@@ -6,57 +6,61 @@
 
 ```lua
 ---@type integer
-x
+BlockLocation.x
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `y`
 
 ```lua
 ---@type integer
-y
+BlockLocation.y
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `z`
 
 ```lua
 ---@type integer
-z
+BlockLocation.z
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `side`
 
 ```lua
 ---@type Face
-side
+BlockLocation.side
 ```
 
 - **Type:** `Face`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `direction`
 
 ```lua
 ---@type Orientation
-direction
+BlockLocation.direction
 ```
 
 - **Type:** `Orientation`
 - **Read\-only:** No
 - **Static:** No
-
-___
-___
-___

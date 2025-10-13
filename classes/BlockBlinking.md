@@ -8,377 +8,454 @@ Inherits from `Block`
 
 ```lua
 ---@type number
-timeActivated
+BlockBlinking.timeActivated
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `timeDeactivated`
 
 ```lua
 ---@type number
-timeDeactivated
+BlockBlinking.timeDeactivated
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `timeBlending`
 
 ```lua
 ---@type number
-timeBlending
+BlockBlinking.timeBlending
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `phase`
 
 ```lua
 ---@type number
-phase
+BlockBlinking.phase
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
+### `type`
+
+```lua
+---@type EntityType
+BlockBlinking.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `id`
 
 ```lua
 ---@type integer
-id
+BlockBlinking.id
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+BlockBlinking.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+BlockBlinking.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+BlockBlinking.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+BlockBlinking.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `slot`
 
 ```lua
 ---@type BlockSlot
-slot
+BlockBlinking.slot
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upSide`
 
 ```lua
 ---@type Side
-upSide
+BlockBlinking.upSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downSide`
 
 ```lua
 ---@type Side
-downSide
+BlockBlinking.downSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftSide`
 
 ```lua
 ---@type Side
-leftSide
+BlockBlinking.leftSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightSide`
 
 ```lua
 ---@type Side
-rightSide
+BlockBlinking.rightSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontSide`
 
 ```lua
 ---@type Side
-frontSide
+BlockBlinking.frontSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backSide`
 
 ```lua
 ---@type Side
-backSide
+BlockBlinking.backSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sides`
 
 ```lua
 ---@type Side[]
-sides
+BlockBlinking.sides
 ```
 
 - **Type:** `Side[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `neighbors`
 
 ```lua
 ---@type Block[]
-neighbors
+BlockBlinking.neighbors
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `adjacent`
 
 ```lua
 ---@type Block[]
-adjacent
+BlockBlinking.adjacent
 ```
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `upNeighbor`
 
 ```lua
 ---@type Block
-upNeighbor
+BlockBlinking.upNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `downNeighbor`
 
 ```lua
 ---@type Block
-downNeighbor
+BlockBlinking.downNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `rightNeighbor`
 
 ```lua
 ---@type Block
-rightNeighbor
+BlockBlinking.rightNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `leftNeighbor`
 
 ```lua
 ---@type Block
-leftNeighbor
+BlockBlinking.leftNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `frontNeighbor`
 
 ```lua
 ---@type Block
-frontNeighbor
+BlockBlinking.frontNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `backNeighbor`
 
 ```lua
 ---@type Block
-backNeighbor
+BlockBlinking.backNeighbor
 ```
 
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+BlockBlinking.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isVisited`
 
 ```lua
 ---@type boolean
-isVisited
+BlockBlinking.isVisited
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isMoving`
 
 ```lua
 ---@type boolean
-isMoving
+BlockBlinking.isMoving
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingSpeed`
 
 ```lua
 ---@type number
-movingSpeed
+BlockBlinking.movingSpeed
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `movingDirection`
 
 ```lua
 ---@type Vector3
-movingDirection
+BlockBlinking.movingDirection
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isInMovingRest`
 
 ```lua
 ---@type boolean
-isInMovingRest
+BlockBlinking.isInMovingRest
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `intangible`
 
 ```lua
 ---@type boolean
-intangible
+BlockBlinking.intangible
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+BlockBlinking.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+BlockBlinking.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -395,6 +472,8 @@ function BlockBlinking:getSide(face)
   - **face:** `Face`
 - **Returns:** `Side`
 
+___
+
 ### `markAsVisited`
 
 ```lua
@@ -405,6 +484,8 @@ function BlockBlinking:markAsVisited()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `enable`
 
 ```lua
@@ -414,6 +495,8 @@ function BlockBlinking:enable()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `disable`
 
@@ -426,4 +509,99 @@ function BlockBlinking:disable()
 - **Returns:** `any`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function BlockBlinking:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function BlockBlinking:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function BlockBlinking:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function BlockBlinking:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function BlockBlinking:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function BlockBlinking:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function BlockBlinking:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

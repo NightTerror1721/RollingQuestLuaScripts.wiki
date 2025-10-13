@@ -2,106 +2,133 @@
 
 ## Properties
 
+### `type`
+
+```lua
+---@type EntityType
+Enemy.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `name`
 
 ```lua
 ---@type string
-name
+Enemy.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `tag`
 
 ```lua
 ---@type string
-tag
+Enemy.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+Enemy.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+Enemy.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `basis`
 
 ```lua
 ---@type Basis
-basis
+Enemy.basis
 ```
 
 - **Type:** `Basis`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `section`
 
 ```lua
 ---@type string
-section
+Enemy.section
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `currentGroundSide`
 
 ```lua
 ---@type Side
-currentGroundSide
+Enemy.currentGroundSide
 ```
 
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type any[]
-properties
+Enemy.properties
 ```
 
 - **Type:** `any[]`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type RawLocalData
-localData
+Enemy.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -115,6 +142,8 @@ function Enemy:enable()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `disable`
 
 ```lua
@@ -125,6 +154,8 @@ function Enemy:disable()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `kill`
 
 ```lua
@@ -134,6 +165,8 @@ function Enemy:kill()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `enableInteraction`
 
@@ -148,6 +181,8 @@ function Enemy:enableInteraction(interaction)
   - **interaction:** `EnemyInteraction`
 - **Returns:** `any`
 
+___
+
 ### `disableInteraction`
 
 ```lua
@@ -160,6 +195,8 @@ function Enemy:disableInteraction(interaction)
 - #### Parameters:
   - **interaction:** `EnemyInteraction`
 - **Returns:** `any`
+
+___
 
 ### `setInteractionEnabled`
 
@@ -176,6 +213,8 @@ function Enemy:setInteractionEnabled(interaction, enabled)
   - **enabled:** `boolean`
 - **Returns:** `any`
 
+___
+
 ### `isInteractionEnabled`
 
 ```lua
@@ -190,4 +229,99 @@ function Enemy:isInteractionEnabled(interaction)
 - **Returns:** `boolean`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function Enemy:asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
 ___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function Enemy:asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function Enemy:asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function Enemy:asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function Enemy:asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function Enemy:asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function Enemy:asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

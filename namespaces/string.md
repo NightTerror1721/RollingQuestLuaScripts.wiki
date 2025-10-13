@@ -1,7 +1,5 @@
 ﻿# Namespace `string`
 
-___
-
 ## Functions
 
 ### `byte`
@@ -21,6 +19,8 @@ function byte(s, i?, j?)
   - **j?:** `number`
 - **Returns:** `string`
 
+___
+
 ### `char`
 
 ```lua
@@ -33,6 +33,8 @@ function char(charCodes)
 - #### Parameters:
   - **charCodes:** `number`
 - **Returns:** `string`
+
+___
 
 ### `find`
 
@@ -53,6 +55,8 @@ function find(s, pattern, init?, plain?)
   - **plain?:** `boolean`
 - **Returns:** `number[]`
 
+___
+
 ### `format`
 
 ```lua
@@ -68,6 +72,8 @@ function format(stringToFormat, args)
   - **args:** `any`
 - **Returns:** `string`
 
+___
+
 ### `gmatch`
 
 ```lua
@@ -82,6 +88,8 @@ function gmatch(s, pattern)
   - **s:** `string`
   - **pattern:** `string`
 - **Returns:** `Iterator<string>`
+
+___
 
 ### `gsub`
 
@@ -102,6 +110,8 @@ function gsub(s, pattern, repl, n?)
   - **n?:** `number`
 - **Returns:** `string`
 
+___
+
 ### `len`
 
 ```lua
@@ -115,6 +125,8 @@ function len(s)
   - **s:** `string`
 - **Returns:** `number`
 
+___
+
 ### `lower`
 
 ```lua
@@ -127,6 +139,8 @@ function lower(s)
 - #### Parameters:
   - **s:** `string`
 - **Returns:** `string`
+
+___
 
 ### `match`
 
@@ -145,6 +159,8 @@ function match(s, pattern, init?)
   - **init?:** `number`
 - **Returns:** `string?`
 
+___
+
 ### `rep`
 
 ```lua
@@ -162,6 +178,8 @@ function rep(s, n, sep?)
   - **sep?:** `string`
 - **Returns:** `string`
 
+___
+
 ### `reverse`
 
 ```lua
@@ -174,6 +192,8 @@ function reverse(s)
 - #### Parameters:
   - **s:** `string`
 - **Returns:** `string`
+
+___
 
 ### `sub`
 
@@ -192,6 +212,8 @@ function sub(s, i, j?)
   - **j?:** `number`
 - **Returns:** `string`
 
+___
+
 ### `upper`
 
 ```lua
@@ -204,5 +226,3 @@ function upper(s)
 - #### Parameters:
   - **s:** `string`
 - **Returns:** `string`
-
-___

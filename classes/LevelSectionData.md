@@ -6,106 +6,98 @@
 
 ```lua
 ---@type boolean
-isMainSection
+LevelSectionData.isMainSection
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `sectionId`
 
 ```lua
 ---@type string
-sectionId
+LevelSectionData.sectionId
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `theme`
 
 ```lua
 ---@type string
-theme
+LevelSectionData.theme
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `music`
 
 ```lua
 ---@type string
-music
+LevelSectionData.music
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `darkMode`
 
 ```lua
 ---@type boolean
-darkMode
+LevelSectionData.darkMode
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `skyboxGridEnabled`
 
 ```lua
 ---@type boolean
-skyboxGridEnabled
+LevelSectionData.skyboxGridEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `themeMode`
 
 ```lua
 ---@type ThemeMode
-themeMode
+LevelSectionData.themeMode
 ```
 
 - **Type:** `ThemeMode`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `blocksCount`
 
 ```lua
 ---@type integer
-blocksCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `enemiesCount`
-
-```lua
----@type integer
-enemiesCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `ballsCount`
-
-```lua
----@type integer
-ballsCount
+LevelSectionData.blocksCount
 ```
 
 - **Type:** `integer`
@@ -113,6 +105,30 @@ ballsCount
 - **Static:** No
 
 ___
+
+### `enemiesCount`
+
+```lua
+---@type integer
+LevelSectionData.enemiesCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `ballsCount`
+
+```lua
+---@type integer
+LevelSectionData.ballsCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** No
 
 ## Methods
 
@@ -131,6 +147,7 @@ function LevelSectionData:createNewBlock(slot, template)
   - **template:** `string`
 - **Returns:** `BlockData`
 
+___
 ```lua
 --- @param x integer
 --- @param y integer
@@ -148,6 +165,8 @@ function LevelSectionData:createNewBlock(x, y, z, template)
   - **template:** `string`
 - **Returns:** `BlockData`
 
+___
+
 ### `hasBlock`
 
 ```lua
@@ -161,6 +180,7 @@ function LevelSectionData:hasBlock(slot)
   - **slot:** `BlockSlot`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param x integer
 --- @param y integer
@@ -176,6 +196,8 @@ function LevelSectionData:hasBlock(x, y, z)
   - **z:** `integer`
 - **Returns:** `boolean`
 
+___
+
 ### `getBlock`
 
 ```lua
@@ -189,6 +211,7 @@ function LevelSectionData:getBlock(slot)
   - **slot:** `BlockSlot`
 - **Returns:** `BlockData`
 
+___
 ```lua
 --- @param x integer
 --- @param y integer
@@ -204,6 +227,8 @@ function LevelSectionData:getBlock(x, y, z)
   - **z:** `integer`
 - **Returns:** `BlockData`
 
+___
+
 ### `getAllBlocksIterator`
 
 ```lua
@@ -214,6 +239,8 @@ function LevelSectionData:getAllBlocksIterator()
 - **Static:** No
 - **Returns:** `BlockData[]`
 
+___
+
 ### `getAllBlocks`
 
 ```lua
@@ -223,6 +250,8 @@ function LevelSectionData:getAllBlocks()
 
 - **Static:** No
 - **Returns:** `BlockData[]`
+
+___
 
 ### `removeBlock`
 
@@ -237,6 +266,7 @@ function LevelSectionData:removeBlock(slot)
   - **slot:** `BlockSlot`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param x integer
 --- @param y integer
@@ -252,6 +282,8 @@ function LevelSectionData:removeBlock(x, y, z)
   - **z:** `integer`
 - **Returns:** `boolean`
 
+___
+
 ### `createNewEnemy`
 
 ```lua
@@ -264,6 +296,8 @@ function LevelSectionData:createNewEnemy(template)
 - #### Parameters:
   - **template:** `string`
 - **Returns:** `EnemyData`
+
+___
 
 ### `getEnemy`
 
@@ -278,6 +312,8 @@ function LevelSectionData:getEnemy(index)
   - **index:** `integer`
 - **Returns:** `EnemyData`
 
+___
+
 ### `getAllEnemiesIterator`
 
 ```lua
@@ -288,6 +324,8 @@ function LevelSectionData:getAllEnemiesIterator()
 - **Static:** No
 - **Returns:** `EnemyData[]`
 
+___
+
 ### `getAllEnemies`
 
 ```lua
@@ -297,6 +335,8 @@ function LevelSectionData:getAllEnemies()
 
 - **Static:** No
 - **Returns:** `EnemyData[]`
+
+___
 
 ### `removeEnemy`
 
@@ -311,6 +351,7 @@ function LevelSectionData:removeEnemy(enemy)
   - **enemy:** `EnemyData`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param index integer
 --- @return boolean
@@ -321,6 +362,8 @@ function LevelSectionData:removeEnemy(index)
 - #### Parameters:
   - **index:** `integer`
 - **Returns:** `boolean`
+
+___
 
 ### `createNewBall`
 
@@ -337,6 +380,8 @@ function LevelSectionData:createNewBall(template, order)
   - **order:** `integer`
 - **Returns:** `BallData`
 
+___
+
 ### `getBall`
 
 ```lua
@@ -350,6 +395,8 @@ function LevelSectionData:getBall(index)
   - **index:** `integer`
 - **Returns:** `BallData`
 
+___
+
 ### `getAllBallsIterator`
 
 ```lua
@@ -360,6 +407,8 @@ function LevelSectionData:getAllBallsIterator()
 - **Static:** No
 - **Returns:** `BallData[]`
 
+___
+
 ### `getAllBalls`
 
 ```lua
@@ -369,6 +418,8 @@ function LevelSectionData:getAllBalls()
 
 - **Static:** No
 - **Returns:** `BallData[]`
+
+___
 
 ### `removeBall`
 
@@ -383,6 +434,7 @@ function LevelSectionData:removeBall(ball)
   - **ball:** `BallData`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param index integer
 --- @return boolean
@@ -393,6 +445,3 @@ function LevelSectionData:removeBall(index)
 - #### Parameters:
   - **index:** `integer`
 - **Returns:** `boolean`
-
-___
-___

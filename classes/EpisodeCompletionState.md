@@ -1,7 +1,5 @@
 ﻿# Class `EpisodeCompletionState`
 
-___
-
 ## Methods
 
 ### `getLevelState`
@@ -17,6 +15,8 @@ function EpisodeCompletionState:getLevelState(level)
   - **level:** `CampaignLevel`
 - **Returns:** `LevelCompletionState`
 
+___
+
 ### `isLevelCompleted`
 
 ```lua
@@ -29,6 +29,8 @@ function EpisodeCompletionState:isLevelCompleted(level)
 - #### Parameters:
   - **level:** `CampaignLevel`
 - **Returns:** `boolean`
+
+___
 
 ### `hasAllNormalCompleted`
 
@@ -43,6 +45,8 @@ function EpisodeCompletionState:hasAllNormalCompleted(episode)
   - **episode:** `CampaignEpisode`
 - **Returns:** `boolean`
 
+___
+
 ### `hasAllBonusCompleted`
 
 ```lua
@@ -55,6 +59,8 @@ function EpisodeCompletionState:hasAllBonusCompleted(episode)
 - #### Parameters:
   - **episode:** `CampaignEpisode`
 - **Returns:** `boolean`
+
+___
 
 ### `hasAllSecretCompleted`
 
@@ -69,6 +75,8 @@ function EpisodeCompletionState:hasAllSecretCompleted(episode)
   - **episode:** `CampaignEpisode`
 - **Returns:** `boolean`
 
+___
+
 ### `hasAnyNormalCompleted`
 
 ```lua
@@ -81,6 +89,8 @@ function EpisodeCompletionState:hasAnyNormalCompleted(episode)
 - #### Parameters:
   - **episode:** `CampaignEpisode`
 - **Returns:** `boolean`
+
+___
 
 ### `hasAnyBonusCompleted`
 
@@ -95,6 +105,8 @@ function EpisodeCompletionState:hasAnyBonusCompleted(episode)
   - **episode:** `CampaignEpisode`
 - **Returns:** `boolean`
 
+___
+
 ### `hasAnySecretCompleted`
 
 ```lua
@@ -107,6 +119,8 @@ function EpisodeCompletionState:hasAnySecretCompleted(episode)
 - #### Parameters:
   - **episode:** `CampaignEpisode`
 - **Returns:** `boolean`
+
+___
 
 ### `getNormalCompletedCount`
 
@@ -121,6 +135,8 @@ function EpisodeCompletionState:getNormalCompletedCount(episode)
   - **episode:** `CampaignEpisode`
 - **Returns:** `integer`
 
+___
+
 ### `getBonusCompletedCount`
 
 ```lua
@@ -133,6 +149,8 @@ function EpisodeCompletionState:getBonusCompletedCount(episode)
 - #### Parameters:
   - **episode:** `CampaignEpisode`
 - **Returns:** `integer`
+
+___
 
 ### `getSecretCompletedCount`
 
@@ -147,6 +165,8 @@ function EpisodeCompletionState:getSecretCompletedCount(episode)
   - **episode:** `CampaignEpisode`
 - **Returns:** `integer`
 
+___
+
 ### `getCollectedFruitsCount`
 
 ```lua
@@ -160,6 +180,8 @@ function EpisodeCompletionState:getCollectedFruitsCount(episode)
   - **episode:** `CampaignEpisode`
 - **Returns:** `integer`
 
+___
+
 ### `hasAllFruitsCollected`
 
 ```lua
@@ -172,6 +194,3 @@ function EpisodeCompletionState:hasAllFruitsCollected(episode)
 - #### Parameters:
   - **episode:** `CampaignEpisode`
 - **Returns:** `boolean`
-
-___
-___

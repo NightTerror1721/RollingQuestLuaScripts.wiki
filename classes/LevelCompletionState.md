@@ -6,79 +6,87 @@
 
 ```lua
 ---@type boolean
-isDiscovered
+LevelCompletionState.isDiscovered
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isCompleted`
 
 ```lua
 ---@type boolean
-isCompleted
+LevelCompletionState.isCompleted
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isTreasureCollected`
 
 ```lua
 ---@type boolean
-isTreasureCollected
+LevelCompletionState.isTreasureCollected
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isFruitCollected`
 
 ```lua
 ---@type boolean
-isFruitCollected
+LevelCompletionState.isFruitCollected
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isCompletedWithinHourglassTime`
 
 ```lua
 ---@type boolean
-isCompletedWithinHourglassTime
+LevelCompletionState.isCompletedWithinHourglassTime
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `bestScoreLevel`
 
 ```lua
 ---@type integer
-bestScoreLevel
+LevelCompletionState.bestScoreLevel
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `bestLevelTime`
 
 ```lua
 ---@type number
-bestLevelTime
+LevelCompletionState.bestLevelTime
 ```
 
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
-___
-___

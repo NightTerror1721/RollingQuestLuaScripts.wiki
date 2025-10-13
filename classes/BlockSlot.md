@@ -6,47 +6,51 @@
 
 ```lua
 ---@type integer
-x
+BlockSlot.x
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `y`
 
 ```lua
 ---@type integer
-y
+BlockSlot.y
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `z`
 
 ```lua
 ---@type integer
-z
+BlockSlot.z
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `position`
 
 ```lua
 ---@type Vector3
-position
+BlockSlot.position
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -67,6 +71,8 @@ function BlockSlot:translate(dx, dy, dz)
   - **dz:** `integer`
 - **Returns:** `BlockSlot`
 
+___
+
 ### `translateFromBasis`
 
 ```lua
@@ -86,8 +92,6 @@ function BlockSlot:translateFromBasis(basis, dx, dy, dz)
   - **dz:** `integer`
 - **Returns:** `BlockSlot`
 
-___
-
 ## Static Properties
 
 ### `default`
@@ -95,14 +99,12 @@ ___
 ```lua
 --- static
 ---@type BlockSlot
-default
+BlockSlot.default
 ```
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** Yes
-
-___
 
 ## Static Methods
 

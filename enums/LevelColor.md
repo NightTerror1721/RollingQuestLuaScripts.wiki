@@ -21,106 +21,128 @@
 
 ```lua
 ---@type number
-Red = 0
+LevelColor.Red = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Blue`
 
 ```lua
 ---@type number
-Blue = 1
+LevelColor.Blue = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Green`
 
 ```lua
 ---@type number
-Green = 2
+LevelColor.Green = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Yellow`
 
 ```lua
 ---@type number
-Yellow = 3
+LevelColor.Yellow = 3
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Cyan`
 
 ```lua
 ---@type number
-Cyan = 4
+LevelColor.Cyan = 4
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Orange`
 
 ```lua
 ---@type number
-Orange = 5
+LevelColor.Orange = 5
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Violet`
 
 ```lua
 ---@type number
-Violet = 6
+LevelColor.Violet = 6
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Magenta`
 
 ```lua
 ---@type number
-Magenta = 7
+LevelColor.Magenta = 7
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Turquoise`
 
 ```lua
 ---@type number
-Turquoise = 8
+LevelColor.Turquoise = 8
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Lime`
 
 ```lua
 ---@type number
-Lime = 9
+LevelColor.Lime = 9
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Salmon`
 
 ```lua
 ---@type number
-Salmon = 10
+LevelColor.Salmon = 10
 ```
 
 - **Type:** `number`
+
+___
 
 ### `White`
 
 ```lua
 ---@type number
-White = 11
+LevelColor.White = 11
 ```
 
 - **Type:** `number`

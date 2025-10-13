@@ -6,25 +6,25 @@
 
 ```lua
 ---@type string
-name
+MessageData.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `languages`
 
 ```lua
 ---@type string[]
-languages
+MessageData.languages
 ```
 
 - **Type:** `string[]`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -43,6 +43,8 @@ function MessageData:setText(language, text)
   - **text:** `string`
 - **Returns:** `any`
 
+___
+
 ### `getText`
 
 ```lua
@@ -55,6 +57,8 @@ function MessageData:getText(language)
 - #### Parameters:
   - **language:** `string`
 - **Returns:** `string`
+
+___
 
 ### `removeText`
 
@@ -69,6 +73,8 @@ function MessageData:removeText(language)
   - **language:** `string`
 - **Returns:** `any`
 
+___
+
 ### `clearTexts`
 
 ```lua
@@ -78,6 +84,3 @@ function MessageData:clearTexts()
 
 - **Static:** No
 - **Returns:** `any`
-
-___
-___

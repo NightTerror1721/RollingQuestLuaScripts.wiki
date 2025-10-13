@@ -7,595 +7,147 @@
 ```lua
 --- static
 ---@type string
-tag
+Level.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `localData`
 
 ```lua
 --- static
 ---@type RawLocalData
-localData
+Level.localData
 ```
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
+### `type`
+
+```lua
+--- static
+---@type EntityType
+Level.type
+```
+
+- **Type:** `EntityType`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
 ### `campaignGlobalData`
 
 ```lua
 --- static
 ---@type LocalData
-campaignGlobalData
+Level.campaignGlobalData
 ```
 
 - **Type:** `LocalData`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `mainSection`
 
 ```lua
 --- static
 ---@type LevelSection
-mainSection
+Level.mainSection
 ```
 
 - **Type:** `LevelSection`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `campaign`
 
 ```lua
 --- static
 ---@type string
-campaign
+Level.campaign
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `campaignEpisode`
 
 ```lua
 --- static
 ---@type string
-campaignEpisode
+Level.campaignEpisode
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `campaignEpisodeIndex`
 
 ```lua
 --- static
 ---@type integer
-campaignEpisodeIndex
+Level.campaignEpisodeIndex
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `campaignLevelName`
 
 ```lua
 --- static
 ---@type string
-campaignLevelName
+Level.campaignLevelName
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** Yes
 
+___
+
 ### `campaignLevelIndex`
 
 ```lua
 --- static
 ---@type integer
-campaignLevelIndex
+Level.campaignLevelIndex
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
+
+___
 
 ### `isCampaignNormalLevel`
 
 ```lua
 --- static
 ---@type boolean
-isCampaignNormalLevel
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `isCampaignBonusLevel`
-
-```lua
---- static
----@type boolean
-isCampaignBonusLevel
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `isCampaignSecretLevel`
-
-```lua
---- static
----@type boolean
-isCampaignSecretLevel
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `campaignNormalLevelNumber`
-
-```lua
---- static
----@type integer
-campaignNormalLevelNumber
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `visitableBlocksCount`
-
-```lua
---- static
----@type integer
-visitableBlocksCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `keysCount`
-
-```lua
---- static
----@type integer
-keysCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `treasureCount`
-
-```lua
---- static
----@type integer
-treasureCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `hasFruit`
-
-```lua
---- static
----@type boolean
-hasFruit
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `treasureTotalScore`
-
-```lua
---- static
----@type integer
-treasureTotalScore
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `maxTime`
-
-```lua
---- static
----@type number
-maxTime
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `initialTime`
-
-```lua
---- static
----@type number
-initialTime
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `timer`
-
-```lua
---- static
----@type Timer
-timer
-```
-
-- **Type:** `Timer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `currentBall`
-
-```lua
---- static
----@type Ball
-currentBall
-```
-
-- **Type:** `Ball`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `areFruitsEnabled`
-
-```lua
---- static
----@type boolean
-areFruitsEnabled
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `currentFruitIndex`
-
-```lua
---- static
----@type integer
-currentFruitIndex
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `areAllRequiredFruitsToBonusCollected`
-
-```lua
---- static
----@type boolean
-areAllRequiredFruitsToBonusCollected
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `areAllFruitsCollected`
-
-```lua
---- static
----@type boolean
-areAllFruitsCollected
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `glassesTime`
-
-```lua
---- static
----@type number
-glassesTime
-```
-
-- **Type:** `number`
-- **Read\-only:** No
-- **Static:** Yes
-
-### `isDarkModeEnabled`
-
-```lua
---- static
----@type boolean
-isDarkModeEnabled
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `remainingTime`
-
-```lua
---- static
----@type number
-remainingTime
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `isHourglassEnabled`
-
-```lua
---- static
----@type boolean
-isHourglassEnabled
-```
-
-- **Type:** `boolean`
-- **Read\-only:** No
-- **Static:** Yes
-
-### `isHourglassBlocked`
-
-```lua
---- static
----@type boolean
-isHourglassBlocked
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `hourglassEndsCausesLoseLevel`
-
-```lua
---- static
----@type boolean
-hourglassEndsCausesLoseLevel
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `currentLives`
-
-```lua
---- static
----@type integer
-currentLives
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `hasInfiniteLives`
-
-```lua
---- static
----@type boolean
-hasInfiniteLives
-```
-
-- **Type:** `boolean`
-- **Read\-only:** No
-- **Static:** Yes
-
-### `remainingKeys`
-
-```lua
---- static
----@type integer
-remainingKeys
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `collectedKeys`
-
-```lua
---- static
----@type integer
-collectedKeys
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `areAllKeysCollected`
-
-```lua
---- static
----@type boolean
-areAllKeysCollected
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `isPlayerScoreEnabled`
-
-```lua
---- static
----@type boolean
-isPlayerScoreEnabled
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `isLevelScoreEnabled`
-
-```lua
---- static
----@type boolean
-isLevelScoreEnabled
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `playerScore`
-
-```lua
---- static
----@type integer
-playerScore
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `levelScore`
-
-```lua
---- static
----@type integer
-levelScore
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `levelLosePenalty`
-
-```lua
---- static
----@type integer
-levelLosePenalty
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `levelRestartPenalty`
-
-```lua
---- static
----@type integer
-levelRestartPenalty
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `treasureScoreCount`
-
-```lua
---- static
----@type integer
-treasureScoreCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `treasureCollected`
-
-```lua
---- static
----@type integer
-treasureCollected
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `treasureScoreCollected`
-
-```lua
---- static
----@type integer
-treasureScoreCollected
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `treasureCollectedPercentage`
-
-```lua
---- static
----@type number
-treasureCollectedPercentage
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `isElapsedTimeEnabled`
-
-```lua
---- static
----@type boolean
-isElapsedTimeEnabled
-```
-
-- **Type:** `boolean`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `elapsedTime`
-
-```lua
---- static
----@type number
-elapsedTime
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `isSleepingPillEffectActive`
-
-```lua
---- static
----@type boolean
-isSleepingPillEffectActive
+Level.isCampaignNormalLevel
 ```
 
 - **Type:** `boolean`
@@ -603,6 +155,564 @@ isSleepingPillEffectActive
 - **Static:** Yes
 
 ___
+
+### `isCampaignBonusLevel`
+
+```lua
+--- static
+---@type boolean
+Level.isCampaignBonusLevel
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `isCampaignSecretLevel`
+
+```lua
+--- static
+---@type boolean
+Level.isCampaignSecretLevel
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `campaignNormalLevelNumber`
+
+```lua
+--- static
+---@type integer
+Level.campaignNormalLevelNumber
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `visitableBlocksCount`
+
+```lua
+--- static
+---@type integer
+Level.visitableBlocksCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `keysCount`
+
+```lua
+--- static
+---@type integer
+Level.keysCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `treasureCount`
+
+```lua
+--- static
+---@type integer
+Level.treasureCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `hasFruit`
+
+```lua
+--- static
+---@type boolean
+Level.hasFruit
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `treasureTotalScore`
+
+```lua
+--- static
+---@type integer
+Level.treasureTotalScore
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `maxTime`
+
+```lua
+--- static
+---@type number
+Level.maxTime
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `initialTime`
+
+```lua
+--- static
+---@type number
+Level.initialTime
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `timer`
+
+```lua
+--- static
+---@type Timer
+Level.timer
+```
+
+- **Type:** `Timer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `currentBall`
+
+```lua
+--- static
+---@type Ball
+Level.currentBall
+```
+
+- **Type:** `Ball`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `areFruitsEnabled`
+
+```lua
+--- static
+---@type boolean
+Level.areFruitsEnabled
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `currentFruitIndex`
+
+```lua
+--- static
+---@type integer
+Level.currentFruitIndex
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `areAllRequiredFruitsToBonusCollected`
+
+```lua
+--- static
+---@type boolean
+Level.areAllRequiredFruitsToBonusCollected
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `areAllFruitsCollected`
+
+```lua
+--- static
+---@type boolean
+Level.areAllFruitsCollected
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `glassesTime`
+
+```lua
+--- static
+---@type number
+Level.glassesTime
+```
+
+- **Type:** `number`
+- **Read\-only:** No
+- **Static:** Yes
+
+___
+
+### `isDarkModeEnabled`
+
+```lua
+--- static
+---@type boolean
+Level.isDarkModeEnabled
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `remainingTime`
+
+```lua
+--- static
+---@type number
+Level.remainingTime
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `isHourglassEnabled`
+
+```lua
+--- static
+---@type boolean
+Level.isHourglassEnabled
+```
+
+- **Type:** `boolean`
+- **Read\-only:** No
+- **Static:** Yes
+
+___
+
+### `isHourglassBlocked`
+
+```lua
+--- static
+---@type boolean
+Level.isHourglassBlocked
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `hourglassEndsCausesLoseLevel`
+
+```lua
+--- static
+---@type boolean
+Level.hourglassEndsCausesLoseLevel
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `currentLives`
+
+```lua
+--- static
+---@type integer
+Level.currentLives
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `hasInfiniteLives`
+
+```lua
+--- static
+---@type boolean
+Level.hasInfiniteLives
+```
+
+- **Type:** `boolean`
+- **Read\-only:** No
+- **Static:** Yes
+
+___
+
+### `remainingKeys`
+
+```lua
+--- static
+---@type integer
+Level.remainingKeys
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `collectedKeys`
+
+```lua
+--- static
+---@type integer
+Level.collectedKeys
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `areAllKeysCollected`
+
+```lua
+--- static
+---@type boolean
+Level.areAllKeysCollected
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `isPlayerScoreEnabled`
+
+```lua
+--- static
+---@type boolean
+Level.isPlayerScoreEnabled
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `isLevelScoreEnabled`
+
+```lua
+--- static
+---@type boolean
+Level.isLevelScoreEnabled
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `playerScore`
+
+```lua
+--- static
+---@type integer
+Level.playerScore
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `levelScore`
+
+```lua
+--- static
+---@type integer
+Level.levelScore
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `levelLosePenalty`
+
+```lua
+--- static
+---@type integer
+Level.levelLosePenalty
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `levelRestartPenalty`
+
+```lua
+--- static
+---@type integer
+Level.levelRestartPenalty
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `treasureScoreCount`
+
+```lua
+--- static
+---@type integer
+Level.treasureScoreCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `treasureCollected`
+
+```lua
+--- static
+---@type integer
+Level.treasureCollected
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `treasureScoreCollected`
+
+```lua
+--- static
+---@type integer
+Level.treasureScoreCollected
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `treasureCollectedPercentage`
+
+```lua
+--- static
+---@type number
+Level.treasureCollectedPercentage
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `isElapsedTimeEnabled`
+
+```lua
+--- static
+---@type boolean
+Level.isElapsedTimeEnabled
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `elapsedTime`
+
+```lua
+--- static
+---@type number
+Level.elapsedTime
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `isSleepingPillEffectActive`
+
+```lua
+--- static
+---@type boolean
+Level.isSleepingPillEffectActive
+```
+
+- **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
 
 ## Functions
 
@@ -616,6 +726,8 @@ function Level.getSectionsIterator()
 - **Static:** No
 - **Returns:** `LevelSection[]`
 
+___
+
 ### `getAllSectionsBlocksIterator`
 
 ```lua
@@ -625,6 +737,8 @@ function Level.getAllSectionsBlocksIterator()
 
 - **Static:** No
 - **Returns:** `Block[]`
+
+___
 
 ### `getAllSectionsEnemiesIterator`
 
@@ -636,6 +750,8 @@ function Level.getAllSectionsEnemiesIterator()
 - **Static:** No
 - **Returns:** `Enemy[]`
 
+___
+
 ### `getAllSectionsBallsIterator`
 
 ```lua
@@ -645,6 +761,8 @@ function Level.getAllSectionsBallsIterator()
 
 - **Static:** No
 - **Returns:** `Ball[]`
+
+___
 
 ### `getAllSectionsItemsIterator`
 
@@ -656,6 +774,8 @@ function Level.getAllSectionsItemsIterator()
 - **Static:** No
 - **Returns:** `Item[]`
 
+___
+
 ### `getAllSectionsDecorationsIterator`
 
 ```lua
@@ -665,6 +785,8 @@ function Level.getAllSectionsDecorationsIterator()
 
 - **Static:** No
 - **Returns:** `Decoration[]`
+
+___
 
 ### `getSections`
 
@@ -676,6 +798,8 @@ function Level.getSections()
 - **Static:** No
 - **Returns:** `table`
 
+___
+
 ### `getAllSectionsBlocks`
 
 ```lua
@@ -685,6 +809,8 @@ function Level.getAllSectionsBlocks()
 
 - **Static:** No
 - **Returns:** `table`
+
+___
 
 ### `getAllSectionsEnemies`
 
@@ -696,6 +822,8 @@ function Level.getAllSectionsEnemies()
 - **Static:** No
 - **Returns:** `table`
 
+___
+
 ### `getAllSectionsBalls`
 
 ```lua
@@ -705,6 +833,8 @@ function Level.getAllSectionsBalls()
 
 - **Static:** No
 - **Returns:** `table`
+
+___
 
 ### `getAllSectionsItems`
 
@@ -716,6 +846,8 @@ function Level.getAllSectionsItems()
 - **Static:** No
 - **Returns:** `table`
 
+___
+
 ### `getAllSectionsDecorations`
 
 ```lua
@@ -725,6 +857,8 @@ function Level.getAllSectionsDecorations()
 
 - **Static:** No
 - **Returns:** `table`
+
+___
 
 ### `getSection`
 
@@ -739,6 +873,8 @@ function Level.getSection(sectionId)
   - **sectionId:** `string`
 - **Returns:** `LevelSection`
 
+___
+
 ### `hasSection`
 
 ```lua
@@ -751,6 +887,8 @@ function Level.hasSection(sectionId)
 - #### Parameters:
   - **sectionId:** `string`
 - **Returns:** `boolean`
+
+___
 
 ### `getBall`
 
@@ -765,6 +903,8 @@ function Level.getBall(index)
   - **index:** `integer`
 - **Returns:** `Ball`
 
+___
+
 ### `getNextTeleportTarget`
 
 ```lua
@@ -777,6 +917,8 @@ function Level.getNextTeleportTarget(origin)
 - #### Parameters:
   - **origin:** `Side`
 - **Returns:** `Side`
+
+___
 
 ### `getPortalSide`
 
@@ -792,6 +934,8 @@ function Level.getPortalSide(sectionId, color)
   - **sectionId:** `string`
   - **color:** `LevelColor`
 - **Returns:** `Side`
+
+___
 
 ### `getBlock`
 
@@ -812,6 +956,7 @@ function Level.getBlock(sectionId, x, y, z)
   - **z:** `integer`
 - **Returns:** `Block`
 
+___
 ```lua
 --- @param sectionId string
 --- @param slot BlockSlot
@@ -824,6 +969,8 @@ function Level.getBlock(sectionId, slot)
   - **sectionId:** `string`
   - **slot:** `BlockSlot`
 - **Returns:** `Block`
+
+___
 
 ### `hasBlock`
 
@@ -844,6 +991,7 @@ function Level.hasBlock(sectionId, x, y, z)
   - **z:** `integer`
 - **Returns:** `boolean`
 
+___
 ```lua
 --- @param sectionId string
 --- @param slot BlockSlot
@@ -856,6 +1004,8 @@ function Level.hasBlock(sectionId, slot)
   - **sectionId:** `string`
   - **slot:** `BlockSlot`
 - **Returns:** `boolean`
+
+___
 
 ### `delayAction`
 
@@ -872,6 +1022,8 @@ function Level.delayAction(delayTime, action)
   - **action:** `function`
 - **Returns:** `any`
 
+___
+
 ### `isFruitEnabled`
 
 ```lua
@@ -884,6 +1036,8 @@ function Level.isFruitEnabled(fruitIndex)
 - #### Parameters:
   - **fruitIndex:** `integer`
 - **Returns:** `boolean`
+
+___
 
 ### `isFruitCollected`
 
@@ -898,6 +1052,8 @@ function Level.isFruitCollected(fruitIndex)
   - **fruitIndex:** `integer`
 - **Returns:** `boolean`
 
+___
+
 ### `activateDarkMode`
 
 ```lua
@@ -907,6 +1063,8 @@ function Level.activateDarkMode()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `deactivateDarkMode`
 
@@ -918,6 +1076,8 @@ function Level.deactivateDarkMode()
 - **Static:** No
 - **Returns:** `any`
 
+___
+
 ### `invertHourglass`
 
 ```lua
@@ -927,6 +1087,8 @@ function Level.invertHourglass()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `increaseHourglassTime`
 
@@ -941,6 +1103,8 @@ function Level.increaseHourglassTime(amount)
   - **amount:** `number`
 - **Returns:** `any`
 
+___
+
 ### `decreaseHourglassTime`
 
 ```lua
@@ -953,6 +1117,8 @@ function Level.decreaseHourglassTime(amount)
 - #### Parameters:
   - **amount:** `number`
 - **Returns:** `any`
+
+___
 
 ### `giveLives`
 
@@ -967,6 +1133,8 @@ function Level.giveLives(amount)
   - **amount:** `integer`
 - **Returns:** `any`
 
+___
+
 ### `loseLives`
 
 ```lua
@@ -979,6 +1147,8 @@ function Level.loseLives(amount)
 - #### Parameters:
   - **amount:** `integer`
 - **Returns:** `any`
+
+___
 
 ### `giveScore`
 
@@ -993,6 +1163,8 @@ function Level.giveScore(score)
   - **score:** `integer`
 - **Returns:** `any`
 
+___
+
 ### `activateSleepingPillEffect`
 
 ```lua
@@ -1006,6 +1178,8 @@ function Level.activateSleepingPillEffect(seconds)
   - **seconds:** `number`
 - **Returns:** `any`
 
+___
+
 ### `deactivateSleepingPillEffect`
 
 ```lua
@@ -1015,6 +1189,8 @@ function Level.deactivateSleepingPillEffect()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `saveCheckpoint`
 
@@ -1026,6 +1202,7 @@ function Level.saveCheckpoint()
 - **Static:** No
 - **Returns:** `any`
 
+___
 ```lua
 --- @param side Side
 --- @return any
@@ -1036,6 +1213,8 @@ function Level.saveCheckpoint(side)
 - #### Parameters:
   - **side:** `Side`
 - **Returns:** `any`
+
+___
 
 ### `loseLevel`
 
@@ -1050,6 +1229,7 @@ function Level.loseLevel(cause)
   - **cause:** `LostLevelCause`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param cause string
 --- @return any
@@ -1061,6 +1241,8 @@ function Level.loseLevel(cause)
   - **cause:** `string`
 - **Returns:** `any`
 
+___
+
 ### `restartLevel`
 
 ```lua
@@ -1070,6 +1252,8 @@ function Level.restartLevel()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `completeLevel`
 
@@ -1084,6 +1268,7 @@ function Level.completeLevel(nextLevel)
   - **nextLevel:** `string`
 - **Returns:** `any`
 
+___
 ```lua
 --- @return any
 function Level.completeLevel()
@@ -1091,6 +1276,8 @@ function Level.completeLevel()
 
 - **Static:** No
 - **Returns:** `any`
+
+___
 
 ### `createProjectile`
 
@@ -1107,6 +1294,7 @@ function Level.createProjectile(sectionId, projectileProperties)
   - **projectileProperties:** `{ skin: string, origin: Vector3, rotation: Quaternion, tag: string?, power: number?, lifetime: number?, speed: number?, acceleration: number?, angularSpeed: number?, angularAcceleration: number?, angularLocalAxisRotation: Vector3, homingStrength: number?, maxHomingRange: number?, autoFire: boolean?, explodeOnCollideWithBlocks: boolean?, explodeOnCollideWithItems: boolean?, explodeOnCollideWithEnemies: boolean?, explodeOnCollideWithBalls: boolean?, explodeOnCollideWithDecorations: boolean?, explodeOnCollideWithProjectiles: boolean?, onFire: function?, onExplode: function?, onUpdate: function? }`
 - **Returns:** `Projectile`
 
+___
 ```lua
 --- @param sectionId string
 --- @param request ProjectileRequest
@@ -1119,6 +1307,8 @@ function Level.createProjectile(sectionId, request)
   - **sectionId:** `string`
   - **request:** `ProjectileRequest`
 - **Returns:** `Projectile`
+
+___
 
 ### `getAvailableProjectileSkins`
 
@@ -1134,3 +1324,99 @@ function Level.getAvailableProjectileSkins(sectionId)
 - **Returns:** `table`
 
 ___
+
+### `asLevel`
+
+```lua
+--- @return Level
+function Level.asLevel()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Level`
+
+___
+
+### `asBlock`
+
+```lua
+--- @return Block
+function Level.asBlock()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Block`
+
+___
+
+### `asSide`
+
+```lua
+--- @return Side
+function Level.asSide()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Side`
+
+___
+
+### `asItem`
+
+```lua
+--- @return Item
+function Level.asItem()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Item`
+
+___
+
+### `asEnemy`
+
+```lua
+--- @return Enemy
+function Level.asEnemy()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Enemy`
+
+___
+
+### `asBall`
+
+```lua
+--- @return Ball
+function Level.asBall()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Ball`
+
+___
+
+### `asDecoration`
+
+```lua
+--- @return Decoration
+function Level.asDecoration()
+```
+
+Casts the current element to a specific type if possible. Throws an error if the cast is invalid.
+
+- **Static:** No
+- **Returns:** `Decoration`

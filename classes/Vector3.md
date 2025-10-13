@@ -6,77 +6,76 @@
 
 ```lua
 ---@type number
-x
+Vector3.x
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `y`
 
 ```lua
 ---@type number
-y
+Vector3.y
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `z`
 
 ```lua
 ---@type number
-z
+Vector3.z
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `[][integer]: number`
 
 ```lua
 ---@param index integer
 ---@return number
-function __index(index)
+function Vector3.__index(index)
 
 ---@param index integer
 ---@param value number
-function __newindex(index, value)
+function Vector3.__newindex(index, value)
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 
+___
+
 ### `normalized`
 
 ```lua
 ---@type Vector3
-normalized
+Vector3.normalized
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `magnitude`
 
 ```lua
 ---@type number
-magnitude
-```
-
-- **Type:** `number`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `sqrMagnitude`
-
-```lua
----@type number
-sqrMagnitude
+Vector3.magnitude
 ```
 
 - **Type:** `number`
@@ -84,6 +83,17 @@ sqrMagnitude
 - **Static:** No
 
 ___
+
+### `sqrMagnitude`
+
+```lua
+---@type number
+Vector3.sqrMagnitude
+```
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** No
 
 ## Methods
 
@@ -96,6 +106,8 @@ function Vector3:copy()
 
 - **Static:** No
 - **Returns:** `Vector3`
+
+___
 
 ### `set`
 
@@ -114,6 +126,8 @@ function Vector3:set(x, y, z)
   - **z:** `number`
 - **Returns:** `any`
 
+___
+
 ### `normalize`
 
 ```lua
@@ -124,8 +138,6 @@ function Vector3:normalize()
 - **Static:** No
 - **Returns:** `any`
 
-___
-
 ## Static Properties
 
 ### `zero`
@@ -133,115 +145,7 @@ ___
 ```lua
 --- static
 ---@type Vector3
-zero
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `one`
-
-```lua
---- static
----@type Vector3
-one
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `forward`
-
-```lua
---- static
----@type Vector3
-forward
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `back`
-
-```lua
---- static
----@type Vector3
-back
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `up`
-
-```lua
---- static
----@type Vector3
-up
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `down`
-
-```lua
---- static
----@type Vector3
-down
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `left`
-
-```lua
---- static
----@type Vector3
-left
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `right`
-
-```lua
---- static
----@type Vector3
-right
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `positiveInfinity`
-
-```lua
---- static
----@type Vector3
-positiveInfinity
-```
-
-- **Type:** `Vector3`
-- **Read\-only:** Yes
-- **Static:** Yes
-
-### `negativeInfinity`
-
-```lua
---- static
----@type Vector3
-negativeInfinity
+Vector3.zero
 ```
 
 - **Type:** `Vector3`
@@ -249,6 +153,130 @@ negativeInfinity
 - **Static:** Yes
 
 ___
+
+### `one`
+
+```lua
+--- static
+---@type Vector3
+Vector3.one
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `forward`
+
+```lua
+--- static
+---@type Vector3
+Vector3.forward
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `back`
+
+```lua
+--- static
+---@type Vector3
+Vector3.back
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `up`
+
+```lua
+--- static
+---@type Vector3
+Vector3.up
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `down`
+
+```lua
+--- static
+---@type Vector3
+Vector3.down
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `left`
+
+```lua
+--- static
+---@type Vector3
+Vector3.left
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `right`
+
+```lua
+--- static
+---@type Vector3
+Vector3.right
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `positiveInfinity`
+
+```lua
+--- static
+---@type Vector3
+Vector3.positiveInfinity
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `negativeInfinity`
+
+```lua
+--- static
+---@type Vector3
+Vector3.negativeInfinity
+```
+
+- **Type:** `Vector3`
+- **Read\-only:** Yes
+- **Static:** Yes
 
 ## Static Methods
 
@@ -269,6 +297,7 @@ function Vector3.new(x, y, z)
   - **z:** `number`
 - **Returns:** `Vector3`
 
+___
 ```lua
 --- @return Vector3
 function Vector3.new()
@@ -276,6 +305,8 @@ function Vector3.new()
 
 - **Static:** Yes
 - **Returns:** `Vector3`
+
+___
 
 ### `scale`
 
@@ -290,6 +321,7 @@ function Vector3.scale(scale)
   - **scale:** `Vector3`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param a Vector3
 --- @param b Vector3
@@ -302,6 +334,8 @@ function Vector3.scale(a, b)
   - **a:** `Vector3`
   - **b:** `Vector3`
 - **Returns:** `Vector3`
+
+___
 
 ### `slerp`
 
@@ -320,6 +354,8 @@ function Vector3.slerp(a, b, t)
   - **t:** `number`
 - **Returns:** `Vector3`
 
+___
+
 ### `slerpUnclamped`
 
 ```lua
@@ -337,6 +373,8 @@ function Vector3.slerpUnclamped(a, b, t)
   - **t:** `number`
 - **Returns:** `Vector3`
 
+___
+
 ### `orthoNormalize`
 
 ```lua
@@ -352,6 +390,7 @@ function Vector3.orthoNormalize(normal, tangent)
   - **tangent:** `Vector3`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param normal Vector3
 --- @param tangent Vector3
@@ -366,6 +405,8 @@ function Vector3.orthoNormalize(normal, tangent, binormal)
   - **tangent:** `Vector3`
   - **binormal:** `Vector3`
 - **Returns:** `any`
+
+___
 
 ### `rotateTowards`
 
@@ -386,6 +427,8 @@ function Vector3.rotateTowards(current, target, maxRadiansDelta, maxMagnitudeDel
   - **maxMagnitudeDelta:** `number`
 - **Returns:** `Vector3`
 
+___
+
 ### `lerp`
 
 ```lua
@@ -402,6 +445,8 @@ function Vector3.lerp(a, b, t)
   - **b:** `Vector3`
   - **t:** `number`
 - **Returns:** `Vector3`
+
+___
 
 ### `lerpUnclamped`
 
@@ -420,6 +465,8 @@ function Vector3.lerpUnclamped(a, b, t)
   - **t:** `number`
 - **Returns:** `Vector3`
 
+___
+
 ### `moveTowards`
 
 ```lua
@@ -436,6 +483,8 @@ function Vector3.moveTowards(current, target, maxDistanceDelta)
   - **target:** `Vector3`
   - **maxDistanceDelta:** `number`
 - **Returns:** `Vector3`
+
+___
 
 ### `smoothDamp`
 
@@ -460,6 +509,7 @@ function Vector3.smoothDamp(current, target, currentVelocity, smoothTime, maxSpe
   - **deltaTime:** `number`
 - **Returns:** `Vector3`
 
+___
 ```lua
 --- @param current Vector3
 --- @param target Vector3
@@ -479,6 +529,7 @@ function Vector3.smoothDamp(current, target, currentVelocity, smoothTime, maxSpe
   - **maxSpeed:** `number`
 - **Returns:** `Vector3`
 
+___
 ```lua
 --- @param current Vector3
 --- @param target Vector3
@@ -496,6 +547,8 @@ function Vector3.smoothDamp(current, target, currentVelocity, smoothTime)
   - **smoothTime:** `number`
 - **Returns:** `Vector3`
 
+___
+
 ### `cross`
 
 ```lua
@@ -510,6 +563,8 @@ function Vector3.cross(lhs, rhs)
   - **lhs:** `Vector3`
   - **rhs:** `Vector3`
 - **Returns:** `Vector3`
+
+___
 
 ### `reflect`
 
@@ -526,6 +581,8 @@ function Vector3.reflect(inDirection, inNormal)
   - **inNormal:** `Vector3`
 - **Returns:** `Vector3`
 
+___
+
 ### `dot`
 
 ```lua
@@ -540,6 +597,8 @@ function Vector3.dot(lhs, rhs)
   - **lhs:** `Vector3`
   - **rhs:** `Vector3`
 - **Returns:** `number`
+
+___
 
 ### `project`
 
@@ -556,6 +615,8 @@ function Vector3.project(vector, onNormal)
   - **onNormal:** `Vector3`
 - **Returns:** `Vector3`
 
+___
+
 ### `projectOnPlane`
 
 ```lua
@@ -571,6 +632,8 @@ function Vector3.projectOnPlane(vector, planeNormal)
   - **planeNormal:** `Vector3`
 - **Returns:** `Vector3`
 
+___
+
 ### `angle`
 
 ```lua
@@ -585,6 +648,8 @@ function Vector3.angle(from, to)
   - **from:** `Vector3`
   - **to:** `Vector3`
 - **Returns:** `number`
+
+___
 
 ### `signedAngle`
 
@@ -603,6 +668,8 @@ function Vector3.signedAngle(from, to, axis)
   - **axis:** `Vector3`
 - **Returns:** `number`
 
+___
+
 ### `distance`
 
 ```lua
@@ -617,6 +684,8 @@ function Vector3.distance(a, b)
   - **a:** `Vector3`
   - **b:** `Vector3`
 - **Returns:** `number`
+
+___
 
 ### `clampMagnitude`
 
@@ -633,6 +702,8 @@ function Vector3.clampMagnitude(vector, maxLength)
   - **maxLength:** `number`
 - **Returns:** `Vector3`
 
+___
+
 ### `min`
 
 ```lua
@@ -647,6 +718,8 @@ function Vector3.min(lhs, rhs)
   - **lhs:** `Vector3`
   - **rhs:** `Vector3`
 - **Returns:** `Vector3`
+
+___
 
 ### `max`
 

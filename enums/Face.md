@@ -15,52 +15,62 @@
 
 ```lua
 ---@type number
-Up = 0
+Face.Up = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Down`
 
 ```lua
 ---@type number
-Down = 1
+Face.Down = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Left`
 
 ```lua
 ---@type number
-Left = 2
+Face.Left = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Right`
 
 ```lua
 ---@type number
-Right = 3
+Face.Right = 3
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Front`
 
 ```lua
 ---@type number
-Front = 4
+Face.Front = 4
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Back`
 
 ```lua
 ---@type number
-Back = 5
+Face.Back = 5
 ```
 
 - **Type:** `number`

@@ -6,80 +6,90 @@
 
 ```lua
 ---@type boolean?
-isDiscovered
+UpdateLevelRequest.isDiscovered
 ```
 
 - **Type:** `boolean?`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `isCompleted`
 
 ```lua
 ---@type boolean?
-isCompleted
+UpdateLevelRequest.isCompleted
 ```
 
 - **Type:** `boolean?`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `isTreasureCollected`
 
 ```lua
 ---@type boolean?
-isTreasureCollected
+UpdateLevelRequest.isTreasureCollected
 ```
 
 - **Type:** `boolean?`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `isFruitCollected`
 
 ```lua
 ---@type boolean?
-isFruitCollected
+UpdateLevelRequest.isFruitCollected
 ```
 
 - **Type:** `boolean?`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `isCompletedWithinHourglassTime`
 
 ```lua
 ---@type boolean?
-isCompletedWithinHourglassTime
+UpdateLevelRequest.isCompletedWithinHourglassTime
 ```
 
 - **Type:** `boolean?`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `bestScoreLevel`
 
 ```lua
 ---@type integer?
-bestScoreLevel
+UpdateLevelRequest.bestScoreLevel
 ```
 
 - **Type:** `integer?`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `bestLevelTime`
 
 ```lua
 ---@type number?
-bestLevelTime
+UpdateLevelRequest.bestLevelTime
 ```
 
 - **Type:** `number?`
 - **Read\-only:** No
 - **Static:** No
-
-___
 
 ## Methods
 
@@ -92,6 +102,3 @@ function UpdateLevelRequest:apply()
 
 - **Static:** No
 - **Returns:** `any`
-
-___
-___

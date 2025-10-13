@@ -6,310 +6,360 @@
 
 ```lua
 ---@type Campaign
-campaign
+CampaignLevel.campaign
 ```
 
 - **Type:** `Campaign`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `episode`
 
 ```lua
 ---@type CampaignEpisode
-episode
+CampaignLevel.episode
 ```
 
 - **Type:** `CampaignEpisode`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isNormal`
 
 ```lua
 ---@type boolean
-isNormal
+CampaignLevel.isNormal
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isBonus`
 
 ```lua
 ---@type boolean
-isBonus
+CampaignLevel.isBonus
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isSecret`
 
 ```lua
 ---@type boolean
-isSecret
+CampaignLevel.isSecret
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `name`
 
 ```lua
 ---@type string
-name
+CampaignLevel.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `index`
 
 ```lua
 ---@type integer
-index
+CampaignLevel.index
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `explorationName`
 
 ```lua
 ---@type string
-explorationName
+CampaignLevel.explorationName
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `alias`
 
 ```lua
 ---@type string
-alias
+CampaignLevel.alias
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `isHidden`
 
 ```lua
 ---@type boolean
-isHidden
+CampaignLevel.isHidden
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isPenaltyEnabled`
 
 ```lua
 ---@type boolean
-isPenaltyEnabled
+CampaignLevel.isPenaltyEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `hasValidNumber`
 
 ```lua
 ---@type boolean
-hasValidNumber
+CampaignLevel.hasValidNumber
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `number`
 
 ```lua
 ---@type integer
-number
+CampaignLevel.number
 ```
 
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasNextNormalLevel`
 
 ```lua
 ---@type boolean
-hasNextNormalLevel
+CampaignLevel.hasNextNormalLevel
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `nextNormalLevel`
 
 ```lua
 ---@type CampaignLevel
-nextNormalLevel
+CampaignLevel.nextNormalLevel
 ```
 
 - **Type:** `CampaignLevel`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `hasAssociatedBonusLevel`
 
 ```lua
 ---@type boolean
-hasAssociatedBonusLevel
+CampaignLevel.hasAssociatedBonusLevel
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `associatedBonusLevel`
 
 ```lua
 ---@type CampaignLevel
-associatedBonusLevel
+CampaignLevel.associatedBonusLevel
 ```
 
 - **Type:** `CampaignLevel`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `overrideMusic`
 
 ```lua
 ---@type string
-overrideMusic
+CampaignLevel.overrideMusic
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `overrideTheme`
 
 ```lua
 ---@type string
-overrideTheme
+CampaignLevel.overrideTheme
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `overrideThemeMode`
 
 ```lua
 ---@type ThemeMode?
-overrideThemeMode
+CampaignLevel.overrideThemeMode
 ```
 
 - **Type:** `ThemeMode?`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `useRandomBonusMusic`
 
 ```lua
 ---@type boolean
-useRandomBonusMusic
+CampaignLevel.useRandomBonusMusic
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `useRandomBonusBall`
 
 ```lua
 ---@type boolean
-useRandomBonusBall
+CampaignLevel.useRandomBonusBall
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isUnlocked`
 
 ```lua
 ---@type boolean
-isUnlocked
+CampaignLevel.isUnlocked
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isLocked`
 
 ```lua
 ---@type boolean
-isLocked
+CampaignLevel.isLocked
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isCompleted`
 
 ```lua
 ---@type boolean
-isCompleted
+CampaignLevel.isCompleted
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isCompletedWithinHourglassTime`
 
 ```lua
 ---@type boolean
-isCompletedWithinHourglassTime
+CampaignLevel.isCompletedWithinHourglassTime
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isTreasureCollected`
 
 ```lua
 ---@type boolean
-isTreasureCollected
+CampaignLevel.isTreasureCollected
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isFruitCollected`
 
 ```lua
 ---@type boolean
-isFruitCollected
+CampaignLevel.isFruitCollected
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
-___
-___

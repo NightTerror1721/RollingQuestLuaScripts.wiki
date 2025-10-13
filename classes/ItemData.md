@@ -6,90 +6,100 @@
 
 ```lua
 ---@type boolean
-isRespawnEnabled
+ItemData.isRespawnEnabled
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `respawnTime`
 
 ```lua
 ---@type number
-respawnTime
+ItemData.respawnTime
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `elem`
 
 ```lua
 ---@type ItemData
-elem
+ItemData.elem
 ```
 
 - **Type:** `ItemData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `template`
 
 ```lua
 ---@type string
-template
+ItemData.template
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptRef`
 
 ```lua
 ---@type string
-scriptRef
+ItemData.scriptRef
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptTag`
 
 ```lua
 ---@type string
-scriptTag
+ItemData.scriptTag
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `scriptVars`
 
 ```lua
 ---@type ScriptVariables
-scriptVars
+ItemData.scriptVars
 ```
 
 - **Type:** `ScriptVariables`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `properties`
 
 ```lua
 ---@type ElementPropertiesData
-properties
+ItemData.properties
 ```
 
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
-___
-___

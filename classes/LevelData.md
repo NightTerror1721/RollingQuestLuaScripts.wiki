@@ -6,117 +6,124 @@
 
 ```lua
 ---@type LevelSectionData
-mainSection
+LevelData.mainSection
 ```
 
 - **Type:** `LevelSectionData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `initialTime`
 
 ```lua
 ---@type integer
-initialTime
+LevelData.initialTime
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `maxTime`
 
 ```lua
 ---@type integer
-maxTime
+LevelData.maxTime
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `lives`
 
 ```lua
 ---@type integer
-lives
+LevelData.lives
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `hourglass`
 
 ```lua
 ---@type boolean
-hourglass
+LevelData.hourglass
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `infiniteLives`
 
 ```lua
 ---@type boolean
-infiniteLives
+LevelData.infiniteLives
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `scriptRef`
 
 ```lua
 ---@type string
-scriptRef
+LevelData.scriptRef
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `scriptTag`
 
 ```lua
 ---@type string
-scriptTag
+LevelData.scriptTag
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `scriptVars`
 
 ```lua
 ---@type ScriptVariables
-scriptVars
+LevelData.scriptVars
 ```
 
 - **Type:** `ScriptVariables`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `messagesCount`
 
 ```lua
 ---@type integer
-messagesCount
-```
-
-- **Type:** `integer`
-- **Read\-only:** Yes
-- **Static:** No
-
-### `scriptsCount`
-
-```lua
----@type integer
-scriptsCount
+LevelData.messagesCount
 ```
 
 - **Type:** `integer`
@@ -124,6 +131,17 @@ scriptsCount
 - **Static:** No
 
 ___
+
+### `scriptsCount`
+
+```lua
+---@type integer
+LevelData.scriptsCount
+```
+
+- **Type:** `integer`
+- **Read\-only:** Yes
+- **Static:** No
 
 ## Methods
 
@@ -140,6 +158,8 @@ function LevelData:createNewSection(sectionId)
   - **sectionId:** `string`
 - **Returns:** `LevelSectionData`
 
+___
+
 ### `hasSection`
 
 ```lua
@@ -152,6 +172,8 @@ function LevelData:hasSection(sectionId)
 - #### Parameters:
   - **sectionId:** `string`
 - **Returns:** `boolean`
+
+___
 
 ### `getSection`
 
@@ -166,6 +188,8 @@ function LevelData:getSection(sectionId)
   - **sectionId:** `string`
 - **Returns:** `LevelSectionData`
 
+___
+
 ### `getAllNormalSectionsIterator`
 
 ```lua
@@ -175,6 +199,8 @@ function LevelData:getAllNormalSectionsIterator()
 
 - **Static:** No
 - **Returns:** `LevelSectionData[]`
+
+___
 
 ### `getMainAndAllNormalSectionsIterator`
 
@@ -186,6 +212,8 @@ function LevelData:getMainAndAllNormalSectionsIterator()
 - **Static:** No
 - **Returns:** `LevelSectionData[]`
 
+___
+
 ### `getAllNormalSections`
 
 ```lua
@@ -196,6 +224,8 @@ function LevelData:getAllNormalSections()
 - **Static:** No
 - **Returns:** `LevelSectionData[]`
 
+___
+
 ### `getMainAndAllNormalSections`
 
 ```lua
@@ -205,6 +235,8 @@ function LevelData:getMainAndAllNormalSections()
 
 - **Static:** No
 - **Returns:** `LevelSectionData[]`
+
+___
 
 ### `createNewMessage`
 
@@ -219,6 +251,8 @@ function LevelData:createNewMessage(message)
   - **message:** `string`
 - **Returns:** `MessageData`
 
+___
+
 ### `hasMessage`
 
 ```lua
@@ -231,6 +265,8 @@ function LevelData:hasMessage(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `boolean`
+
+___
 
 ### `getMessage`
 
@@ -245,6 +281,8 @@ function LevelData:getMessage(name)
   - **name:** `string`
 - **Returns:** `MessageData`
 
+___
+
 ### `getAllMessagesIterator`
 
 ```lua
@@ -255,6 +293,8 @@ function LevelData:getAllMessagesIterator()
 - **Static:** No
 - **Returns:** `MessageData[]`
 
+___
+
 ### `getAllMessages`
 
 ```lua
@@ -264,6 +304,8 @@ function LevelData:getAllMessages()
 
 - **Static:** No
 - **Returns:** `MessageData[]`
+
+___
 
 ### `removeMessage`
 
@@ -278,6 +320,8 @@ function LevelData:removeMessage(name)
   - **name:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `createNewScript`
 
 ```lua
@@ -290,6 +334,8 @@ function LevelData:createNewScript(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `ScriptData`
+
+___
 
 ### `hasScript`
 
@@ -304,6 +350,8 @@ function LevelData:hasScript(name)
   - **name:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `getScript`
 
 ```lua
@@ -317,6 +365,8 @@ function LevelData:getScript(name)
   - **name:** `string`
 - **Returns:** `ScriptData`
 
+___
+
 ### `getAllScriptsIterator`
 
 ```lua
@@ -327,6 +377,8 @@ function LevelData:getAllScriptsIterator()
 - **Static:** No
 - **Returns:** `ScriptData[]`
 
+___
+
 ### `getAllScripts`
 
 ```lua
@@ -336,6 +388,8 @@ function LevelData:getAllScripts()
 
 - **Static:** No
 - **Returns:** `ScriptData[]`
+
+___
 
 ### `removeScript`
 
@@ -349,6 +403,3 @@ function LevelData:removeScript(name)
 - #### Parameters:
   - **name:** `string`
 - **Returns:** `boolean`
-
-___
-___

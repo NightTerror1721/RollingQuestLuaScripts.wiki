@@ -1,7 +1,5 @@
 ﻿# Namespace `Dialog`
 
-___
-
 ## Functions
 
 ### `createCloseable`
@@ -19,6 +17,7 @@ function Dialog.createCloseable(message, backgroundColor)
   - **backgroundColor:** `Color`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param message string
 --- @return any
@@ -29,6 +28,8 @@ function Dialog.createCloseable(message)
 - #### Parameters:
   - **message:** `string`
 - **Returns:** `any`
+
+___
 
 ### `openCloseable`
 
@@ -45,6 +46,7 @@ function Dialog.openCloseable(messageId, backgroundColor)
   - **backgroundColor:** `Color`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param messageId string
 --- @return any
@@ -55,6 +57,8 @@ function Dialog.openCloseable(messageId)
 - #### Parameters:
   - **messageId:** `string`
 - **Returns:** `any`
+
+___
 
 ### `createTemporary`
 
@@ -73,6 +77,7 @@ function Dialog.createTemporary(message, duration, backgroundColor)
   - **backgroundColor:** `Color`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param message string
 --- @param duration number
@@ -85,6 +90,8 @@ function Dialog.createTemporary(message, duration)
   - **message:** `string`
   - **duration:** `number`
 - **Returns:** `any`
+
+___
 
 ### `openTemporary`
 
@@ -103,6 +110,7 @@ function Dialog.openTemporary(messageId, duration, backgroundColor)
   - **backgroundColor:** `Color`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param messageId string
 --- @param duration number
@@ -115,6 +123,8 @@ function Dialog.openTemporary(messageId, duration)
   - **messageId:** `string`
   - **duration:** `number`
 - **Returns:** `any`
+
+___
 
 ### `createManual`
 
@@ -133,6 +143,7 @@ function Dialog.createManual(dialogId, message, backgroundColor)
   - **backgroundColor:** `Color`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param dialogId string
 --- @param message string
@@ -145,6 +156,8 @@ function Dialog.createManual(dialogId, message)
   - **dialogId:** `string`
   - **message:** `string`
 - **Returns:** `any`
+
+___
 
 ### `openManual`
 
@@ -163,6 +176,7 @@ function Dialog.openManual(dialogId, messageId, backgroundColor)
   - **backgroundColor:** `Color`
 - **Returns:** `any`
 
+___
 ```lua
 --- @param dialogId string
 --- @param messageId string
@@ -175,6 +189,8 @@ function Dialog.openManual(dialogId, messageId)
   - **dialogId:** `string`
   - **messageId:** `string`
 - **Returns:** `any`
+
+___
 
 ### `existsManual`
 
@@ -189,6 +205,8 @@ function Dialog.existsManual(dialogId)
   - **dialogId:** `string`
 - **Returns:** `boolean`
 
+___
+
 ### `destroyManual`
 
 ```lua
@@ -201,5 +219,3 @@ function Dialog.destroyManual(dialogId)
 - #### Parameters:
   - **dialogId:** `string`
 - **Returns:** `any`
-
-___

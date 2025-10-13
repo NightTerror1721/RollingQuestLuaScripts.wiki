@@ -19,88 +19,106 @@
 
 ```lua
 ---@type number
-FellOff = 0
+LostLevelCause.FellOff = 0
 ```
 
 - **Type:** `number`
+
+___
 
 ### `TimeOut`
 
 ```lua
 ---@type number
-TimeOut = 1
+LostLevelCause.TimeOut = 1
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Spiked`
 
 ```lua
 ---@type number
-Spiked = 2
+LostLevelCause.Spiked = 2
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Burned`
 
 ```lua
 ---@type number
-Burned = 3
+LostLevelCause.Burned = 3
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Captured`
 
 ```lua
 ---@type number
-Captured = 4
+LostLevelCause.Captured = 4
 ```
 
 - **Type:** `number`
+
+___
 
 ### `InsideBlock`
 
 ```lua
 ---@type number
-InsideBlock = 5
+LostLevelCause.InsideBlock = 5
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Lasered`
 
 ```lua
 ---@type number
-Lasered = 6
+LostLevelCause.Lasered = 6
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Poisoned`
 
 ```lua
 ---@type number
-Poisoned = 7
+LostLevelCause.Poisoned = 7
 ```
 
 - **Type:** `number`
+
+___
 
 ### `InfiniteJumpLoop`
 
 ```lua
 ---@type number
-InfiniteJumpLoop = 8
+LostLevelCause.InfiniteJumpLoop = 8
 ```
 
 - **Type:** `number`
+
+___
 
 ### `Telefragged`
 
 ```lua
 ---@type number
-Telefragged = 9
+LostLevelCause.Telefragged = 9
 ```
 
 - **Type:** `number`

@@ -6,225 +6,259 @@
 
 ```lua
 ---@type string
-skin
+ProjectileRequest.skin
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `origin`
 
 ```lua
 ---@type Vector3
-origin
+ProjectileRequest.origin
 ```
 
 - **Type:** `Vector3`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `rotation`
 
 ```lua
 ---@type Quaternion
-rotation
+ProjectileRequest.rotation
 ```
 
 - **Type:** `Quaternion`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `tag`
 
 ```lua
 ---@type string
-tag
+ProjectileRequest.tag
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `power`
 
 ```lua
 ---@type integer
-power
+ProjectileRequest.power
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `lifetime`
 
 ```lua
 ---@type number
-lifetime
+ProjectileRequest.lifetime
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `speed`
 
 ```lua
 ---@type number
-speed
+ProjectileRequest.speed
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `acceleration`
 
 ```lua
 ---@type number
-acceleration
+ProjectileRequest.acceleration
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `homingStrength`
 
 ```lua
 ---@type number
-homingStrength
+ProjectileRequest.homingStrength
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `maxHomingRange`
 
 ```lua
 ---@type number
-maxHomingRange
+ProjectileRequest.maxHomingRange
 ```
 
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `autoFire`
 
 ```lua
 ---@type boolean
-autoFire
+ProjectileRequest.autoFire
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `explodeOnCollideWithBlocks`
 
 ```lua
 ---@type boolean
-explodeOnCollideWithBlocks
+ProjectileRequest.explodeOnCollideWithBlocks
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `explodeOnCollideWithItems`
 
 ```lua
 ---@type boolean
-explodeOnCollideWithItems
+ProjectileRequest.explodeOnCollideWithItems
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `explodeOnCollideWithEnemies`
 
 ```lua
 ---@type boolean
-explodeOnCollideWithEnemies
+ProjectileRequest.explodeOnCollideWithEnemies
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `explodeOnCollideWithBalls`
 
 ```lua
 ---@type boolean
-explodeOnCollideWithBalls
+ProjectileRequest.explodeOnCollideWithBalls
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `explodeOnCollideWithDecorations`
 
 ```lua
 ---@type boolean
-explodeOnCollideWithDecorations
+ProjectileRequest.explodeOnCollideWithDecorations
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `explodeOnCollideWithProjectiles`
 
 ```lua
 ---@type boolean
-explodeOnCollideWithProjectiles
+ProjectileRequest.explodeOnCollideWithProjectiles
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
 
+___
+
 ### `onFire`
 
 ```lua
 ---@type function
-onFire
+ProjectileRequest.onFire
 ```
 
 - **Type:** `function`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `onExplode`
 
 ```lua
 ---@type function
-onExplode
+ProjectileRequest.onExplode
 ```
 
 - **Type:** `function`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `onUpdate`
 
 ```lua
 ---@type function
-onUpdate
+ProjectileRequest.onUpdate
 ```
 
 - **Type:** `function`
 - **Read\-only:** No
 - **Static:** No
-
-___
-___
-___
 
 ## Static Methods
 
@@ -245,6 +279,7 @@ function ProjectileRequest.new(skin, origin, rotation)
   - **rotation:** `Quaternion`
 - **Returns:** `ProjectileRequest`
 
+___
 ```lua
 --- @param skin string
 --- @return ProjectileRequest
@@ -256,6 +291,7 @@ function ProjectileRequest.new(skin)
   - **skin:** `string`
 - **Returns:** `ProjectileRequest`
 
+___
 ```lua
 --- @return ProjectileRequest
 function ProjectileRequest.new()

@@ -6,35 +6,35 @@
 
 ```lua
 ---@type string
-name
+Event.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `params`
 
 ```lua
 ---@type table
-params
+Event.params
 ```
 
 - **Type:** `table`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `parameters`
 
 ```lua
 ---@type table
-parameters
+Event.parameters
 ```
 
 - **Type:** `table`
 - **Read\-only:** Yes
 - **Static:** No
-
-___
-___
-___

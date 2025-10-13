@@ -6,24 +6,22 @@
 
 ```lua
 ---@type string
-name
+ScriptData.name
 ```
 
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `sourceCode`
 
 ```lua
 ---@type string
-sourceCode
+ScriptData.sourceCode
 ```
 
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
-
-___
-___
-___

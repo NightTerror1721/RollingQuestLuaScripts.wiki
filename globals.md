@@ -7,7 +7,7 @@
 ```lua
 --- static
 ---@type table<string, any>
-._G
+_G
 ```
 
 - **Type:** `table<string, any>`
@@ -19,7 +19,7 @@
 ```lua
 --- static
 ---@type string
-._VERSION
+_VERSION
 ```
 
 - **Type:** `string`
@@ -30,13 +30,13 @@
 
 ### `baseclass`
 
-Returns the base class from which the class passed in the "class" argument is derived. The result will be nil if that class has no base class.
-
 ```lua
 --- @param class table
 --- @return table|nil
 function baseclass(class)
 ```
+
+Returns the base class from which the class passed in the "class" argument is derived. The result will be nil if that class has no base class.
 
 - **Static:** Yes
 - #### Parameters:
@@ -45,14 +45,14 @@ function baseclass(class)
 
 ### `class`
 
-Creates a new table and prepares it to simulate a class. Methods can be added to it after it's created. Its base class can be specified in the second argument.
-
 ```lua
 --- @param className string
 --- @param baseClass table|nil
 --- @return table
 function class(className, baseClass)
 ```
+
+Creates a new table and prepares it to simulate a class. Methods can be added to it after it's created. Its base class can be specified in the second argument.
 
 - **Static:** Yes
 - #### Parameters:
@@ -62,13 +62,13 @@ function class(className, baseClass)
 
 ### `classof`
 
-Returns the class of the parameter "value". If "value" is a primitive type, returns a string with the type name.
-
 ```lua
 --- @param value any
 --- @return any
 function classof(value)
 ```
+
+Returns the class of the parameter "value". If "value" is a primitive type, returns a string with the type name.
 
 - **Static:** Yes
 - #### Parameters:
@@ -77,14 +77,14 @@ function classof(value)
 
 ### `error`
 
-Raises an error with the message "message" and the level "level"
-
 ```lua
 --- @param message any
 --- @param level number?
 --- @return void
 function error(message, level)
 ```
+
+Raises an error with the message "message" and the level "level"
 
 - **Static:** Yes
 - #### Parameters:
@@ -106,13 +106,13 @@ function getmetatable(obj)
 
 ### `import`
 
-Loads the contents of the script "scriptName" into a table and returns it
-
 ```lua
 --- @param scriptName string
 --- @return table<string, any>
 function import(scriptName)
 ```
+
+Loads the contents of the script "scriptName" into a table and returns it
 
 - **Static:** Yes
 - #### Parameters:
@@ -121,13 +121,13 @@ function import(scriptName)
 
 ### `include`
 
-Loads the contents of the script "scriptName" into the current script
-
 ```lua
 --- @param scriptName string
 --- @return void
 function include(scriptName)
 ```
+
+Loads the contents of the script "scriptName" into the current script
 
 - **Static:** Yes
 - #### Parameters:
@@ -135,14 +135,14 @@ function include(scriptName)
 
 ### `instanceof`
 
-Checks whether the "value" is of the "type" class or a child class.You can check the primitive type if a string of that type is passed in the "type" parameter.
-
 ```lua
 --- @param value any
 --- @param type any
 --- @return boolean
 function instanceof(value, type)
 ```
+
+Checks whether the "value" is of the "type" class or a child class.You can check the primitive type if a string of that type is passed in the "type" parameter.
 
 - **Static:** Yes
 - #### Parameters:
@@ -165,14 +165,14 @@ function ipairs(table)
 
 ### `new`
 
-Creates a table and prepares it to become an instance of "class", invoking its constructor, if it has one.
-
 ```lua
 --- @param class table
 --- @param args any
 --- @return table
 function new(class, args)
 ```
+
+Creates a table and prepares it to become an instance of "class", invoking its constructor, if it has one.
 
 - **Static:** Yes
 - #### Parameters:
@@ -210,13 +210,13 @@ function pairs(table)
 
 ### `print`
 
-Prints the value of the argument to the console
-
 ```lua
 --- @param value any
 --- @return void
 function print(value)
 ```
+
+Prints the value of the argument to the console
 
 - **Static:** Yes
 - #### Parameters:
@@ -266,13 +266,13 @@ function rawget(table, index)
 
 ### `rawnew`
 
-Creates a table and prepares it to become a "class" instance ready to be used in a constructor.
-
 ```lua
 --- @param class table
 --- @return table
 function rawnew(class)
 ```
+
+Creates a table and prepares it to become a "class" instance ready to be used in a constructor.
 
 - **Static:** Yes
 - #### Parameters:
@@ -298,13 +298,13 @@ function rawset(table, index, value)
 
 ### `require`
 
-Loads the module contained in the script "scriptName" into the current script. If the script "scriptName" returns anything, the require function will return the same.
-
 ```lua
 --- @param scriptName string
 --- @return any
 function require(scriptName)
 ```
+
+Loads the module contained in the script "scriptName" into the current script. If the script "scriptName" returns anything, the require function will return the same.
 
 - **Static:** Yes
 - #### Parameters:

@@ -6,79 +6,87 @@
 
 ```lua
 ---@type boolean
-isArcadeGameMode
+GameState.isArcadeGameMode
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
+
+___
 
 ### `isExplorationGameMode`
 
 ```lua
 ---@type boolean
-isExplorationGameMode
+GameState.isExplorationGameMode
 ```
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `localData`
 
 ```lua
 ---@type LocalData
-localData
+GameState.localData
 ```
 
 - **Type:** `LocalData`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `completionState`
 
 ```lua
 ---@type CampaignCompletionState
-completionState
+GameState.completionState
 ```
 
 - **Type:** `CampaignCompletionState`
 - **Read\-only:** Yes
 - **Static:** No
 
+___
+
 ### `arcadeScore`
 
 ```lua
 ---@type integer
-arcadeScore
+GameState.arcadeScore
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `arcadeLevelNumber`
 
 ```lua
 ---@type integer
-arcadeLevelNumber
+GameState.arcadeLevelNumber
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
+
+___
 
 ### `arcadeCollectedFruits`
 
 ```lua
 ---@type integer
-arcadeCollectedFruits
+GameState.arcadeCollectedFruits
 ```
 
 - **Type:** `integer`
 - **Read\-only:** No
 - **Static:** No
-
-___
-___
-___
