@@ -4,12 +4,14 @@ Represents a signal that can be emitted and handled by entities within the level
 
 ## Properties
 
-### `The unique identifier for the signal.`
+### `id`
 
 ```lua
 ---@type string
-Signal.The unique identifier for the signal.
+Signal.id
 ```
+
+The unique identifier for the signal.
 
 - **Type:** `string`
 - **Read\-only:** No
@@ -17,12 +19,14 @@ Signal.The unique identifier for the signal.
 
 ___
 
-### `Optional data payload associated with the signal.`
+### `data`
 
 ```lua
 ---@type any
-Signal.Optional data payload associated with the signal.
+Signal.data
 ```
+
+Optional data payload associated with the signal.
 
 - **Type:** `any`
 - **Read\-only:** No
@@ -30,12 +34,14 @@ Signal.Optional data payload associated with the signal.
 
 ___
 
-### `Optional target entity for the signal. If set, only this entity will receive the signal.`
+### `target`
 
 ```lua
 ---@type Element
-Signal.Optional target entity for the signal. If set, only this entity will receive the signal.
+Signal.target
 ```
+
+Optional target entity for the signal. If set, only this entity will receive the signal.
 
 - **Type:** `Element`
 - **Read\-only:** No
@@ -43,12 +49,14 @@ Signal.Optional target entity for the signal. If set, only this entity will rece
 
 ___
 
-### `Optional tag filter. If set, only entities with this tag will receive the signal.`
+### `tagFilter`
 
 ```lua
 ---@type string
-Signal.Optional tag filter. If set, only entities with this tag will receive the signal.
+Signal.tagFilter
 ```
+
+Optional tag filter. If set, only entities with this tag will receive the signal.
 
 - **Type:** `string`
 - **Read\-only:** No
@@ -56,12 +64,14 @@ Signal.Optional tag filter. If set, only entities with this tag will receive the
 
 ___
 
-### `Type filter for the signal. Only entities of this type will receive the signal. Default is 'Any'.`
+### `typeFilter`
 
 ```lua
 ---@type EntityType
-Signal.Type filter for the signal. Only entities of this type will receive the signal. Default is 'Any'.
+Signal.typeFilter
 ```
+
+Type filter for the signal. Only entities of this type will receive the signal. Default is 'Any'.
 
 - **Type:** `EntityType`
 - **Read\-only:** No
@@ -69,12 +79,14 @@ Signal.Type filter for the signal. Only entities of this type will receive the s
 
 ___
 
-### `Optional custom filter function. If set, this function will be called for each entity to determine if it should receive the signal. The function should accept two parameters: the entity and the signal, and return true to receive the signal or false to ignore it.`
+### `customFilter`
 
 ```lua
 ---@type function
-Signal.Optional custom filter function. If set, this function will be called for each entity to determine if it should receive the signal. The function should accept two parameters: the entity and the signal, and return true to receive the signal or false to ignore it.
+Signal.customFilter
 ```
+
+Optional custom filter function. If set, this function will be called for each entity to determine if it should receive the signal. The function should accept two parameters: the entity and the signal, and return true to receive the signal or false to ignore it.
 
 - **Type:** `function`
 - **Read\-only:** No
