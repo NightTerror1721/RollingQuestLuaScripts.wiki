@@ -1,5 +1,7 @@
 ﻿# Class `Decoration`
 
+Represents a decoration in the game. Decorations are non\-interactive elements that enhance the visual appearance of the game world.
+
 ## Properties
 
 ### `type`
@@ -22,6 +24,8 @@ ___
 Decoration.name
 ```
 
+The name of the decoration template.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -34,6 +38,8 @@ ___
 ---@type string
 Decoration.tag
 ```
+
+The tag of the decoration.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -48,6 +54,8 @@ ___
 Decoration.position
 ```
 
+The position of the decoration in world space.
+
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
@@ -60,6 +68,8 @@ ___
 ---@type Quaternion
 Decoration.rotation
 ```
+
+The rotation of the decoration in world space.
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
@@ -74,6 +84,8 @@ ___
 Decoration.basis
 ```
 
+The basis of the decoration.
+
 - **Type:** `Basis`
 - **Read\-only:** Yes
 - **Static:** No
@@ -86,6 +98,8 @@ ___
 ---@type BlockSlot
 Decoration.slot
 ```
+
+The block slot of the decoration.
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
@@ -100,6 +114,8 @@ ___
 Decoration.section
 ```
 
+The section of the decoration.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -113,6 +129,8 @@ ___
 Decoration.isEnabled
 ```
 
+Indicates whether the decoration is enabled.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -122,11 +140,11 @@ ___
 ### `properties`
 
 ```lua
----@type any[]
+---@type ElementPropertyPool
 Decoration.properties
 ```
 
-- **Type:** `any[]`
+- **Type:** `ElementPropertyPool`
 - **Read\-only:** Yes
 - **Static:** No
 
@@ -138,6 +156,8 @@ ___
 ---@type RawLocalData
 Decoration.localData
 ```
+
+The local data associated with this element.
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
@@ -152,6 +172,8 @@ Decoration.localData
 function Decoration:enable()
 ```
 
+Enables the decoration.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -163,6 +185,8 @@ ___
 --- @return any
 function Decoration:disable()
 ```
+
+Disables the decoration.
 
 - **Static:** No
 - **Returns:** `any`

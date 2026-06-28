@@ -331,11 +331,13 @@ ___
 ### `properties`
 
 ```lua
----@type any[]
+---@type ElementPropertyPool
 Ball.properties
 ```
 
-- **Type:** `any[]`
+Gets the properties of the ball.
+
+- **Type:** `ElementPropertyPool`
 - **Read\-only:** Yes
 - **Static:** No
 
@@ -347,6 +349,8 @@ ___
 ---@type RawLocalData
 Ball.localData
 ```
+
+The local data associated with this element.
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
@@ -388,6 +392,24 @@ Kills the ball after a specified delay with a custom cause.
 - **Returns:** `any`
 
 ___
+```lua
+--- @param cause string
+--- @param causeIcon LostLevelCause
+--- @param timeToDie number
+--- @return any
+function Ball:kill(cause, causeIcon, timeToDie)
+```
+
+Kills the ball after a specified delay with a custom cause and icon.
+
+- **Static:** No
+- #### Parameters:
+  - **cause:** `string`
+  - **causeIcon:** `LostLevelCause`
+  - **timeToDie:** `number`
+- **Returns:** `any`
+
+___
 
 ### `instaKill`
 
@@ -419,6 +441,22 @@ Instantly kills the ball with a custom cause.
 - **Returns:** `any`
 
 ___
+```lua
+--- @param cause string
+--- @param causeIcon LostLevelCause
+--- @return any
+function Ball:instaKill(cause, causeIcon)
+```
+
+Instantly kills the ball with a custom cause and icon.
+
+- **Static:** No
+- #### Parameters:
+  - **cause:** `string`
+  - **causeIcon:** `LostLevelCause`
+- **Returns:** `any`
+
+___
 
 ### `teleportToSide`
 
@@ -428,6 +466,8 @@ ___
 --- @return boolean
 function Ball:teleportToSide(side, orientation)
 ```
+
+Teleports the ball to a specified side and orientation.
 
 - **Static:** No
 - #### Parameters:
@@ -444,6 +484,8 @@ ___
 function Ball:increaseJumpMode()
 ```
 
+Increases the jump mode of the ball.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -455,6 +497,8 @@ ___
 --- @return any
 function Ball:decreaseJumpMode()
 ```
+
+Decreases the jump mode of the ball.
 
 - **Static:** No
 - **Returns:** `any`
@@ -468,6 +512,8 @@ ___
 --- @return any
 function Ball:doMove(move)
 ```
+
+Performs a move action for the ball.
 
 - **Static:** No
 - #### Parameters:
@@ -484,6 +530,8 @@ ___
 function Ball:linkBall(ball)
 ```
 
+Links the ball to another ball.
+
 - **Static:** No
 - #### Parameters:
   - **ball:** `Ball`
@@ -499,6 +547,8 @@ ___
 function Ball:unlinkBall(ball)
 ```
 
+Unlinks the ball from another ball.
+
 - **Static:** No
 - #### Parameters:
   - **ball:** `Ball`
@@ -513,6 +563,8 @@ ___
 function Ball:unlinkAllBalls()
 ```
 
+Unlinks the ball from all linked balls.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -525,6 +577,8 @@ ___
 --- @return boolean
 function Ball:isBallLinked(ball)
 ```
+
+Checks if the ball is linked to another ball.
 
 - **Static:** No
 - #### Parameters:
@@ -540,6 +594,8 @@ ___
 function Ball:getLinkedBalls()
 ```
 
+Gets a list of all balls linked to this ball.
+
 - **Static:** No
 - **Returns:** `Ball[]`
 
@@ -551,6 +607,8 @@ ___
 --- @return Ball[]
 function Ball:getLinkedBallsIterator()
 ```
+
+Gets an iterator for all balls linked to this ball.
 
 - **Static:** No
 - **Returns:** `Ball[]`
@@ -564,6 +622,8 @@ ___
 --- @return any
 function Ball:addBurningAmount(amount)
 ```
+
+Adds a specified amount of burning to the ball.
 
 - **Static:** No
 - #### Parameters:
@@ -579,6 +639,8 @@ ___
 function Ball:increaseJumpAheadDistance()
 ```
 
+Increases the jump ahead distance of the ball.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -590,6 +652,36 @@ ___
 --- @return any
 function Ball:decreaseJumpAheadDistance()
 ```
+
+Decreases the jump ahead distance of the ball.
+
+- **Static:** No
+- **Returns:** `any`
+
+___
+
+### `increaseJumpUpDistance`
+
+```lua
+--- @return any
+function Ball:increaseJumpUpDistance()
+```
+
+Increases the jump up distance of the ball.
+
+- **Static:** No
+- **Returns:** `any`
+
+___
+
+### `decreaseJumpUpDistance`
+
+```lua
+--- @return any
+function Ball:decreaseJumpUpDistance()
+```
+
+Decreases the jump up distance of the ball.
 
 - **Static:** No
 - **Returns:** `any`
@@ -603,6 +695,8 @@ ___
 --- @return boolean
 function Ball:changeGravity(newFace)
 ```
+
+Changes the gravity of the ball to a specified face.
 
 - **Static:** No
 - #### Parameters:
@@ -619,6 +713,8 @@ ___
 function Ball:enableShield(seconds)
 ```
 
+Enables a shield for the ball for a specified duration.
+
 - **Static:** No
 - #### Parameters:
   - **seconds:** `number`
@@ -633,6 +729,8 @@ ___
 --- @return any
 function Ball:increaseShieldTime(seconds)
 ```
+
+Increases the shield time of the ball by a specified duration.
 
 - **Static:** No
 - #### Parameters:
@@ -650,6 +748,8 @@ ___
 function Ball:setRespawnLocation(side, orientation)
 ```
 
+Sets the respawn location of the ball to a specified side and orientation.
+
 - **Static:** No
 - #### Parameters:
   - **side:** `Side`
@@ -664,6 +764,8 @@ ___
 --- @return any
 function Ball:setRespawnLocation(slot, face, orientation)
 ```
+
+Sets the respawn location of the ball to a specified block slot, face, and orientation.
 
 - **Static:** No
 - #### Parameters:
@@ -681,6 +783,8 @@ ___
 --- @return any
 function Ball:collectItem(item)
 ```
+
+Collects a specified item for the ball.
 
 - **Static:** No
 - #### Parameters:
@@ -784,37 +888,3 @@ Casts the current element to a specific type if possible. Throws an error if the
 
 - **Static:** No
 - **Returns:** `Decoration`
-
-## Static Methods
-
-### `areBallsLinked`
-
-```lua
---- @param ball1 Ball
---- @param ball2 Ball
---- @return boolean
-function Ball.areBallsLinked(ball1, ball2)
-```
-
-- **Static:** Yes
-- #### Parameters:
-  - **ball1:** `Ball`
-  - **ball2:** `Ball`
-- **Returns:** `boolean`
-
-___
-
-### `linkBalls`
-
-```lua
---- @param ball1 Ball
---- @param ball2 Ball
---- @return any
-function Ball.linkBalls(ball1, ball2)
-```
-
-- **Static:** Yes
-- #### Parameters:
-  - **ball1:** `Ball`
-  - **ball2:** `Ball`
-- **Returns:** `any`

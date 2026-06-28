@@ -102,6 +102,8 @@ ___
 BlockDimensional.id
 ```
 
+The unique identifier of the block.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
@@ -114,6 +116,8 @@ ___
 ---@type string
 BlockDimensional.name
 ```
+
+The name of the block.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -128,6 +132,8 @@ ___
 BlockDimensional.tag
 ```
 
+The tag of the block.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -140,6 +146,8 @@ ___
 ---@type Vector3
 BlockDimensional.position
 ```
+
+The position of the block.
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
@@ -154,6 +162,8 @@ ___
 BlockDimensional.rotation
 ```
 
+The rotation of the block.
+
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
@@ -166,6 +176,8 @@ ___
 ---@type BlockSlot
 BlockDimensional.slot
 ```
+
+The Block Slot (world position) of the block.
 
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
@@ -180,6 +192,8 @@ ___
 BlockDimensional.upSide
 ```
 
+The up side of the block.
+
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
@@ -192,6 +206,8 @@ ___
 ---@type Side
 BlockDimensional.downSide
 ```
+
+The down side of the block.
 
 - **Type:** `Side`
 - **Read\-only:** Yes
@@ -206,6 +222,8 @@ ___
 BlockDimensional.leftSide
 ```
 
+The left side of the block.
+
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
@@ -218,6 +236,8 @@ ___
 ---@type Side
 BlockDimensional.rightSide
 ```
+
+The right side of the block.
 
 - **Type:** `Side`
 - **Read\-only:** Yes
@@ -232,6 +252,8 @@ ___
 BlockDimensional.frontSide
 ```
 
+The front side of the block.
+
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
@@ -244,6 +266,8 @@ ___
 ---@type Side
 BlockDimensional.backSide
 ```
+
+The back side of the block.
 
 - **Type:** `Side`
 - **Read\-only:** Yes
@@ -258,6 +282,8 @@ ___
 BlockDimensional.sides
 ```
 
+Gets all sides of the block.
+
 - **Type:** `Side[]`
 - **Read\-only:** Yes
 - **Static:** No
@@ -270,6 +296,8 @@ ___
 ---@type Block[]
 BlockDimensional.neighbors
 ```
+
+Gets all neighboring blocks.
 
 - **Type:** `Block[]`
 - **Read\-only:** Yes
@@ -284,6 +312,8 @@ ___
 BlockDimensional.adjacent
 ```
 
+Gets all adjacent blocks.
+
 - **Type:** `Block[]`
 - **Read\-only:** Yes
 - **Static:** No
@@ -296,6 +326,8 @@ ___
 ---@type Block
 BlockDimensional.upNeighbor
 ```
+
+Gets the block above this block.
 
 - **Type:** `Block`
 - **Read\-only:** Yes
@@ -310,6 +342,8 @@ ___
 BlockDimensional.downNeighbor
 ```
 
+Gets the block below this block.
+
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
@@ -322,6 +356,8 @@ ___
 ---@type Block
 BlockDimensional.rightNeighbor
 ```
+
+Gets the block to the right of this block.
 
 - **Type:** `Block`
 - **Read\-only:** Yes
@@ -336,6 +372,8 @@ ___
 BlockDimensional.leftNeighbor
 ```
 
+Gets the block to the left of this block.
+
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
@@ -348,6 +386,8 @@ ___
 ---@type Block
 BlockDimensional.frontNeighbor
 ```
+
+Gets the block in front of this block.
 
 - **Type:** `Block`
 - **Read\-only:** Yes
@@ -362,6 +402,8 @@ ___
 BlockDimensional.backNeighbor
 ```
 
+Gets the block behind this block.
+
 - **Type:** `Block`
 - **Read\-only:** Yes
 - **Static:** No
@@ -374,6 +416,8 @@ ___
 ---@type string
 BlockDimensional.section
 ```
+
+Gets the section of the block.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -388,6 +432,8 @@ ___
 BlockDimensional.isVisited
 ```
 
+Indicates whether the block has been visited.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -400,6 +446,8 @@ ___
 ---@type boolean
 BlockDimensional.isMoving
 ```
+
+Indicates whether the block is currently moving.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -414,6 +462,8 @@ ___
 BlockDimensional.movingSpeed
 ```
 
+Gets the speed at which the block is moving.
+
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** No
@@ -426,6 +476,8 @@ ___
 ---@type Vector3
 BlockDimensional.movingDirection
 ```
+
+Gets the direction in which the block is moving.
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
@@ -440,6 +492,8 @@ ___
 BlockDimensional.isInMovingRest
 ```
 
+Indicates whether the block is in a moving rest state.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -453,6 +507,8 @@ ___
 BlockDimensional.intangible
 ```
 
+Indicates whether the block is intangible.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -462,11 +518,13 @@ ___
 ### `properties`
 
 ```lua
----@type any[]
+---@type ElementPropertyPool
 BlockDimensional.properties
 ```
 
-- **Type:** `any[]`
+Gets the properties of the block.
+
+- **Type:** `ElementPropertyPool`
 - **Read\-only:** Yes
 - **Static:** No
 
@@ -478,6 +536,8 @@ ___
 ---@type RawLocalData
 BlockDimensional.localData
 ```
+
+The local data associated with this element.
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
@@ -525,6 +585,8 @@ ___
 function BlockDimensional:getSide(face)
 ```
 
+Gets the side of the block corresponding to the given face.
+
 - **Static:** No
 - #### Parameters:
   - **face:** `Face`
@@ -539,6 +601,8 @@ ___
 function BlockDimensional:markAsVisited()
 ```
 
+Marks the block as visited.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -551,6 +615,8 @@ ___
 function BlockDimensional:enable()
 ```
 
+Enables the block.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -562,6 +628,8 @@ ___
 --- @return any
 function BlockDimensional:disable()
 ```
+
+Disables the block.
 
 - **Static:** No
 - **Returns:** `any`

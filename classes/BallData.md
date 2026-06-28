@@ -15,19 +15,6 @@ BallData.initialPosition
 
 ___
 
-### `elem`
-
-```lua
----@type BallData
-BallData.elem
-```
-
-- **Type:** `BallData`
-- **Read\-only:** Yes
-- **Static:** No
-
-___
-
 ### `template`
 
 ```lua
@@ -90,3 +77,15 @@ BallData.properties
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
+
+## Methods
+
+### `clear`
+
+```lua
+--- @return any
+function BallData:clear()
+```
+
+- **Static:** No
+- **Returns:** `any`

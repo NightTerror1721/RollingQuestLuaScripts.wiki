@@ -190,11 +190,11 @@ function LevelData:getSection(sectionId)
 
 ___
 
-### `getAllNormalSectionsIterator`
+### `getAdditionalSectionsIterator`
 
 ```lua
 --- @return LevelSectionData[]
-function LevelData:getAllNormalSectionsIterator()
+function LevelData:getAdditionalSectionsIterator()
 ```
 
 - **Static:** No
@@ -202,11 +202,11 @@ function LevelData:getAllNormalSectionsIterator()
 
 ___
 
-### `getMainAndAllNormalSectionsIterator`
+### `getAllSectionsIterator`
 
 ```lua
 --- @return LevelSectionData[]
-function LevelData:getMainAndAllNormalSectionsIterator()
+function LevelData:getAllSectionsIterator()
 ```
 
 - **Static:** No
@@ -214,11 +214,11 @@ function LevelData:getMainAndAllNormalSectionsIterator()
 
 ___
 
-### `getAllNormalSections`
+### `getAdditionalSections`
 
 ```lua
 --- @return LevelSectionData[]
-function LevelData:getAllNormalSections()
+function LevelData:getAdditionalSections()
 ```
 
 - **Static:** No
@@ -226,11 +226,11 @@ function LevelData:getAllNormalSections()
 
 ___
 
-### `getMainAndAllNormalSections`
+### `getAllSections`
 
 ```lua
 --- @return LevelSectionData[]
-function LevelData:getMainAndAllNormalSections()
+function LevelData:getAllSections()
 ```
 
 - **Static:** No

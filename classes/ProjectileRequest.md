@@ -1,5 +1,7 @@
 ﻿# Class `ProjectileRequest`
 
+Represents a request to create or configure a projectile. This class allows you to specify various properties of the projectile, such as its origin, rotation, speed, and behavior upon collision.
+
 ## Properties
 
 ### `skin`
@@ -8,6 +10,8 @@
 ---@type string
 ProjectileRequest.skin
 ```
+
+Gets or sets the skin ID of the projectile.
 
 - **Type:** `string`
 - **Read\-only:** No
@@ -22,6 +26,8 @@ ___
 ProjectileRequest.origin
 ```
 
+Gets or sets the origin of the projectile.
+
 - **Type:** `Vector3`
 - **Read\-only:** No
 - **Static:** No
@@ -34,6 +40,8 @@ ___
 ---@type Quaternion
 ProjectileRequest.rotation
 ```
+
+Gets or sets the rotation of the projectile.
 
 - **Type:** `Quaternion`
 - **Read\-only:** No
@@ -48,6 +56,8 @@ ___
 ProjectileRequest.tag
 ```
 
+Gets or sets the tag of the projectile.
+
 - **Type:** `string`
 - **Read\-only:** No
 - **Static:** No
@@ -60,6 +70,8 @@ ___
 ---@type integer
 ProjectileRequest.power
 ```
+
+Gets or sets the power of the projectile.
 
 - **Type:** `integer`
 - **Read\-only:** No
@@ -74,6 +86,8 @@ ___
 ProjectileRequest.lifetime
 ```
 
+Gets or sets the lifetime of the projectile.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
@@ -86,6 +100,8 @@ ___
 ---@type number
 ProjectileRequest.speed
 ```
+
+Gets or sets the speed of the projectile.
 
 - **Type:** `number`
 - **Read\-only:** No
@@ -100,6 +116,8 @@ ___
 ProjectileRequest.acceleration
 ```
 
+Gets or sets the acceleration of the projectile.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
@@ -112,6 +130,8 @@ ___
 ---@type number
 ProjectileRequest.homingStrength
 ```
+
+Gets or sets the homing strength of the projectile.
 
 - **Type:** `number`
 - **Read\-only:** No
@@ -126,6 +146,8 @@ ___
 ProjectileRequest.maxHomingRange
 ```
 
+Gets or sets the maximum homing range of the projectile.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
@@ -138,6 +160,8 @@ ___
 ---@type boolean
 ProjectileRequest.autoFire
 ```
+
+Gets or sets whether the projectile should automatically fire.
 
 - **Type:** `boolean`
 - **Read\-only:** No
@@ -152,6 +176,8 @@ ___
 ProjectileRequest.explodeOnCollideWithBlocks
 ```
 
+Gets or sets whether the projectile should explode on collision with blocks.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -164,6 +190,8 @@ ___
 ---@type boolean
 ProjectileRequest.explodeOnCollideWithItems
 ```
+
+Gets or sets whether the projectile should explode on collision with items.
 
 - **Type:** `boolean`
 - **Read\-only:** No
@@ -178,6 +206,8 @@ ___
 ProjectileRequest.explodeOnCollideWithEnemies
 ```
 
+Gets or sets whether the projectile should explode on collision with enemies.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -190,6 +220,8 @@ ___
 ---@type boolean
 ProjectileRequest.explodeOnCollideWithBalls
 ```
+
+Gets or sets whether the projectile should explode on collision with balls.
 
 - **Type:** `boolean`
 - **Read\-only:** No
@@ -204,6 +236,8 @@ ___
 ProjectileRequest.explodeOnCollideWithDecorations
 ```
 
+Gets or sets whether the projectile should explode on collision with decorations.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -217,6 +251,8 @@ ___
 ProjectileRequest.explodeOnCollideWithProjectiles
 ```
 
+Gets or sets whether the projectile should explode on collision with projectiles.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -226,11 +262,13 @@ ___
 ### `onFire`
 
 ```lua
----@type function
+---@type fun(projectile: LuaProjectile): void
 ProjectileRequest.onFire
 ```
 
-- **Type:** `function`
+Gets or sets the callback function to be invoked when the projectile is fired.
+
+- **Type:** `fun(projectile: LuaProjectile): void`
 - **Read\-only:** No
 - **Static:** No
 
@@ -239,11 +277,13 @@ ___
 ### `onExplode`
 
 ```lua
----@type function
+---@type fun(projectile: LuaProjectile): void
 ProjectileRequest.onExplode
 ```
 
-- **Type:** `function`
+Gets or sets the callback function to be invoked when the projectile explodes.
+
+- **Type:** `fun(projectile: LuaProjectile): void`
 - **Read\-only:** No
 - **Static:** No
 
@@ -252,11 +292,13 @@ ___
 ### `onUpdate`
 
 ```lua
----@type function
+---@type fun(projectile: LuaProjectile, deltaTime: number): void
 ProjectileRequest.onUpdate
 ```
 
-- **Type:** `function`
+Gets or sets the callback function to be invoked when the projectile is updated.
+
+- **Type:** `fun(projectile: LuaProjectile, deltaTime: number): void`
 - **Read\-only:** No
 - **Static:** No
 
@@ -272,6 +314,8 @@ ProjectileRequest.onUpdate
 function ProjectileRequest.new(skin, origin, rotation)
 ```
 
+Creates a new instance of LuaProjectileRequest with the specified skin, origin, and rotation.
+
 - **Static:** Yes
 - #### Parameters:
   - **skin:** `string`
@@ -286,6 +330,8 @@ ___
 function ProjectileRequest.new(skin)
 ```
 
+Creates a new instance of LuaProjectileRequest with the specified skin.
+
 - **Static:** Yes
 - #### Parameters:
   - **skin:** `string`
@@ -296,6 +342,8 @@ ___
 --- @return ProjectileRequest
 function ProjectileRequest.new()
 ```
+
+Creates a new instance of LuaProjectileRequest with default values.
 
 - **Static:** Yes
 - **Returns:** `ProjectileRequest`

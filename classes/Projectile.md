@@ -1,5 +1,7 @@
 ﻿# Class `Projectile`
 
+Represents a projectile in the game. Provides access to its properties and behaviors.
+
 ## Properties
 
 ### `skin`
@@ -8,6 +10,8 @@
 ---@type string
 Projectile.skin
 ```
+
+Gets the skin ID of the projectile.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -22,6 +26,8 @@ ___
 Projectile.isActive
 ```
 
+Indicates whether the projectile is currently active.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -34,6 +40,8 @@ ___
 ---@type string
 Projectile.section
 ```
+
+Gets the section ID of the projectile's pool.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -48,6 +56,8 @@ ___
 Projectile.lifetime
 ```
 
+Gets or sets the lifetime of the projectile.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
@@ -60,6 +70,8 @@ ___
 ---@type number
 Projectile.speed
 ```
+
+Gets or sets the speed of the projectile.
 
 - **Type:** `number`
 - **Read\-only:** No
@@ -74,6 +86,8 @@ ___
 Projectile.acceleration
 ```
 
+Gets or sets the acceleration of the projectile.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
@@ -86,6 +100,8 @@ ___
 ---@type number
 Projectile.angularSpeed
 ```
+
+Gets or sets the angular speed of the projectile.
 
 - **Type:** `number`
 - **Read\-only:** No
@@ -100,6 +116,8 @@ ___
 Projectile.angularAcceleration
 ```
 
+Gets or sets the angular acceleration of the projectile.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
@@ -112,6 +130,8 @@ ___
 ---@type Vector3
 Projectile.angularLocalAxisRotation
 ```
+
+Gets or sets the angular local axis rotation of the projectile.
 
 - **Type:** `Vector3`
 - **Read\-only:** No
@@ -126,6 +146,8 @@ ___
 Projectile.homingStrength
 ```
 
+Gets or sets the homing strength of the projectile.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** No
@@ -138,6 +160,8 @@ ___
 ---@type number
 Projectile.maxHomingRange
 ```
+
+Gets or sets the maximum homing range of the projectile.
 
 - **Type:** `number`
 - **Read\-only:** No
@@ -152,6 +176,8 @@ ___
 Projectile.isHoming
 ```
 
+Indicates whether the projectile is homing.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -164,6 +190,8 @@ ___
 ---@type Vector3
 Projectile.position
 ```
+
+Gets or sets the position of the projectile.
 
 - **Type:** `Vector3`
 - **Read\-only:** No
@@ -178,6 +206,8 @@ ___
 Projectile.rotation
 ```
 
+Gets or sets the rotation of the projectile.
+
 - **Type:** `Quaternion`
 - **Read\-only:** No
 - **Static:** No
@@ -190,6 +220,8 @@ ___
 ---@type Vector3
 Projectile.forward
 ```
+
+Gets the forward direction of the projectile.
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
@@ -204,6 +236,8 @@ ___
 Projectile.velocity
 ```
 
+Gets the velocity of the projectile.
+
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
@@ -216,6 +250,8 @@ ___
 ---@type number
 Projectile.angularVelocity
 ```
+
+Gets the angular velocity of the projectile.
 
 - **Type:** `number`
 - **Read\-only:** Yes
@@ -230,6 +266,8 @@ ___
 Projectile.explodeOnCollideWithBlocks
 ```
 
+Gets or sets whether the projectile explodes on collision with blocks.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -242,6 +280,8 @@ ___
 ---@type boolean
 Projectile.explodeOnCollideWithItems
 ```
+
+Gets or sets whether the projectile explodes on collision with items.
 
 - **Type:** `boolean`
 - **Read\-only:** No
@@ -256,6 +296,8 @@ ___
 Projectile.explodeOnCollideWithEnemies
 ```
 
+Gets or sets whether the projectile explodes on collision with enemies.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -268,6 +310,8 @@ ___
 ---@type boolean
 Projectile.explodeOnCollideWithBalls
 ```
+
+Gets or sets whether the projectile explodes on collision with balls.
 
 - **Type:** `boolean`
 - **Read\-only:** No
@@ -282,6 +326,8 @@ ___
 Projectile.explodeOnCollideWithDecorations
 ```
 
+Gets or sets whether the projectile explodes on collision with decorations.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** No
@@ -295,6 +341,8 @@ Projectile.explodeOnCollideWithDecorations
 function Projectile:fire()
 ```
 
+Fires the projectile.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -304,6 +352,8 @@ ___
 --- @return any
 function Projectile:fire(initialSpeed)
 ```
+
+Fires the projectile with an initial speed.
 
 - **Static:** No
 - #### Parameters:
@@ -317,6 +367,8 @@ ___
 function Projectile:fire(position)
 ```
 
+Fires the projectile from a specific position.
+
 - **Static:** No
 - #### Parameters:
   - **position:** `Vector3`
@@ -328,6 +380,8 @@ ___
 --- @return any
 function Projectile:fire(rotation)
 ```
+
+Fires the projectile with a specific rotation.
 
 - **Static:** No
 - #### Parameters:
@@ -341,6 +395,8 @@ ___
 --- @return any
 function Projectile:fire(position, rotation)
 ```
+
+Fires the projectile from a specific position with a specific rotation.
 
 - **Static:** No
 - #### Parameters:
@@ -356,6 +412,8 @@ ___
 --- @return any
 function Projectile:fire(position, rotation, initialSpeed)
 ```
+
+Fires the projectile from a specific position with a specific rotation and initial speed.
 
 - **Static:** No
 - #### Parameters:
@@ -373,6 +431,8 @@ ___
 function Projectile:explode()
 ```
 
+Explodes the projectile.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -382,6 +442,8 @@ ___
 --- @return any
 function Projectile:explode(rotation)
 ```
+
+Explodes the projectile with a specific rotation.
 
 - **Static:** No
 - #### Parameters:
@@ -398,6 +460,8 @@ ___
 function Projectile:setOnFireEvent(event)
 ```
 
+Sets the event that is called when the projectile is fired.
+
 - **Static:** No
 - #### Parameters:
   - **event:** `function`
@@ -413,6 +477,8 @@ ___
 function Projectile:setOnExplodeEvent(event)
 ```
 
+Sets the event that is called when the projectile explodes.
+
 - **Static:** No
 - #### Parameters:
   - **event:** `function`
@@ -427,6 +493,8 @@ ___
 --- @return any
 function Projectile:setOnUpdateEvent(event)
 ```
+
+Sets the event that is called when the projectile is updated.
 
 - **Static:** No
 - #### Parameters:

@@ -54,11 +54,11 @@ BlockLocation.side
 
 ___
 
-### `direction`
+### `orientation`
 
 ```lua
 ---@type Orientation
-BlockLocation.direction
+BlockLocation.orientation
 ```
 
 - **Type:** `Orientation`

@@ -1,5 +1,7 @@
 ﻿# Class `Random`
 
+Represents a random number generator.
+
 ## Methods
 
 ### `nextInteger`
@@ -8,6 +10,8 @@
 --- @return integer
 function Random:nextInteger()
 ```
+
+Returns a random integer between 1 and the maximum value.
 
 - **Static:** No
 - **Returns:** `integer`
@@ -19,6 +23,8 @@ ___
 --- @return integer
 function Random:nextInteger(minInclusive, maxInclusive)
 ```
+
+Returns a random integer between the specified minimum and maximum values.
 
 - **Static:** No
 - #### Parameters:
@@ -32,6 +38,8 @@ ___
 --- @return integer
 function Random:nextInteger(maxInclusive)
 ```
+
+Returns a random integer between 1 and the specified maximum value.
 
 - **Static:** No
 - #### Parameters:
@@ -47,6 +55,8 @@ ___
 function Random:nextNumber()
 ```
 
+Returns a random double between 0 and 1.
+
 - **Static:** No
 - **Returns:** `number`
 
@@ -57,6 +67,8 @@ ___
 --- @return number
 function Random:nextNumber(minInclusive, maxExclusive)
 ```
+
+Returns a random double between the specified minimum (inclusive) and maximum (exclusive) values.
 
 - **Static:** No
 - #### Parameters:
@@ -70,6 +82,8 @@ ___
 --- @return number
 function Random:nextNumber(maxExclusive)
 ```
+
+Returns a random double between 0 and the specified maximum (exclusive) value.
 
 - **Static:** No
 - #### Parameters:
@@ -85,6 +99,8 @@ ___
 function Random:nextGaussian()
 ```
 
+Returns a random number following a Gaussian distribution.
+
 - **Static:** No
 - **Returns:** `number`
 
@@ -96,6 +112,8 @@ ___
 --- @return boolean
 function Random:nextBoolean()
 ```
+
+Returns a random boolean value.
 
 - **Static:** No
 - **Returns:** `boolean`
@@ -109,6 +127,8 @@ ___
 --- @return any
 function Random:shuffle(table)
 ```
+
+Shuffles the elements of the specified table in place.
 
 - **Static:** No
 - #### Parameters:
@@ -125,6 +145,8 @@ ___
 function Random:nextElement(table)
 ```
 
+Returns a random element from the specified table.
+
 - **Static:** No
 - #### Parameters:
   - **table:** `table`
@@ -140,6 +162,8 @@ ___
 function Random:nextIndex(table)
 ```
 
+Returns a random index from the specified table.
+
 - **Static:** No
 - #### Parameters:
   - **table:** `table`
@@ -154,6 +178,8 @@ ___
 function Random:serializeToTable()
 ```
 
+Serializes the random number generator state to a Lua table.
+
 - **Static:** No
 - **Returns:** `table`
 
@@ -165,6 +191,8 @@ ___
 --- @return LocalObject
 function Random:serialize()
 ```
+
+Serializes the random number generator state to a Lua local object.
 
 - **Static:** No
 - **Returns:** `LocalObject`
@@ -178,6 +206,8 @@ function Random:serialize()
 function Random.new()
 ```
 
+Creates a new random number generator with a random seed.
+
 - **Static:** Yes
 - **Returns:** `Random`
 
@@ -187,6 +217,8 @@ ___
 --- @return Random
 function Random.new(seed)
 ```
+
+Creates a new random number generator with the specified seed.
 
 - **Static:** Yes
 - #### Parameters:
@@ -199,6 +231,8 @@ ___
 --- @return Random
 function Random.new(seed)
 ```
+
+Creates a new random number generator with the specified string seed.
 
 - **Static:** Yes
 - #### Parameters:
@@ -215,6 +249,8 @@ ___
 function Random.deserializeFromTable(table)
 ```
 
+Deserializes a random number generator from a Lua table.
+
 - **Static:** Yes
 - #### Parameters:
   - **table:** `table`
@@ -230,6 +266,8 @@ ___
 function Random.deserialize(obj)
 ```
 
+Deserializes a random number generator from a Lua local object.
+
 - **Static:** Yes
 - #### Parameters:
   - **obj:** `LocalObject`
@@ -244,6 +282,8 @@ ___
 function Random.randomSeed()
 ```
 
+Returns a random seed value.
+
 - **Static:** Yes
 - **Returns:** `integer`
 
@@ -255,6 +295,8 @@ ___
 --- @return string
 function Random.randomStringSeed()
 ```
+
+Returns a random string seed value.
 
 - **Static:** Yes
 - **Returns:** `string`

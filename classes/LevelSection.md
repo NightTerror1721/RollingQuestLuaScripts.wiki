@@ -9,6 +9,8 @@
 LevelSection.isMainSection
 ```
 
+Indicates whether this section is the main section of the level.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -21,6 +23,8 @@ ___
 ---@type string
 LevelSection.sectionId
 ```
+
+Gets the unique identifier of this section.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -35,6 +39,8 @@ ___
 LevelSection.theme
 ```
 
+Gets the theme of this section.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -47,6 +53,8 @@ ___
 ---@type ThemeMode
 LevelSection.themeMode
 ```
+
+Gets the mode of the theme for this section.
 
 - **Type:** `ThemeMode`
 - **Read\-only:** Yes
@@ -61,6 +69,8 @@ ___
 LevelSection.visitableBlocksCount
 ```
 
+Gets the color of the level for this section.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
@@ -73,6 +83,8 @@ ___
 ---@type integer
 LevelSection.keysCount
 ```
+
+Gets the number of keys in this section.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -87,6 +99,8 @@ ___
 LevelSection.treasureCount
 ```
 
+Gets the number of treasures in this section.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
@@ -99,6 +113,8 @@ ___
 ---@type boolean
 LevelSection.hasFruit
 ```
+
+Indicates whether this section has fruit.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -113,6 +129,8 @@ ___
 LevelSection.treasureTotalScore
 ```
 
+Gets the total score of treasures in this section.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
@@ -126,6 +144,8 @@ LevelSection.treasureTotalScore
 function LevelSection:getBlocksIterator()
 ```
 
+Gets an iterator for the blocks in this section.
+
 - **Static:** No
 - **Returns:** `Block[]`
 
@@ -137,6 +157,8 @@ ___
 --- @return Enemy[]
 function LevelSection:getEnemiesIterator()
 ```
+
+Gets an iterator for the enemies in this section.
 
 - **Static:** No
 - **Returns:** `Enemy[]`
@@ -150,6 +172,8 @@ ___
 function LevelSection:getBallsIterator()
 ```
 
+Gets an iterator for the balls in this section.
+
 - **Static:** No
 - **Returns:** `Ball[]`
 
@@ -161,6 +185,8 @@ ___
 --- @return Item[]
 function LevelSection:getItemsIterator()
 ```
+
+Gets an iterator for the items in this section.
 
 - **Static:** No
 - **Returns:** `Item[]`
@@ -174,6 +200,8 @@ ___
 function LevelSection:getDecorationsIterator()
 ```
 
+Gets an iterator for the decorations in this section.
+
 - **Static:** No
 - **Returns:** `Decoration[]`
 
@@ -185,6 +213,8 @@ ___
 --- @return table
 function LevelSection:getBlocks()
 ```
+
+Gets a table of the blocks in this section.
 
 - **Static:** No
 - **Returns:** `table`
@@ -198,6 +228,8 @@ ___
 function LevelSection:getEnemies()
 ```
 
+Gets a table of the enemies in this section.
+
 - **Static:** No
 - **Returns:** `table`
 
@@ -209,6 +241,8 @@ ___
 --- @return table
 function LevelSection:getBalls()
 ```
+
+Gets a table of the balls in this section.
 
 - **Static:** No
 - **Returns:** `table`
@@ -222,6 +256,8 @@ ___
 function LevelSection:getItems()
 ```
 
+Gets a table of the items in this section.
+
 - **Static:** No
 - **Returns:** `table`
 
@@ -234,6 +270,8 @@ ___
 function LevelSection:getDecorations()
 ```
 
+Gets a table of the decorations in this section.
+
 - **Static:** No
 - **Returns:** `table`
 
@@ -245,6 +283,8 @@ ___
 --- @return table
 function LevelSection:getAvailableProjectileSkins()
 ```
+
+Gets a table of the available projectile skins in this section.
 
 - **Static:** No
 - **Returns:** `table`
@@ -322,6 +362,8 @@ ___
 function LevelSection:hasBlock(x, y, z)
 ```
 
+Checks if there is a block at the specified coordinates.
+
 - **Static:** No
 - #### Parameters:
   - **x:** `integer`
@@ -335,6 +377,8 @@ ___
 --- @return boolean
 function LevelSection:hasBlock(slot)
 ```
+
+Checks if there is a block for the specified block slot.
 
 - **Static:** No
 - #### Parameters:
@@ -351,6 +395,8 @@ ___
 function LevelSection:createProjectile(projectileProperties)
 ```
 
+Creates a projectile with the specified properties.
+
 - **Static:** No
 - #### Parameters:
   - **projectileProperties:** `{ skin: string, origin: Vector3, rotation: Quaternion, tag: string?, power: number?, lifetime: number?, speed: number?, acceleration: number?, angularSpeed: number?, angularAcceleration: number?, angularLocalAxisRotation: Vector3, homingStrength: number?, maxHomingRange: number?, autoFire: boolean?, explodeOnCollideWithBlocks: boolean?, explodeOnCollideWithItems: boolean?, explodeOnCollideWithEnemies: boolean?, explodeOnCollideWithBalls: boolean?, explodeOnCollideWithDecorations: boolean?, explodeOnCollideWithProjectiles: boolean?, onFire: function?, onExplode: function?, onUpdate: function? }`
@@ -362,6 +408,8 @@ ___
 --- @return Projectile
 function LevelSection:createProjectile(request)
 ```
+
+Creates a projectile with the specified properties.
 
 - **Static:** No
 - #### Parameters:

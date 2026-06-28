@@ -1,5 +1,7 @@
 ﻿# Class `FlybyEvent`
 
+Represents a flyby event in the game. Provides methods to create different types of flyby events.
+
 ## Properties
 
 ### `type`
@@ -8,6 +10,8 @@
 ---@type integer
 FlybyEvent.type
 ```
+
+Gets the type of the flyby event.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -22,6 +26,8 @@ ___
 FlybyEvent.isFinished
 ```
 
+Checks if the flyby event is finished.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -34,6 +40,8 @@ FlybyEvent.isFinished
 --- @return FlybyEvent
 function FlybyEvent:toFlybyEvent()
 ```
+
+Converts the LuaFlybyEvent to a FlybyEvent.
 
 - **Static:** No
 - **Returns:** `FlybyEvent`
@@ -50,6 +58,8 @@ function FlybyEvent:toFlybyEvent()
 --- @return FlybyEvent
 function FlybyEvent.rawMoveTo(position, rotation, look, duration)
 ```
+
+Creates a raw move\-to flyby event.
 
 - **Static:** Yes
 - #### Parameters:
@@ -73,6 +83,8 @@ ___
 function FlybyEvent.moveTo(slot, face, orientation, look, duration)
 ```
 
+Creates a move\-to flyby event to a specific block slot.
+
 - **Static:** Yes
 - #### Parameters:
   - **slot:** `BlockSlot`
@@ -94,6 +106,8 @@ ___
 --- @return FlybyEvent
 function FlybyEvent.moveTo(x, y, z, face, orientation, look, duration)
 ```
+
+Creates a move\-to flyby event to specific coordinates.
 
 - **Static:** Yes
 - #### Parameters:
@@ -117,6 +131,8 @@ ___
 function FlybyEvent.moveToBall(look, duration)
 ```
 
+Creates a move\-to\-ball flyby event.
+
 - **Static:** Yes
 - #### Parameters:
   - **look:** `CameraLookPosition`
@@ -132,6 +148,8 @@ ___
 --- @return FlybyEvent
 function FlybyEvent.wait(duration)
 ```
+
+Creates a wait flyby event for a specified duration.
 
 - **Static:** Yes
 - #### Parameters:
@@ -149,6 +167,8 @@ ___
 function FlybyEvent.message(message, backgroundColor)
 ```
 
+Creates a message flyby event with a specified message and background color.
+
 - **Static:** Yes
 - #### Parameters:
   - **message:** `string`
@@ -161,6 +181,8 @@ ___
 --- @return FlybyEvent
 function FlybyEvent.message(message)
 ```
+
+Creates a message flyby event with a specified message.
 
 - **Static:** Yes
 - #### Parameters:
@@ -176,6 +198,8 @@ ___
 --- @return FlybyEvent
 function FlybyEvent.script(closure)
 ```
+
+Creates a script flyby event with a specified Lua closure.
 
 - **Static:** Yes
 - #### Parameters:

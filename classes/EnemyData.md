@@ -28,19 +28,6 @@ EnemyData.initialPosition
 
 ___
 
-### `elem`
-
-```lua
----@type EnemyData
-EnemyData.elem
-```
-
-- **Type:** `EnemyData`
-- **Read\-only:** Yes
-- **Static:** No
-
-___
-
 ### `template`
 
 ```lua
@@ -165,3 +152,15 @@ function EnemyData:isInteractionEnabled(interaction)
 - #### Parameters:
   - **interaction:** `EnemyInteraction`
 - **Returns:** `boolean`
+
+___
+
+### `clear`
+
+```lua
+--- @return any
+function EnemyData:clear()
+```
+
+- **Static:** No
+- **Returns:** `any`

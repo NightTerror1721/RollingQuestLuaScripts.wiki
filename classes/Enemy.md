@@ -1,5 +1,7 @@
 ﻿# Class `Enemy`
 
+Represents an enemy in the game. Provides access to the enemy's properties, interactions, and state. Allows enabling, disabling, and killing the enemy, as well as managing its interactions.
+
 ## Properties
 
 ### `type`
@@ -22,6 +24,8 @@ ___
 Enemy.name
 ```
 
+The name of the enemy.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -34,6 +38,8 @@ ___
 ---@type string
 Enemy.tag
 ```
+
+The tag of the enemy.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -48,6 +54,8 @@ ___
 Enemy.position
 ```
 
+The position of the enemy in the game world.
+
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
@@ -60,6 +68,8 @@ ___
 ---@type Quaternion
 Enemy.rotation
 ```
+
+The rotation of the enemy in the game world.
 
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
@@ -74,6 +84,8 @@ ___
 Enemy.basis
 ```
 
+The basis of the enemy.
+
 - **Type:** `Basis`
 - **Read\-only:** Yes
 - **Static:** No
@@ -86,6 +98,8 @@ ___
 ---@type string
 Enemy.section
 ```
+
+The section of the level that the enemy is currently in.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -100,6 +114,8 @@ ___
 Enemy.currentGroundSide
 ```
 
+The current side of the ground that the enemy is on.
+
 - **Type:** `Side`
 - **Read\-only:** Yes
 - **Static:** No
@@ -109,11 +125,13 @@ ___
 ### `properties`
 
 ```lua
----@type any[]
+---@type ElementPropertyPool
 Enemy.properties
 ```
 
-- **Type:** `any[]`
+Gets a list of all interactions that are currently enabled for the enemy.
+
+- **Type:** `ElementPropertyPool`
 - **Read\-only:** Yes
 - **Static:** No
 
@@ -125,6 +143,8 @@ ___
 ---@type RawLocalData
 Enemy.localData
 ```
+
+The local data associated with this element.
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
@@ -139,6 +159,8 @@ Enemy.localData
 function Enemy:enable()
 ```
 
+Enables the enemy.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -150,6 +172,8 @@ ___
 --- @return any
 function Enemy:disable()
 ```
+
+Disables the enemy.
 
 - **Static:** No
 - **Returns:** `any`
@@ -163,6 +187,8 @@ ___
 function Enemy:kill()
 ```
 
+Kills the enemy.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -175,6 +201,8 @@ ___
 --- @return any
 function Enemy:enableInteraction(interaction)
 ```
+
+Enables a specific interaction for the enemy.
 
 - **Static:** No
 - #### Parameters:
@@ -190,6 +218,8 @@ ___
 --- @return any
 function Enemy:disableInteraction(interaction)
 ```
+
+Disables a specific interaction for the enemy.
 
 - **Static:** No
 - #### Parameters:
@@ -207,6 +237,8 @@ ___
 function Enemy:setInteractionEnabled(interaction, enabled)
 ```
 
+Sets whether a specific interaction is enabled for the enemy.
+
 - **Static:** No
 - #### Parameters:
   - **interaction:** `EnemyInteraction`
@@ -222,6 +254,8 @@ ___
 --- @return boolean
 function Enemy:isInteractionEnabled(interaction)
 ```
+
+Checks if a specific interaction is enabled for the enemy.
 
 - **Static:** No
 - #### Parameters:

@@ -1,5 +1,7 @@
 ﻿# Namespace `Level`
 
+Represents a level in the game. Provides methods to interact with and manipulate levels.
+
 ## Variables
 
 ### `tag`
@@ -9,6 +11,8 @@
 ---@type string
 Level.tag
 ```
+
+The tag associated with the level, used for categorization and identification.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -23,6 +27,8 @@ ___
 ---@type RawLocalData
 Level.localData
 ```
+
+The local data associated with the level.
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
@@ -52,6 +58,8 @@ ___
 Level.campaignGlobalData
 ```
 
+The global data storage for the campaign.
+
 - **Type:** `LocalData`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -65,6 +73,8 @@ ___
 ---@type LevelSection
 Level.mainSection
 ```
+
+The main section of the level.
 
 - **Type:** `LevelSection`
 - **Read\-only:** Yes
@@ -80,6 +90,8 @@ ___
 Level.campaign
 ```
 
+The name of the campaign the level belongs to.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -93,6 +105,8 @@ ___
 ---@type string
 Level.campaignEpisode
 ```
+
+The name of the current episode in the campaign.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -108,6 +122,8 @@ ___
 Level.campaignEpisodeIndex
 ```
 
+The index of the current episode in the campaign.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -121,6 +137,8 @@ ___
 ---@type string
 Level.campaignLevelName
 ```
+
+The name of the current level in the campaign.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -136,6 +154,8 @@ ___
 Level.campaignLevelIndex
 ```
 
+The index of the current level in the campaign.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -149,6 +169,8 @@ ___
 ---@type boolean
 Level.isCampaignNormalLevel
 ```
+
+Indicates if the current level is a normal level.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -164,6 +186,8 @@ ___
 Level.isCampaignBonusLevel
 ```
 
+Indicates if the current level is a bonus level.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -177,6 +201,8 @@ ___
 ---@type boolean
 Level.isCampaignSecretLevel
 ```
+
+Indicates if the current level is a secret level.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -192,6 +218,8 @@ ___
 Level.campaignNormalLevelNumber
 ```
 
+The number of the current normal level in the campaign.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -205,6 +233,8 @@ ___
 ---@type integer
 Level.visitableBlocksCount
 ```
+
+The number of visitable blocks in the level.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -220,6 +250,8 @@ ___
 Level.keysCount
 ```
 
+The number of keys in the level.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -233,6 +265,8 @@ ___
 ---@type integer
 Level.treasureCount
 ```
+
+The number of treasures in the level.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -248,6 +282,8 @@ ___
 Level.hasFruit
 ```
 
+Indicates if the level has fruit.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -261,6 +297,8 @@ ___
 ---@type integer
 Level.treasureTotalScore
 ```
+
+The total score of treasures in the level.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -276,6 +314,8 @@ ___
 Level.maxTime
 ```
 
+The maximum time allowed for the level.
+
 - **Type:** `number`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -289,6 +329,8 @@ ___
 ---@type number
 Level.initialTime
 ```
+
+The initial time for the level.
 
 - **Type:** `number`
 - **Read\-only:** Yes
@@ -304,6 +346,8 @@ ___
 Level.timer
 ```
 
+The timer for the level.
+
 - **Type:** `Timer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -317,6 +361,8 @@ ___
 ---@type Ball
 Level.currentBall
 ```
+
+The current ball in the level.
 
 - **Type:** `Ball`
 - **Read\-only:** Yes
@@ -332,6 +378,8 @@ ___
 Level.areFruitsEnabled
 ```
 
+Indicates if fruits are enabled in the level.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -345,6 +393,8 @@ ___
 ---@type integer
 Level.currentFruitIndex
 ```
+
+The index of the current fruit.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -360,6 +410,8 @@ ___
 Level.areAllRequiredFruitsToBonusCollected
 ```
 
+Indicates if all required fruits for the bonus are collected.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -373,6 +425,8 @@ ___
 ---@type boolean
 Level.areAllFruitsCollected
 ```
+
+Indicates if all fruits are collected.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -388,6 +442,8 @@ ___
 Level.glassesTime
 ```
 
+The time for the glasses effect.
+
 - **Type:** `number`
 - **Read\-only:** No
 - **Static:** Yes
@@ -402,7 +458,25 @@ ___
 Level.isDarkModeEnabled
 ```
 
+Indicates if dark mode is enabled in the level.
+
 - **Type:** `boolean`
+- **Read\-only:** Yes
+- **Static:** Yes
+
+___
+
+### `lavaPool`
+
+```lua
+--- static
+---@type LavaPool
+Level.lavaPool
+```
+
+The lava pool in the level environment.
+
+- **Type:** `LavaPool`
 - **Read\-only:** Yes
 - **Static:** Yes
 
@@ -415,6 +489,8 @@ ___
 ---@type number
 Level.remainingTime
 ```
+
+The remaining time for the level (hourglass time).
 
 - **Type:** `number`
 - **Read\-only:** Yes
@@ -430,6 +506,8 @@ ___
 Level.isHourglassEnabled
 ```
 
+Indicates if the hourglass is enabled.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** Yes
@@ -443,6 +521,8 @@ ___
 ---@type boolean
 Level.isHourglassBlocked
 ```
+
+Indicates if the hourglass is blocked.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -458,6 +538,8 @@ ___
 Level.hourglassEndsCausesLoseLevel
 ```
 
+Indicates if the hourglass ending causes the player to lose the level.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -471,6 +553,8 @@ ___
 ---@type integer
 Level.currentLives
 ```
+
+The current number of lives.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -486,6 +570,8 @@ ___
 Level.hasInfiniteLives
 ```
 
+Indicates if the player has infinite lives.
+
 - **Type:** `boolean`
 - **Read\-only:** No
 - **Static:** Yes
@@ -499,6 +585,8 @@ ___
 ---@type integer
 Level.remainingKeys
 ```
+
+The number of remaining keys.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -514,6 +602,8 @@ ___
 Level.collectedKeys
 ```
 
+The number of collected keys.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -527,6 +617,8 @@ ___
 ---@type boolean
 Level.areAllKeysCollected
 ```
+
+Indicates if all keys are collected.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -542,6 +634,8 @@ ___
 Level.isPlayerScoreEnabled
 ```
 
+Indicates if the player score is enabled.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -555,6 +649,8 @@ ___
 ---@type boolean
 Level.isLevelScoreEnabled
 ```
+
+Indicates if the level score is enabled.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -570,6 +666,8 @@ ___
 Level.playerScore
 ```
 
+The player's current score.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -583,6 +681,8 @@ ___
 ---@type integer
 Level.levelScore
 ```
+
+The current level score.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -598,6 +698,8 @@ ___
 Level.levelLosePenalty
 ```
 
+The penalty for losing the level.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -611,6 +713,8 @@ ___
 ---@type integer
 Level.levelRestartPenalty
 ```
+
+The penalty for restarting the level.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -626,6 +730,8 @@ ___
 Level.treasureScoreCount
 ```
 
+The number of treasures collected in the level.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -639,6 +745,8 @@ ___
 ---@type integer
 Level.treasureCollected
 ```
+
+The number of treasures collected by the player.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -654,6 +762,8 @@ ___
 Level.treasureScoreCollected
 ```
 
+The score from collected treasures.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -667,6 +777,8 @@ ___
 ---@type number
 Level.treasureCollectedPercentage
 ```
+
+The percentage of treasures collected.
 
 - **Type:** `number`
 - **Read\-only:** Yes
@@ -682,6 +794,8 @@ ___
 Level.isElapsedTimeEnabled
 ```
 
+Indicates if the elapsed time is enabled.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -695,6 +809,8 @@ ___
 ---@type number
 Level.elapsedTime
 ```
+
+The elapsed time for the level.
 
 - **Type:** `number`
 - **Read\-only:** Yes
@@ -710,29 +826,89 @@ ___
 Level.isSleepingPillEffectActive
 ```
 
+Indicates if the sleeping pill effect is active.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** Yes
 
 ## Functions
 
-### `getSectionsIterator`
-
-```lua
---- @return LevelSection[]
-function Level.getSectionsIterator()
-```
-
-- **Static:** No
-- **Returns:** `LevelSection[]`
-
-___
-
-### `getAllSectionsBlocksIterator`
+### `getAllBlocksIterator`
 
 ```lua
 --- @return Block[]
-function Level.getAllSectionsBlocksIterator()
+function Level.getAllBlocksIterator()
+```
+
+Gets all blocks in the main section.
+
+- **Static:** No
+- **Returns:** `Block[]`
+
+___
+
+### `getAllEnemiesIterator`
+
+```lua
+--- @return Enemy[]
+function Level.getAllEnemiesIterator()
+```
+
+Gets all enemies in the main section.
+
+- **Static:** No
+- **Returns:** `Enemy[]`
+
+___
+
+### `getAllBallsIterator`
+
+```lua
+--- @return Ball[]
+function Level.getAllBallsIterator()
+```
+
+Gets all balls in the main section.
+
+- **Static:** No
+- **Returns:** `Ball[]`
+
+___
+
+### `getAllItemsIterator`
+
+```lua
+--- @return Item[]
+function Level.getAllItemsIterator()
+```
+
+Gets all items in the main section.
+
+- **Static:** No
+- **Returns:** `Item[]`
+
+___
+
+### `getAllDecorationsIterator`
+
+```lua
+--- @return Decoration[]
+function Level.getAllDecorationsIterator()
+```
+
+Gets all decorations in the main section.
+
+- **Static:** No
+- **Returns:** `Decoration[]`
+
+___
+
+### `getBlocks`
+
+```lua
+--- @return Block[]
+function Level.getBlocks()
 ```
 
 - **Static:** No
@@ -740,11 +916,11 @@ function Level.getAllSectionsBlocksIterator()
 
 ___
 
-### `getAllSectionsEnemiesIterator`
+### `getEnemies`
 
 ```lua
 --- @return Enemy[]
-function Level.getAllSectionsEnemiesIterator()
+function Level.getEnemies()
 ```
 
 - **Static:** No
@@ -752,11 +928,11 @@ function Level.getAllSectionsEnemiesIterator()
 
 ___
 
-### `getAllSectionsBallsIterator`
+### `getBalls`
 
 ```lua
 --- @return Ball[]
-function Level.getAllSectionsBallsIterator()
+function Level.getBalls()
 ```
 
 - **Static:** No
@@ -764,11 +940,11 @@ function Level.getAllSectionsBallsIterator()
 
 ___
 
-### `getAllSectionsItemsIterator`
+### `getItems`
 
 ```lua
 --- @return Item[]
-function Level.getAllSectionsItemsIterator()
+function Level.getItems()
 ```
 
 - **Static:** No
@@ -776,117 +952,15 @@ function Level.getAllSectionsItemsIterator()
 
 ___
 
-### `getAllSectionsDecorationsIterator`
+### `getDecorations`
 
 ```lua
 --- @return Decoration[]
-function Level.getAllSectionsDecorationsIterator()
+function Level.getDecorations()
 ```
 
 - **Static:** No
 - **Returns:** `Decoration[]`
-
-___
-
-### `getSections`
-
-```lua
---- @return table
-function Level.getSections()
-```
-
-- **Static:** No
-- **Returns:** `table`
-
-___
-
-### `getAllSectionsBlocks`
-
-```lua
---- @return table
-function Level.getAllSectionsBlocks()
-```
-
-- **Static:** No
-- **Returns:** `table`
-
-___
-
-### `getAllSectionsEnemies`
-
-```lua
---- @return table
-function Level.getAllSectionsEnemies()
-```
-
-- **Static:** No
-- **Returns:** `table`
-
-___
-
-### `getAllSectionsBalls`
-
-```lua
---- @return table
-function Level.getAllSectionsBalls()
-```
-
-- **Static:** No
-- **Returns:** `table`
-
-___
-
-### `getAllSectionsItems`
-
-```lua
---- @return table
-function Level.getAllSectionsItems()
-```
-
-- **Static:** No
-- **Returns:** `table`
-
-___
-
-### `getAllSectionsDecorations`
-
-```lua
---- @return table
-function Level.getAllSectionsDecorations()
-```
-
-- **Static:** No
-- **Returns:** `table`
-
-___
-
-### `getSection`
-
-```lua
---- @param sectionId string
---- @return LevelSection
-function Level.getSection(sectionId)
-```
-
-- **Static:** No
-- #### Parameters:
-  - **sectionId:** `string`
-- **Returns:** `LevelSection`
-
-___
-
-### `hasSection`
-
-```lua
---- @param sectionId string
---- @return boolean
-function Level.hasSection(sectionId)
-```
-
-- **Static:** No
-- #### Parameters:
-  - **sectionId:** `string`
-- **Returns:** `boolean`
 
 ___
 
@@ -897,6 +971,8 @@ ___
 --- @return Ball
 function Level.getBall(index)
 ```
+
+Gets a ball by its index.
 
 - **Static:** No
 - #### Parameters:
@@ -923,6 +999,18 @@ ___
 ### `getPortalSide`
 
 ```lua
+--- @param color LevelColor
+--- @return Side
+function Level.getPortalSide(color)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **color:** `LevelColor`
+- **Returns:** `Side`
+
+___
+```lua
 --- @param sectionId string
 --- @param color LevelColor
 --- @return Side
@@ -939,6 +1027,34 @@ ___
 
 ### `getBlock`
 
+```lua
+--- @param x integer
+--- @param y integer
+--- @param z integer
+--- @return Block
+function Level.getBlock(x, y, z)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **x:** `integer`
+  - **y:** `integer`
+  - **z:** `integer`
+- **Returns:** `Block`
+
+___
+```lua
+--- @param slot BlockSlot
+--- @return Block
+function Level.getBlock(slot)
+```
+
+- **Static:** No
+- #### Parameters:
+  - **slot:** `BlockSlot`
+- **Returns:** `Block`
+
+___
 ```lua
 --- @param sectionId string
 --- @param x integer
@@ -975,6 +1091,38 @@ ___
 ### `hasBlock`
 
 ```lua
+--- @param x integer
+--- @param y integer
+--- @param z integer
+--- @return boolean
+function Level.hasBlock(x, y, z)
+```
+
+Checks if a block exists at the given coordinates.
+
+- **Static:** No
+- #### Parameters:
+  - **x:** `integer`
+  - **y:** `integer`
+  - **z:** `integer`
+- **Returns:** `boolean`
+
+___
+```lua
+--- @param slot BlockSlot
+--- @return boolean
+function Level.hasBlock(slot)
+```
+
+Checks if a block exists at the given slot.
+
+- **Static:** No
+- #### Parameters:
+  - **slot:** `BlockSlot`
+- **Returns:** `boolean`
+
+___
+```lua
 --- @param sectionId string
 --- @param x integer
 --- @param y integer
@@ -982,6 +1130,8 @@ ___
 --- @return boolean
 function Level.hasBlock(sectionId, x, y, z)
 ```
+
+Checks if a block exists at the given coordinates in a specified section.
 
 - **Static:** No
 - #### Parameters:
@@ -999,6 +1149,8 @@ ___
 function Level.hasBlock(sectionId, slot)
 ```
 
+Checks if a block exists at the given slot in a specified section.
+
 - **Static:** No
 - #### Parameters:
   - **sectionId:** `string`
@@ -1007,19 +1159,221 @@ function Level.hasBlock(sectionId, slot)
 
 ___
 
-### `delayAction`
+### `getSectionsIterator`
 
 ```lua
---- @param delayTime number
---- @param action function
---- @return any
-function Level.delayAction(delayTime, action)
+--- @return LevelSection[]
+function Level.getSectionsIterator()
+```
+
+Gets all sections in the level.
+
+- **Static:** No
+- **Returns:** `LevelSection[]`
+
+___
+
+### `getAllSectionsBlocksIterator`
+
+```lua
+--- @return Block[]
+function Level.getAllSectionsBlocksIterator()
+```
+
+Gets all blocks in all sections.
+
+- **Static:** No
+- **Returns:** `Block[]`
+
+___
+
+### `getAllSectionsEnemiesIterator`
+
+```lua
+--- @return Enemy[]
+function Level.getAllSectionsEnemiesIterator()
+```
+
+Gets all enemies in all sections.
+
+- **Static:** No
+- **Returns:** `Enemy[]`
+
+___
+
+### `getAllSectionsBallsIterator`
+
+```lua
+--- @return Ball[]
+function Level.getAllSectionsBallsIterator()
+```
+
+Gets all balls in all sections.
+
+- **Static:** No
+- **Returns:** `Ball[]`
+
+___
+
+### `getAllSectionsItemsIterator`
+
+```lua
+--- @return Item[]
+function Level.getAllSectionsItemsIterator()
+```
+
+Gets all items in all sections.
+
+- **Static:** No
+- **Returns:** `Item[]`
+
+___
+
+### `getAllSectionsDecorationsIterator`
+
+```lua
+--- @return Decoration[]
+function Level.getAllSectionsDecorationsIterator()
+```
+
+Gets all decorations in all sections.
+
+- **Static:** No
+- **Returns:** `Decoration[]`
+
+___
+
+### `getSections`
+
+```lua
+--- @return table
+function Level.getSections()
+```
+
+Gets all sections in the level as a Lua table.
+
+- **Static:** No
+- **Returns:** `table`
+
+___
+
+### `getAllSectionsBlocks`
+
+```lua
+--- @return table
+function Level.getAllSectionsBlocks()
+```
+
+Gets all blocks in all sections as a Lua table.
+
+- **Static:** No
+- **Returns:** `table`
+
+___
+
+### `getAllSectionsEnemies`
+
+```lua
+--- @return table
+function Level.getAllSectionsEnemies()
+```
+
+Gets all enemies in all sections as a Lua table.
+
+- **Static:** No
+- **Returns:** `table`
+
+___
+
+### `getAllSectionsBalls`
+
+```lua
+--- @return table
+function Level.getAllSectionsBalls()
+```
+
+Gets all balls in all sections as a Lua table.
+
+- **Static:** No
+- **Returns:** `table`
+
+___
+
+### `getAllSectionsItems`
+
+```lua
+--- @return table
+function Level.getAllSectionsItems()
+```
+
+Gets all items in all sections as a Lua table.
+
+- **Static:** No
+- **Returns:** `table`
+
+___
+
+### `getAllSectionsDecorations`
+
+```lua
+--- @return table
+function Level.getAllSectionsDecorations()
+```
+
+Gets all decorations in all sections as a Lua table.
+
+- **Static:** No
+- **Returns:** `table`
+
+___
+
+### `getSection`
+
+```lua
+--- @param sectionId string
+--- @return LevelSection
+function Level.getSection(sectionId)
 ```
 
 - **Static:** No
 - #### Parameters:
+  - **sectionId:** `string`
+- **Returns:** `LevelSection`
+
+___
+
+### `hasSection`
+
+```lua
+--- @param sectionId string
+--- @return boolean
+function Level.hasSection(sectionId)
+```
+
+Checks if a section exists by its ID.
+
+- **Static:** No
+- #### Parameters:
+  - **sectionId:** `string`
+- **Returns:** `boolean`
+
+___
+
+### `delayAction`
+
+```lua
+--- @param delayTime number
+--- @param action fun(): void
+--- @return any
+function Level.delayAction(delayTime, action)
+```
+
+Delays the execution of an action by a specified time.
+
+- **Static:** No
+- #### Parameters:
   - **delayTime:** `number`
-  - **action:** `function`
+  - **action:** `fun(): void`
 - **Returns:** `any`
 
 ___
@@ -1031,6 +1385,8 @@ ___
 --- @return boolean
 function Level.isFruitEnabled(fruitIndex)
 ```
+
+Checks if a fruit is enabled by its index.
 
 - **Static:** No
 - #### Parameters:
@@ -1047,6 +1403,8 @@ ___
 function Level.isFruitCollected(fruitIndex)
 ```
 
+Checks if a fruit is collected by its index.
+
 - **Static:** No
 - #### Parameters:
   - **fruitIndex:** `integer`
@@ -1061,6 +1419,8 @@ ___
 function Level.activateDarkMode()
 ```
 
+Activates dark mode.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -1072,6 +1432,8 @@ ___
 --- @return any
 function Level.deactivateDarkMode()
 ```
+
+Deactivates dark mode.
 
 - **Static:** No
 - **Returns:** `any`
@@ -1085,6 +1447,8 @@ ___
 function Level.invertHourglass()
 ```
 
+Inverts the hourglass, flipping its state.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -1097,6 +1461,8 @@ ___
 --- @return any
 function Level.increaseHourglassTime(amount)
 ```
+
+Increases the hourglass time by a specified amount.
 
 - **Static:** No
 - #### Parameters:
@@ -1113,6 +1479,8 @@ ___
 function Level.decreaseHourglassTime(amount)
 ```
 
+Decreases the hourglass time by a specified amount.
+
 - **Static:** No
 - #### Parameters:
   - **amount:** `number`
@@ -1127,6 +1495,8 @@ ___
 --- @return any
 function Level.giveLives(amount)
 ```
+
+Gives a specified amount of lives to the player.
 
 - **Static:** No
 - #### Parameters:
@@ -1143,6 +1513,8 @@ ___
 function Level.loseLives(amount)
 ```
 
+Loses a specified amount of lives from the player.
+
 - **Static:** No
 - #### Parameters:
   - **amount:** `integer`
@@ -1157,6 +1529,8 @@ ___
 --- @return any
 function Level.giveScore(score)
 ```
+
+Gives a specified amount of score to the player.
 
 - **Static:** No
 - #### Parameters:
@@ -1173,6 +1547,8 @@ ___
 function Level.activateSleepingPillEffect(seconds)
 ```
 
+Activates the sleeping pill effect for a specified duration.
+
 - **Static:** No
 - #### Parameters:
   - **seconds:** `number`
@@ -1187,6 +1563,8 @@ ___
 function Level.deactivateSleepingPillEffect()
 ```
 
+Deactivates the sleeping pill effect.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -1199,6 +1577,8 @@ ___
 function Level.saveCheckpoint()
 ```
 
+Saves the current state of the level as a checkpoint.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -1208,6 +1588,8 @@ ___
 --- @return any
 function Level.saveCheckpoint(side)
 ```
+
+Saves the current state of the level as a checkpoint for a specific side.
 
 - **Static:** No
 - #### Parameters:
@@ -1224,6 +1606,8 @@ ___
 function Level.loseLevel(cause)
 ```
 
+Loses the level with a specified cause.
+
 - **Static:** No
 - #### Parameters:
   - **cause:** `LostLevelCause`
@@ -1232,9 +1616,27 @@ function Level.loseLevel(cause)
 ___
 ```lua
 --- @param cause string
+--- @param causeIcon LostLevelCause
+--- @return any
+function Level.loseLevel(cause, causeIcon)
+```
+
+Loses the level with a custom cause and icon.
+
+- **Static:** No
+- #### Parameters:
+  - **cause:** `string`
+  - **causeIcon:** `LostLevelCause`
+- **Returns:** `any`
+
+___
+```lua
+--- @param cause string
 --- @return any
 function Level.loseLevel(cause)
 ```
+
+Loses the level with a custom cause.
 
 - **Static:** No
 - #### Parameters:
@@ -1250,6 +1652,8 @@ ___
 function Level.restartLevel()
 ```
 
+Restarts the current level.
+
 - **Static:** No
 - **Returns:** `any`
 
@@ -1263,6 +1667,8 @@ ___
 function Level.completeLevel(nextLevel)
 ```
 
+Completes the current level.
+
 - **Static:** No
 - #### Parameters:
   - **nextLevel:** `string`
@@ -1273,6 +1679,8 @@ ___
 --- @return any
 function Level.completeLevel()
 ```
+
+Completes the current level.
 
 - **Static:** No
 - **Returns:** `any`
@@ -1288,6 +1696,8 @@ ___
 function Level.createProjectile(sectionId, projectileProperties)
 ```
 
+Creates a projectile in the specified section with given properties.
+
 - **Static:** No
 - #### Parameters:
   - **sectionId:** `string`
@@ -1302,9 +1712,39 @@ ___
 function Level.createProjectile(sectionId, request)
 ```
 
+Creates a projectile in the specified section with given request parameters.
+
 - **Static:** No
 - #### Parameters:
   - **sectionId:** `string`
+  - **request:** `ProjectileRequest`
+- **Returns:** `Projectile`
+
+___
+```lua
+--- @param projectileProperties { skin: string, origin: Vector3, rotation: Quaternion, tag: string?, power: number?, lifetime: number?, speed: number?, acceleration: number?, angularSpeed: number?, angularAcceleration: number?, angularLocalAxisRotation: Vector3, homingStrength: number?, maxHomingRange: number?, autoFire: boolean?, explodeOnCollideWithBlocks: boolean?, explodeOnCollideWithItems: boolean?, explodeOnCollideWithEnemies: boolean?, explodeOnCollideWithBalls: boolean?, explodeOnCollideWithDecorations: boolean?, explodeOnCollideWithProjectiles: boolean?, onFire: function?, onExplode: function?, onUpdate: function? }
+--- @return Projectile
+function Level.createProjectile(projectileProperties)
+```
+
+Creates a projectile in the main section with given properties.
+
+- **Static:** No
+- #### Parameters:
+  - **projectileProperties:** `{ skin: string, origin: Vector3, rotation: Quaternion, tag: string?, power: number?, lifetime: number?, speed: number?, acceleration: number?, angularSpeed: number?, angularAcceleration: number?, angularLocalAxisRotation: Vector3, homingStrength: number?, maxHomingRange: number?, autoFire: boolean?, explodeOnCollideWithBlocks: boolean?, explodeOnCollideWithItems: boolean?, explodeOnCollideWithEnemies: boolean?, explodeOnCollideWithBalls: boolean?, explodeOnCollideWithDecorations: boolean?, explodeOnCollideWithProjectiles: boolean?, onFire: function?, onExplode: function?, onUpdate: function? }`
+- **Returns:** `Projectile`
+
+___
+```lua
+--- @param request ProjectileRequest
+--- @return Projectile
+function Level.createProjectile(request)
+```
+
+Creates a projectile in the main section with given request parameters.
+
+- **Static:** No
+- #### Parameters:
   - **request:** `ProjectileRequest`
 - **Returns:** `Projectile`
 
@@ -1318,9 +1758,22 @@ ___
 function Level.getAvailableProjectileSkins(sectionId)
 ```
 
+Gets the available projectile skins in the specified section.
+
 - **Static:** No
 - #### Parameters:
   - **sectionId:** `string`
+- **Returns:** `table`
+
+___
+```lua
+--- @return table
+function Level.getAvailableProjectileSkins()
+```
+
+Gets the available projectile skins in the main section.
+
+- **Static:** No
 - **Returns:** `table`
 
 ___

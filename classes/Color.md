@@ -1,5 +1,7 @@
 ﻿# Class `Color`
 
+Represents a color in the game. Provides methods to create and manipulate colors.
+
 ## Properties
 
 ### `grayscale`
@@ -8,6 +10,68 @@
 ---@type number
 Color.grayscale
 ```
+
+The Grayscale value of the color.
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `r`
+
+```lua
+---@type number
+Color.r
+```
+
+The red component of the color.
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `g`
+
+```lua
+---@type number
+Color.g
+```
+
+The green component of the color.
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `b`
+
+```lua
+---@type number
+Color.b
+```
+
+The blue component of the color.
+
+- **Type:** `number`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
+### `a`
+
+```lua
+---@type number
+Color.a
+```
+
+The alpha component of the color.
 
 - **Type:** `number`
 - **Read\-only:** Yes
@@ -22,6 +86,8 @@ ___
 Color.linear
 ```
 
+The linear color space representation of the color.
+
 - **Type:** `Color`
 - **Read\-only:** Yes
 - **Static:** No
@@ -35,6 +101,8 @@ ___
 Color.gamma
 ```
 
+The gamma color space representation of the color.
+
 - **Type:** `Color`
 - **Read\-only:** Yes
 - **Static:** No
@@ -47,6 +115,8 @@ ___
 ---@type number
 Color.maxColorComponent
 ```
+
+The maximum color component value of the color.
 
 - **Type:** `number`
 - **Read\-only:** Yes
@@ -65,6 +135,8 @@ function Color.__index(index)
 ---@param value number
 function Color.__newindex(index, value)
 ```
+
+Gets or sets the color component at the specified index (1 \= R, 2 \= G, 3 \= B, 4 \= A).
 
 - **Type:** `number`
 - **Read\-only:** No
@@ -232,6 +304,8 @@ Color.clear
 function Color.new()
 ```
 
+Creates a new color with the specified red, green, blue, and alpha values.
+
 - **Static:** Yes
 - **Returns:** `Color`
 
@@ -243,6 +317,8 @@ ___
 --- @return Color
 function Color.new(r, g, b)
 ```
+
+Creates a new color with the specified red, green, and blue values.
 
 - **Static:** Yes
 - #### Parameters:
@@ -261,12 +337,44 @@ ___
 function Color.new(r, g, b, a)
 ```
 
+Creates a new color with the specified red, green, blue, and alpha values.
+
 - **Static:** Yes
 - #### Parameters:
   - **r:** `number`
   - **g:** `number`
   - **b:** `number`
   - **a:** `number`
+- **Returns:** `Color`
+
+___
+```lua
+--- @param grayscale number
+--- @return Color
+function Color.new(grayscale)
+```
+
+Creates a new color with the specified grayscale value.
+
+- **Static:** Yes
+- #### Parameters:
+  - **grayscale:** `number`
+- **Returns:** `Color`
+
+___
+```lua
+--- @param grayscale number
+--- @param alpha number
+--- @return Color
+function Color.new(grayscale, alpha)
+```
+
+Creates a new color with the specified grayscale and alpha values.
+
+- **Static:** Yes
+- #### Parameters:
+  - **grayscale:** `number`
+  - **alpha:** `number`
 - **Returns:** `Color`
 
 ___

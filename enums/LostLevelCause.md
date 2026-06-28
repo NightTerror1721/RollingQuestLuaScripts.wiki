@@ -14,6 +14,8 @@
 | Poisoned         | `number` | `7`   |
 | InfiniteJumpLoop | `number` | `8`   |
 | Telefragged      | `number` | `9`   |
+| LostBalls        | `number` | `10`  |
+| Electrocuted     | `number` | `11`  |
 
 ### `FellOff`
 
@@ -119,6 +121,28 @@ ___
 ```lua
 ---@type number
 LostLevelCause.Telefragged = 9
+```
+
+- **Type:** `number`
+
+___
+
+### `LostBalls`
+
+```lua
+---@type number
+LostLevelCause.LostBalls = 10
+```
+
+- **Type:** `number`
+
+___
+
+### `Electrocuted`
+
+```lua
+---@type number
+LostLevelCause.Electrocuted = 11
 ```
 
 - **Type:** `number`

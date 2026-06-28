@@ -28,19 +28,6 @@ ItemData.respawnTime
 
 ___
 
-### `elem`
-
-```lua
----@type ItemData
-ItemData.elem
-```
-
-- **Type:** `ItemData`
-- **Read\-only:** Yes
-- **Static:** No
-
-___
-
 ### `template`
 
 ```lua
@@ -103,3 +90,15 @@ ItemData.properties
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
+
+## Methods
+
+### `clear`
+
+```lua
+--- @return any
+function ItemData:clear()
+```
+
+- **Static:** No
+- **Returns:** `any`

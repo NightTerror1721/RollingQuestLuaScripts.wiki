@@ -1,5 +1,7 @@
 ﻿# Namespace `Flyby`
 
+Represents a flyby in the game. Provides methods to start flyby events and zoom actions.
+
 ## Functions
 
 ### `start`
@@ -9,6 +11,8 @@
 --- @return any
 function Flyby.start(events)
 ```
+
+Starts a flyby sequence with the specified events. Each event defines a specific action or movement for the flyby.
 
 - **Static:** No
 - #### Parameters:
@@ -30,6 +34,8 @@ ___
 --- @return any
 function Flyby.startZoomAt(slot, face, orientation, look, goingDuration, waitDuration, returnDuration)
 ```
+
+Starts a zoom\-in sequence at the specified block slot, face, orientation, and camera look position.
 
 - **Static:** No
 - #### Parameters:
@@ -56,6 +62,8 @@ ___
 --- @return any
 function Flyby.startZoomAt(x, y, z, face, orientation, look, goingDuration, waitDuration, returnDuration)
 ```
+
+Starts a zoom\-in sequence at the specified coordinates, face, orientation, and camera look position.
 
 - **Static:** No
 - #### Parameters:

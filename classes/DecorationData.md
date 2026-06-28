@@ -2,28 +2,15 @@
 
 ## Properties
 
-### `direction`
+### `orientation`
 
 ```lua
 ---@type Orientation
-DecorationData.direction
+DecorationData.orientation
 ```
 
 - **Type:** `Orientation`
 - **Read\-only:** No
-- **Static:** No
-
-___
-
-### `elem`
-
-```lua
----@type DecorationData
-DecorationData.elem
-```
-
-- **Type:** `DecorationData`
-- **Read\-only:** Yes
 - **Static:** No
 
 ___
@@ -90,3 +77,15 @@ DecorationData.properties
 - **Type:** `ElementPropertiesData`
 - **Read\-only:** Yes
 - **Static:** No
+
+## Methods
+
+### `clear`
+
+```lua
+--- @return any
+function DecorationData:clear()
+```
+
+- **Static:** No
+- **Returns:** `any`

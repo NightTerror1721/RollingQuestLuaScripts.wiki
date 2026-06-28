@@ -13,19 +13,6 @@ MessageData.name
 - **Read\-only:** Yes
 - **Static:** No
 
-___
-
-### `languages`
-
-```lua
----@type string[]
-MessageData.languages
-```
-
-- **Type:** `string[]`
-- **Read\-only:** Yes
-- **Static:** No
-
 ## Methods
 
 ### `setText`
@@ -75,11 +62,23 @@ function MessageData:removeText(language)
 
 ___
 
-### `clearTexts`
+### `getAvailableLanguages`
+
+```lua
+--- @return string[]
+function MessageData:getAvailableLanguages()
+```
+
+- **Static:** No
+- **Returns:** `string[]`
+
+___
+
+### `clear`
 
 ```lua
 --- @return any
-function MessageData:clearTexts()
+function MessageData:clear()
 ```
 
 - **Static:** No

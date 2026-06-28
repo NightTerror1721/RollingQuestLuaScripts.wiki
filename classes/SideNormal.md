@@ -24,6 +24,8 @@ ___
 SideNormal.id
 ```
 
+The unique identifier of the side.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
@@ -36,6 +38,8 @@ ___
 ---@type string
 SideNormal.name
 ```
+
+The name of the side.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -50,6 +54,8 @@ ___
 SideNormal.tag
 ```
 
+The tag associated with the side.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -62,6 +68,8 @@ ___
 ---@type Vector3
 SideNormal.position
 ```
+
+The position of the side.
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
@@ -76,6 +84,8 @@ ___
 SideNormal.rotation
 ```
 
+The rotation of the side.
+
 - **Type:** `Quaternion`
 - **Read\-only:** Yes
 - **Static:** No
@@ -88,6 +98,8 @@ ___
 ---@type Vector3
 SideNormal.centerPosition
 ```
+
+The center position of the side.
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
@@ -102,6 +114,8 @@ ___
 SideNormal.normalVector
 ```
 
+The normal vector of the side.
+
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
@@ -114,6 +128,8 @@ ___
 ---@type Vector3
 SideNormal.tangentVector
 ```
+
+The tangent vector of the side.
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
@@ -128,6 +144,8 @@ ___
 SideNormal.bitangentVector
 ```
 
+The bitangent vector of the side.
+
 - **Type:** `Vector3`
 - **Read\-only:** Yes
 - **Static:** No
@@ -140,6 +158,8 @@ ___
 ---@type Block
 SideNormal.block
 ```
+
+The block to which the side belongs.
 
 - **Type:** `Block`
 - **Read\-only:** Yes
@@ -154,6 +174,8 @@ ___
 SideNormal.blockSlot
 ```
 
+The slot of the block to which the side belongs.
+
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** No
@@ -166,6 +188,8 @@ ___
 ---@type Face
 SideNormal.face
 ```
+
+The face to which the side belongs.
 
 - **Type:** `Face`
 - **Read\-only:** Yes
@@ -180,6 +204,8 @@ ___
 SideNormal.faceName
 ```
 
+The name of the face to which the side belongs.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -192,6 +218,8 @@ ___
 ---@type string
 SideNormal.section
 ```
+
+The section to which the side belongs.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -206,6 +234,8 @@ ___
 SideNormal.isIntangible
 ```
 
+Indicates whether the side is intangible.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -218,6 +248,8 @@ ___
 ---@type boolean
 SideNormal.hasJumpBan
 ```
+
+Indicates whether the side has a jump ban.
 
 - **Type:** `boolean`
 - **Read\-only:** Yes
@@ -232,6 +264,8 @@ ___
 SideNormal.hasMoveBan
 ```
 
+Indicates whether the side has a move ban.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -244,6 +278,8 @@ ___
 ---@type Item
 SideNormal.item
 ```
+
+The item associated with the side, if any.
 
 - **Type:** `Item`
 - **Read\-only:** Yes
@@ -258,6 +294,8 @@ ___
 SideNormal.hasItem
 ```
 
+Indicates whether the side has an associated item.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -270,6 +308,8 @@ ___
 ---@type Decoration
 SideNormal.decoration
 ```
+
+The decoration associated with the side, if any.
 
 - **Type:** `Decoration`
 - **Read\-only:** Yes
@@ -284,6 +324,8 @@ ___
 SideNormal.hasDecoration
 ```
 
+Indicates whether the side has an associated decoration.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -293,11 +335,13 @@ ___
 ### `properties`
 
 ```lua
----@type any[]
+---@type ElementPropertyPool
 SideNormal.properties
 ```
 
-- **Type:** `any[]`
+Gets the properties of the side.
+
+- **Type:** `ElementPropertyPool`
 - **Read\-only:** Yes
 - **Static:** No
 
@@ -309,6 +353,8 @@ ___
 ---@type RawLocalData
 SideNormal.localData
 ```
+
+The local data associated with this element.
 
 - **Type:** `RawLocalData`
 - **Read\-only:** Yes
@@ -324,6 +370,8 @@ SideNormal.localData
 function SideNormal:getAssociatedBasis(orientation)
 ```
 
+Gets the associated basis of the side for a given orientation.
+
 - **Static:** No
 - #### Parameters:
   - **orientation:** `Orientation`
@@ -336,6 +384,8 @@ ___
 function SideNormal:getAssociatedBasis(orientation)
 ```
 
+Gets the associated basis of the side for a given orientation ID.
+
 - **Static:** No
 - #### Parameters:
   - **orientation:** `integer`
@@ -346,6 +396,8 @@ ___
 --- @return Basis
 function SideNormal:getAssociatedBasis()
 ```
+
+Gets the associated basis of the side for the default orientation.
 
 - **Static:** No
 - **Returns:** `Basis`
@@ -360,6 +412,8 @@ ___
 function SideNormal:isDirectionBlocked(orientation)
 ```
 
+Checks if a given orientation is blocked for the side.
+
 - **Static:** No
 - #### Parameters:
   - **orientation:** `Orientation`
@@ -371,6 +425,8 @@ ___
 --- @return boolean
 function SideNormal:isDirectionBlocked(orientation)
 ```
+
+Checks if a given orientation ID is blocked for the side.
 
 - **Static:** No
 - #### Parameters:

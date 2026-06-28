@@ -1,5 +1,7 @@
 ﻿# Class `Quaternion`
 
+Represents a quaternion.
+
 ## Properties
 
 ### `x`

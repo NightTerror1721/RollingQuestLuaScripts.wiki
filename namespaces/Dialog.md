@@ -1,5 +1,7 @@
 ﻿# Namespace `Dialog`
 
+Provides methods to create and manage dialog messages in the game. Dialog messages can be closeable, temporary, or manual, each with customizable text, duration, and background color.
+
 ## Functions
 
 ### `createCloseable`
@@ -10,6 +12,8 @@
 --- @return any
 function Dialog.createCloseable(message, backgroundColor)
 ```
+
+Creates a closeable message with the specified text and background color.
 
 - **Static:** No
 - #### Parameters:
@@ -23,6 +27,8 @@ ___
 --- @return any
 function Dialog.createCloseable(message)
 ```
+
+Creates a closeable message with the specified text and a default background color (black).
 
 - **Static:** No
 - #### Parameters:
@@ -40,6 +46,8 @@ ___
 function Dialog.openCloseable(messageId, backgroundColor)
 ```
 
+Opens a closeable message with the specified message ID and background color.
+
 - **Static:** No
 - #### Parameters:
   - **messageId:** `string`
@@ -52,6 +60,8 @@ ___
 --- @return any
 function Dialog.openCloseable(messageId)
 ```
+
+Opens a closeable message with the specified message ID and a default background color (black).
 
 - **Static:** No
 - #### Parameters:
@@ -70,6 +80,8 @@ ___
 function Dialog.createTemporary(message, duration, backgroundColor)
 ```
 
+Creates a temporary message with the specified text, duration, and background color.
+
 - **Static:** No
 - #### Parameters:
   - **message:** `string`
@@ -84,6 +96,8 @@ ___
 --- @return any
 function Dialog.createTemporary(message, duration)
 ```
+
+Creates a temporary message with the specified text and duration, using a default background color (black).
 
 - **Static:** No
 - #### Parameters:
@@ -103,6 +117,8 @@ ___
 function Dialog.openTemporary(messageId, duration, backgroundColor)
 ```
 
+Opens a temporary message with the specified message ID, duration, and background color.
+
 - **Static:** No
 - #### Parameters:
   - **messageId:** `string`
@@ -117,6 +133,8 @@ ___
 --- @return any
 function Dialog.openTemporary(messageId, duration)
 ```
+
+Opens a temporary message with the specified message ID and duration, using a default background color (black).
 
 - **Static:** No
 - #### Parameters:
@@ -136,6 +154,8 @@ ___
 function Dialog.createManual(dialogId, message, backgroundColor)
 ```
 
+Creates a manual message with the specified dialog ID, text, and background color.
+
 - **Static:** No
 - #### Parameters:
   - **dialogId:** `string`
@@ -150,6 +170,8 @@ ___
 --- @return any
 function Dialog.createManual(dialogId, message)
 ```
+
+Creates a manual message with the specified dialog ID and text, using a default background color (black).
 
 - **Static:** No
 - #### Parameters:
@@ -169,6 +191,8 @@ ___
 function Dialog.openManual(dialogId, messageId, backgroundColor)
 ```
 
+Opens a manual message with the specified dialog ID, message ID, and background color.
+
 - **Static:** No
 - #### Parameters:
   - **dialogId:** `string`
@@ -183,6 +207,8 @@ ___
 --- @return any
 function Dialog.openManual(dialogId, messageId)
 ```
+
+Opens a manual message with the specified dialog ID and message ID, using a default background color (black).
 
 - **Static:** No
 - #### Parameters:
@@ -200,6 +226,8 @@ ___
 function Dialog.existsManual(dialogId)
 ```
 
+Checks if a manual message with the specified dialog ID exists.
+
 - **Static:** No
 - #### Parameters:
   - **dialogId:** `string`
@@ -214,6 +242,8 @@ ___
 --- @return any
 function Dialog.destroyManual(dialogId)
 ```
+
+Destroys a manual message with the specified dialog ID.
 
 - **Static:** No
 - #### Parameters:

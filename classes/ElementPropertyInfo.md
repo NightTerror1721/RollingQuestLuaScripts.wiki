@@ -1,5 +1,7 @@
 ﻿# Class `ElementPropertyInfo`
 
+Provides information about an element property, including its type, name, description, and default value.
+
 ## Properties
 
 ### `type`
@@ -8,6 +10,8 @@
 ---@type string
 ElementPropertyInfo.type
 ```
+
+The type of the property, represented as a string (e.g., 'integer', 'float', 'boolean', 'string', or 'enum').
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -22,6 +26,8 @@ ___
 ElementPropertyInfo.isHidden
 ```
 
+Indicates whether the property is hidden or deprecated.
+
 - **Type:** `boolean`
 - **Read\-only:** Yes
 - **Static:** No
@@ -34,6 +40,8 @@ ___
 ---@type string
 ElementPropertyInfo.name
 ```
+
+The name of the property.
 
 - **Type:** `string`
 - **Read\-only:** Yes
@@ -48,6 +56,8 @@ ___
 ElementPropertyInfo.description
 ```
 
+The description of the property.
+
 - **Type:** `string`
 - **Read\-only:** Yes
 - **Static:** No
@@ -61,6 +71,8 @@ ___
 ElementPropertyInfo.defaultValue
 ```
 
+The default value of the property, represented as a Lua value.
+
 - **Type:** `any`
 - **Read\-only:** Yes
 - **Static:** No
@@ -73,6 +85,8 @@ ___
 ---@type any[]
 ElementPropertyInfo.enumValues
 ```
+
+The possible enum values for the property, if it is of type 'enum'.
 
 - **Type:** `any[]`
 - **Read\-only:** Yes

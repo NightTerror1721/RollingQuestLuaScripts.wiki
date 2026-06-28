@@ -1,5 +1,7 @@
 ﻿# Class `LocalData`
 
+Manages local data storage and retrieval. Provides methods to set, get, and delete various types of data. This class is used to interact with the local data storage system.
+
 ## Methods
 
 ### `delete`
@@ -9,6 +11,8 @@
 --- @return any
 function LocalData:delete(key)
 ```
+
+Deletes the data associated with the specified key.
 
 - **Static:** No
 - #### Parameters:
@@ -25,6 +29,8 @@ ___
 --- @return any
 function LocalData:setBool(key, value)
 ```
+
+Sets a boolean value for the specified key.
 
 - **Static:** No
 - #### Parameters:
@@ -43,6 +49,8 @@ ___
 function LocalData:setInteger(key, value)
 ```
 
+Sets an integer value for the specified key.
+
 - **Static:** No
 - #### Parameters:
   - **key:** `string`
@@ -59,6 +67,8 @@ ___
 --- @return any
 function LocalData:setNumber(key, value)
 ```
+
+Sets a number value for the specified key.
 
 - **Static:** No
 - #### Parameters:
@@ -77,6 +87,8 @@ ___
 function LocalData:setString(key, value)
 ```
 
+Sets a string value for the specified key.
+
 - **Static:** No
 - #### Parameters:
   - **key:** `string`
@@ -94,6 +106,8 @@ ___
 function LocalData:setTable(key, table)
 ```
 
+Sets a table value for the specified key.
+
 - **Static:** No
 - #### Parameters:
   - **key:** `string`
@@ -110,6 +124,8 @@ ___
 function LocalData:exists(key)
 ```
 
+Checks if the specified key exists in the local data.
+
 - **Static:** No
 - #### Parameters:
   - **key:** `string`
@@ -125,6 +141,8 @@ ___
 --- @return boolean
 function LocalData:existsAsType(key, sType)
 ```
+
+Checks if the specified key exists in the local data and is of the specified type.
 
 - **Static:** No
 - #### Parameters:
@@ -143,6 +161,8 @@ ___
 function LocalData:getBool(key, defaultValue)
 ```
 
+Retrieves a boolean value associated with the specified key. If the key does not exist, returns the provided default value.
+
 - **Static:** No
 - #### Parameters:
   - **key:** `string`
@@ -159,6 +179,8 @@ ___
 --- @return integer
 function LocalData:getInteger(key, defaultValue)
 ```
+
+Retrieves an integer value associated with the specified key. If the key does not exist, returns the provided default value.
 
 - **Static:** No
 - #### Parameters:
@@ -177,6 +199,8 @@ ___
 function LocalData:getNumber(key, defaultValue)
 ```
 
+Retrieves a number value associated with the specified key. If the key does not exist, returns the provided default value.
+
 - **Static:** No
 - #### Parameters:
   - **key:** `string`
@@ -193,6 +217,8 @@ ___
 --- @return string
 function LocalData:getString(key, defaultValue)
 ```
+
+Retrieves a string value associated with the specified key. If the key does not exist, returns the provided default value.
 
 - **Static:** No
 - #### Parameters:
@@ -211,6 +237,8 @@ ___
 function LocalData:getTable(key, defaultValue)
 ```
 
+Retrieves a table value associated with the specified key. If the key does not exist, returns the provided default value.
+
 - **Static:** No
 - #### Parameters:
   - **key:** `string`
@@ -223,6 +251,8 @@ ___
 --- @return table
 function LocalData:getTable(key)
 ```
+
+Retrieves a table value associated with the specified key. If the key does not exist, returns an empty table.
 
 - **Static:** No
 - #### Parameters:

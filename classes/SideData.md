@@ -67,19 +67,6 @@ SideData.decoration
 
 ___
 
-### `elem`
-
-```lua
----@type SideData
-SideData.elem
-```
-
-- **Type:** `SideData`
-- **Read\-only:** Yes
-- **Static:** No
-
-___
-
 ### `template`
 
 ```lua
@@ -145,11 +132,11 @@ SideData.properties
 
 ## Methods
 
-### `invalidateItem`
+### `clearItem`
 
 ```lua
 --- @return any
-function SideData:invalidateItem()
+function SideData:clearItem()
 ```
 
 - **Static:** No
@@ -157,11 +144,11 @@ function SideData:invalidateItem()
 
 ___
 
-### `invalidateDecoration`
+### `clearDecoration`
 
 ```lua
 --- @return any
-function SideData:invalidateDecoration()
+function SideData:clearDecoration()
 ```
 
 - **Static:** No
@@ -169,11 +156,11 @@ function SideData:invalidateDecoration()
 
 ___
 
-### `invalidate`
+### `clear`
 
 ```lua
 --- @return any
-function SideData:invalidate()
+function SideData:clear()
 ```
 
 - **Static:** No

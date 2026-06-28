@@ -93,6 +93,21 @@ LevelSectionData.themeMode
 
 ___
 
+### `lavaPool`
+
+```lua
+---@type PoolData
+LevelSectionData.lavaPool
+```
+
+The lava pool settings for this level section.
+
+- **Type:** `PoolData`
+- **Read\-only:** Yes
+- **Static:** No
+
+___
+
 ### `blocksCount`
 
 ```lua

@@ -1,5 +1,7 @@
 ﻿# Class `BlockSlot`
 
+Represents a slot within a block. A block slot defines a specific position within a block where elements can be placed.
+
 ## Properties
 
 ### `x`
@@ -8,6 +10,8 @@
 ---@type integer
 BlockSlot.x
 ```
+
+Gets the X coordinate of the block slot.
 
 - **Type:** `integer`
 - **Read\-only:** Yes
@@ -22,6 +26,8 @@ ___
 BlockSlot.y
 ```
 
+Gets the Y coordinate of the block slot.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
@@ -35,6 +41,8 @@ ___
 BlockSlot.z
 ```
 
+Gets the Z coordinate of the block slot.
+
 - **Type:** `integer`
 - **Read\-only:** Yes
 - **Static:** No
@@ -47,6 +55,8 @@ ___
 ---@type Vector3
 BlockSlot.position
 ```
+
+Gets the position of the block slot as a vector.
 
 - **Type:** `Vector3`
 - **Read\-only:** Yes
@@ -63,6 +73,8 @@ BlockSlot.position
 --- @return BlockSlot
 function BlockSlot:translate(dx, dy, dz)
 ```
+
+Translates the block slot by the specified offsets.
 
 - **Static:** No
 - #### Parameters:
@@ -84,6 +96,8 @@ ___
 function BlockSlot:translateFromBasis(basis, dx, dy, dz)
 ```
 
+Translates the block slot from a given basis by the specified offsets.
+
 - **Static:** No
 - #### Parameters:
   - **basis:** `Basis`
@@ -102,6 +116,8 @@ function BlockSlot:translateFromBasis(basis, dx, dy, dz)
 BlockSlot.default
 ```
 
+Gets the default block slot, which is typically the origin (0, 0, 0) of a block.
+
 - **Type:** `BlockSlot`
 - **Read\-only:** Yes
 - **Static:** Yes
@@ -117,6 +133,8 @@ BlockSlot.default
 --- @return BlockSlot
 function BlockSlot.new(x, y, z)
 ```
+
+Creates a new block slot with the specified coordinates.
 
 - **Static:** Yes
 - #### Parameters:

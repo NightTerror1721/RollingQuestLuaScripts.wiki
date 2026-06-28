@@ -10,7 +10,7 @@ BlockData.x
 ```
 
 - **Type:** `integer`
-- **Read\-only:** No
+- **Read\-only:** Yes
 - **Static:** No
 
 ___
@@ -23,7 +23,7 @@ BlockData.y
 ```
 
 - **Type:** `integer`
-- **Read\-only:** No
+- **Read\-only:** Yes
 - **Static:** No
 
 ___
@@ -36,7 +36,7 @@ BlockData.z
 ```
 
 - **Type:** `integer`
-- **Read\-only:** No
+- **Read\-only:** Yes
 - **Static:** No
 
 ___
@@ -119,32 +119,6 @@ BlockData.back
 
 ___
 
-### `sides`
-
-```lua
----@type SideData[]
-BlockData.sides
-```
-
-- **Type:** `SideData[]`
-- **Read\-only:** Yes
-- **Static:** No
-
-___
-
-### `elem`
-
-```lua
----@type BlockData
-BlockData.elem
-```
-
-- **Type:** `BlockData`
-- **Read\-only:** Yes
-- **Static:** No
-
-___
-
 ### `template`
 
 ```lua
@@ -210,11 +184,39 @@ BlockData.properties
 
 ## Methods
 
-### `invalidate`
+### `getSides`
+
+```lua
+--- @return table
+function BlockData:getSides()
+```
+
+Returns a table containing the sides in the order: Up, Down, Left, Right, Front, Back.
+
+- **Static:** No
+- **Returns:** `table`
+
+___
+
+### `getSidesIterator`
+
+```lua
+--- @return SideData[]
+function BlockData:getSidesIterator()
+```
+
+Returns an iterator over the sides in the order: Up, Down, Left, Right, Front, Back.
+
+- **Static:** No
+- **Returns:** `SideData[]`
+
+___
+
+### `clear`
 
 ```lua
 --- @return any
-function BlockData:invalidate()
+function BlockData:clear()
 ```
 
 - **Static:** No
